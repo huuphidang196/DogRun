@@ -10,9 +10,15 @@ public class DogMovementNavigation : ObjMovement
 
     protected override void FixedUpdate()
     {
-        this.DogObjCtrl.AIPath.maxSpeed = this.DogObjCtrl.DogInputMovement.OutputMovement().x;
-        this.DogObjCtrl.AIPath.destination = this.DogObjCtrl.DogInputData.LastSeenPosition;
+        if (this.DogObjCtrl.AIPath == null ||
+            this.DogObjCtrl.DogInputData == null)
+            return;
 
+        this.DogObjCtrl.AIPath.maxSpeed =
+            this.DogObjCtrl.DogInputMovement.OutputMovement().x;
+
+        this.DogObjCtrl.AIPath.destination =
+            this.DogObjCtrl.DogInputData.MoveTargetPosition;
     }
 
     public Vector2 GetFacingDirection()

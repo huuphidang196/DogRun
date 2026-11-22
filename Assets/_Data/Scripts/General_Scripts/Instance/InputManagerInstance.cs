@@ -1,60 +1,74 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
+﻿
 using UnityEngine;
-using Random = UnityEngine.Random;
 
 public class InputManagerInstance : Singleton<InputManagerInstance>
 {
-    [SerializeField]
-    private PolygonCollider2D m_PatrolArea;
+    [Header("Patrol Area")]
+    [SerializeField] private PolygonCollider2D m_PatrolArea;
+
     public PolygonCollider2D PatrolArea => this.m_PatrolArea;
 
     protected override void LoadComponents()
     {
         base.LoadComponents();
-
         this.LoadPatrolArea();
     }
-
 
     private void LoadPatrolArea()
     {
         if (this.m_PatrolArea != null) return;
 
-        this.m_PatrolArea = transform.Find("Patrol_Area").GetComponent<PolygonCollider2D>();
-    }
+        Transform patrolArea = transform.Find("Patrol_Area");
 
-    public virtual bool CheckInsidePatrolArea(Vector2 obj_NeedChecked)
-    {
-        if (this.m_PatrolArea == null)
-            return false;
-
-        return this.m_PatrolArea.OverlapPoint(obj_NeedChecked);
-    }
-
-    public virtual Vector2 GetRandomPointInPatrolArea()
-    {
-        if (this.m_PatrolArea == null)
-            return Vector2.zero;
-
-        Vector2[] points = this.m_PatrolArea.points;
-
-        for (int i = 0; i < points.Length - 1; i++)
+        if (patrolArea == null)
         {
-            Vector2 a = points[Random.Range(0, points.Length)];
-            Vector2 b = points[Random.Range(0, points.Length)];
-            Vector2 c = points[Random.Range(0, points.Length)];
-
-            Vector2 center = (a + b + c) / 3f;
-
-            if (this.CheckInsidePatrolArea(center))
-                return center;
+            Debug.LogError("Cannot find Patrol_Area!", this);
+            return;
         }
 
+        this.m_PatrolArea =
+            patrolArea.GetComponent<PolygonCollider2D>();
 
-        return new Vector2(33f, 30f);
-
+        if (this.m_PatrolArea == null)
+        {
+            Debug.LogError(
+                "Patrol_Area does not have PolygonCollider2D!",
+                this
+            );
+        }
     }
 
+    public virtual bool CheckInsidePatrolArea(Vector2 position)
+    {
+        if (this.m_PatrolArea == null) return false;
+
+        return this.m_PatrolArea.OverlapPoint(position);
+    }
+
+    public virtual bool TryGetRandomPointInPatrolArea(
+        out Vector2 position,
+        int maxAttempts = 30)
+    {
+        position = Vector2.zero;
+
+        if (this.m_PatrolArea == null) return false;
+
+        Bounds bounds = this.m_PatrolArea.bounds;
+
+        for (int i = 0; i < maxAttempts; i++)
+        {
+            Vector2 candidate = new Vector2(
+                Random.Range(bounds.min.x, bounds.max.x),
+                Random.Range(bounds.min.y, bounds.max.y)
+            );
+
+            if (!this.CheckInsidePatrolArea(candidate))
+                continue;
+
+            position = candidate;
+            return true;
+        }
+
+        return false;
+    }
 }

@@ -1,53 +1,112 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
+﻿
 using UnityEngine;
-using Random = UnityEngine.Random;
 
 public class DogSpawner : Spawner<DogSpawner>
 {
+    [Header("Spawn Config")]
     public int Max_Dog_Spawned = 5;
+
+    [SerializeField] private float _MaxNearestDistance = 1.5f;
+    [SerializeField] private int _MaxSpawnAttempts = 30;
+
     protected override void Start()
     {
         base.Start();
 
-        InvokeRepeating(nameof(SpawnDog), 0, 10f);
+        InvokeRepeating(nameof(SpawnDog), 0f, 10f);
     }
+
+    // =========================================================
+    // SPAWN DOG
+    // =========================================================
 
     private void SpawnDog()
     {
-        if (this._Holder.childCount >= this.Max_Dog_Spawned) return;
-        string nameDog = "Dog_01";
+        // Kiểm tra số lượng chó hiện tại trong Holder
+        if (this._Holder.childCount >= this.Max_Dog_Spawned)
+            return;
 
+        string nameDog = "Dog_Leader";
 
-        Transform dog = SpawnObject(nameDog, InputManagerInstance.Instance.GetRandomPointInPatrolArea());
-    //    Debug.Log(InputManagerInstance.Instance.GetRandomPointInPatrolArea());
-        DogObjCtrl dogObjCtrl = dog.GetComponent<DogObjCtrl>();
+        // Thử tìm vị trí sinh hợp lệ
+        for (int i = 0; i < this._MaxSpawnAttempts; i++)
+        {
+            // 1. Lấy vị trí ngẫu nhiên trong PatrolArea
+            if (!InputManagerInstance.Instance.TryGetRandomPointInPatrolArea(
+                out Vector2 candidate))
+            {
+                continue;
+            }
 
-        if (dogObjCtrl == null) return;
+            // 2. Tìm Walkable Node gần nhất
+            if (!DogPathValidator.TryGetWalkablePoint(
+                candidate,
+                this._MaxNearestDistance,
+                out Vector2 spawnPosition))
+            {
+                continue;
+            }
 
-        dogObjCtrl.DogModel.SpriteRenderer.sortingOrder = dog.GetSiblingIndex() + 1;
+            // 3. Kiểm tra vị trí sau khi hiệu chỉnh vẫn nằm trong PatrolArea
+            if (!InputManagerInstance.Instance.CheckInsidePatrolArea(spawnPosition))
+                continue;
+
+            // 4. Sinh chó bằng SpawnObject của Spawner
+            Transform dog = this.SpawnObject(nameDog, spawnPosition);
+
+            if (dog == null)
+                return;
+
+            // 5. Lấy DogObjCtrl
+            DogObjCtrl dogObjCtrl = dog.GetComponent<DogObjCtrl>();
+
+            if (dogObjCtrl == null)
+                return;
+
+            // 6. Thiết lập Sorting Order
+            dogObjCtrl.DogModel.SpriteRenderer.sortingOrder =
+                dog.GetSiblingIndex() + 1;
+
+            return;
+        }
+
+        Debug.LogWarning(
+            $"[{nameof(DogSpawner)}] Cannot find valid spawn position after {this._MaxSpawnAttempts} attempts.",
+            this
+        );
     }
 
-    public virtual Transform GetDogNearestPlayer()
+    // =========================================================
+    // GET NEAREST DOG
+    // =========================================================
+
+    public Transform GetDogNearestPlayer()
     {
-        if (this._Holder == null || this._Holder.childCount == 0) return null;
-        if (PlayerCtrl.Instance == null) return null;
+        if (this._Holder == null || this._Holder.childCount == 0)
+            return null;
 
-        Vector2 playerPos = PlayerCtrl.Instance.transform.position;
+        Vector2 playerPosition = PlayerCtrl.Instance.transform.position;
+
         Transform nearestDog = null;
-        float minSqrDistance = float.MaxValue;
+        float minDistanceSqr = float.MaxValue;
 
-        foreach (Transform dog in this._Holder)
+        // Duyệt toàn bộ chó đang được quản lý bởi Holder
+        for (int i = 0; i < this._Holder.childCount; i++)
         {
-            if (!dog.gameObject.activeSelf) continue; // bỏ qua dog đang despawn
+            Transform dog = this._Holder.GetChild(i);
 
-            float sqrDistance = ((Vector2)dog.position - playerPos).sqrMagnitude;
-            if (sqrDistance < minSqrDistance)
-            {
-                minSqrDistance = sqrDistance;
-                nearestDog = dog;
-            }
+            // Bỏ qua chó không hoạt động
+            if (!dog.gameObject.activeInHierarchy)
+                continue;
+
+            float distanceSqr =
+                ((Vector2)dog.position - playerPosition).sqrMagnitude;
+
+            if (distanceSqr >= minDistanceSqr)
+                continue;
+
+            minDistanceSqr = distanceSqr;
+            nearestDog = dog;
         }
 
         return nearestDog;

@@ -715,7 +715,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0.00015955183, y: 0.000061035156}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -17.070007, y: -526.46}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &42341020
 MonoBehaviour:
@@ -1427,7 +1427,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 103166685}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -1644,9 +1644,9 @@ RectTransform:
   - {fileID: 1966063960}
   m_Father: {fileID: 2086789614}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -20}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &107220833
@@ -4750,9 +4750,9 @@ RectTransform:
   - {fileID: 1049298601}
   m_Father: {fileID: 2086789614}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -260}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &348303237
@@ -5160,7 +5160,7 @@ RectTransform:
   - {fileID: 364305881}
   - {fileID: 1165204582}
   - {fileID: 1224344948}
-  m_Father: {fileID: 1706583331}
+  m_Father: {fileID: 1374777981}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -8532,8 +8532,9 @@ GameObject:
   - component: {fileID: 499507066}
   - component: {fileID: 499507068}
   - component: {fileID: 499507069}
+  - component: {fileID: 499507070}
   m_Layer: 21
-  m_Name: Dog_01
+  m_Name: Dog_Leader
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8560,6 +8561,7 @@ Transform:
   - {fileID: 1890747965}
   - {fileID: 1957732726}
   - {fileID: 1092875025}
+  - {fileID: 1429288342}
   m_Father: {fileID: 417655856}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &499507062
@@ -8675,6 +8677,7 @@ MonoBehaviour:
   _ObjMovement: {fileID: 1662444389}
   _ObjModel: {fileID: 1444832767}
   _ObjDespawnAbstract: {fileID: 0}
+  _DogConfig: {fileID: 11400000, guid: 404819c65e331aa4f8187c7fc7be53fe, type: 2}
   _DogMovementNavigation: {fileID: 1662444389}
   _AIPath: {fileID: 499507064}
   _dogInputData: {fileID: 1469845860}
@@ -8682,6 +8685,8 @@ MonoBehaviour:
   _DogVision: {fileID: 1957732727}
   _DogReceiver: {fileID: 1557678067}
   _DogCollisionController: {fileID: 1890747966}
+  _DogAbilityBase: {fileID: 1429288344}
+  _DogPathValidator: {fileID: 499507070}
 --- !u!114 &499507068
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8695,7 +8700,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _ObjCtrl: {fileID: 499507066}
-  DogState: 0
+  _current_DogState: 0
   minIdleTime: 0.5
   maxIdleTime: 5
 --- !u!61 &499507069
@@ -8743,6 +8748,20 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.9, y: 0.9}
   m_EdgeRadius: 0.1
+--- !u!114 &499507070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499507060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbea84f2c46a834d88296e8f4e855cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ObjCtrl: {fileID: 499507066}
+  _MaxNearestDistance: 1.5
 --- !u!1 &502959106
 GameObject:
   m_ObjectHideFlags: 0
@@ -9500,6 +9519,8 @@ MonoBehaviour:
   _Holder: {fileID: 604283863}
   _Pool_Object: []
   Max_Dog_Spawned: 5
+  _MaxNearestDistance: 1.5
+  _MaxSpawnAttempts: 30
 --- !u!1001 &528687736
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9620,7 +9641,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &532549523
 RectTransform:
   m_ObjectHideFlags: 0
@@ -27178,9 +27199,9 @@ RectTransform:
   - {fileID: 1100546866}
   m_Father: {fileID: 2086789614}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -140}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &764429907
@@ -30491,7 +30512,7 @@ RectTransform:
   - {fileID: 1517299367}
   - {fileID: 103166686}
   - {fileID: 1710620471}
-  m_Father: {fileID: 1374777981}
+  m_Father: {fileID: 1706583331}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -32323,6 +32344,37 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1070293817}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1072176577
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1072176578}
+  m_Layer: 21
+  m_Name: DogInspectState
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1072176578
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1072176577}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1092875025}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1084900314
 GameObject:
   m_ObjectHideFlags: 0
@@ -32428,11 +32480,14 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 521137493}
+  - {fileID: 1072176578}
   - {fileID: 1800034307}
   - {fileID: 1951226482}
   - {fileID: 1066155979}
   - {fileID: 1144747135}
   - {fileID: 372784772}
+  - {fileID: 1195348677}
+  - {fileID: 1766788540}
   m_Father: {fileID: 499507061}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1096718799
@@ -35081,6 +35136,52 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _Text: {fileID: 1195242974}
   _ItemType: 1
+--- !u!1 &1195348676
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1195348677}
+  - component: {fileID: 1195348678}
+  m_Layer: 21
+  m_Name: DogSearchState
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1195348677
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1195348676}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1092875025}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1195348678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1195348676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719a684881b388742ac49cb411513bf1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ObjCtrl: {fileID: 499507066}
+  _MaxAttempts: 8
 --- !u!1 &1197385099
 GameObject:
   m_ObjectHideFlags: 0
@@ -37912,7 +38013,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 939772014}
+  - {fileID: 367113868}
   - {fileID: 1706583331}
   m_Father: {fileID: 1581022457}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -38939,6 +39040,90 @@ Transform:
   - {fileID: 1841614227}
   m_Father: {fileID: 1602481437}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1429288341
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1429288342}
+  - component: {fileID: 1429288344}
+  - component: {fileID: 1429288343}
+  m_Layer: 21
+  m_Name: DogAbility
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1429288342
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1429288341}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 499507061}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!58 &1429288343
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1429288341}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 1.2
+--- !u!114 &1429288344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1429288341}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c6f98bdfa854c24d91336745c0e5f39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ObjCtrl: {fileID: 499507066}
+  _IsActive: 0
+  _AbilityTrigger: {fileID: 1429288343}
+  _Radius: 1.2
 --- !u!1 &1437318057
 GameObject:
   m_ObjectHideFlags: 0
@@ -39916,8 +40101,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _target: {fileID: 0}
   _VisionLevel: 0
-  LastSeenPosition: {x: 0, y: 0}
-  _Time_Stun: 3
+  _LastSeenPosition: {x: 0, y: 0}
+  _LastHeardPosition: {x: 0, y: 0}
+  _LastSmelledPosition: {x: 0, y: 0}
+  _MoveTargetPosition: {x: 0, y: 0}
+  _AlarmPosition: {x: 0, y: 0}
 --- !u!1 &1473429650
 GameObject:
   m_ObjectHideFlags: 0
@@ -42166,7 +42354,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 155.33997}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -733.24, y: 0}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1610126869
 MonoBehaviour:
@@ -42576,6 +42764,7 @@ MonoBehaviour:
   targetMask:
     serializedVersion: 2
     m_Bits: 4194304
+  _ItemType: 0
 --- !u!1 &1621128968
 GameObject:
   m_ObjectHideFlags: 0
@@ -42957,6 +43146,7 @@ MonoBehaviour:
   targetMask:
     serializedVersion: 2
     m_Bits: 4194304
+  _ItemType: 0
 --- !u!61 &1643605051
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -43819,7 +44009,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2088577332}
-  - {fileID: 367113868}
+  - {fileID: 939772014}
   m_Father: {fileID: 1374777981}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -44431,6 +44621,82 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1760066363}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1761265133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1761265134}
+  m_Layer: 0
+  m_Name: DogAlertSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1761265134
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1761265133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1915042964}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1766788539
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1766788540}
+  - component: {fileID: 1766788541}
+  m_Layer: 21
+  m_Name: DogSleepState
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1766788540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1766788539}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1092875025}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1766788541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1766788539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9875ce48e104168449dc8f33f3f52fbf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _ObjCtrl: {fileID: 499507066}
 --- !u!1 &1767564387
 GameObject:
   m_ObjectHideFlags: 0
@@ -45344,6 +45610,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _ObjCtrl: {fileID: 499507066}
+  _MaxAttempts: 8
 --- !u!1 &1803341800
 GameObject:
   m_ObjectHideFlags: 0
@@ -48514,6 +48781,7 @@ Transform:
   m_Children:
   - {fileID: 580402981}
   - {fileID: 160267074}
+  - {fileID: 1761265134}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1915042965
@@ -56697,20 +56965,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _ObjCtrl: {fileID: 499507066}
-  targetMask:
+  _TargetMask:
     serializedVersion: 2
     m_Bits: 16777216
-  obstacleMask:
+  _ObstacleMask:
     serializedVersion: 2
     m_Bits: 4096
-  fovAngle: 180
-  inspectionRange: 12
-  chaseRange: 8
-  attackRange: 1.5
-  senseRange: 3
-  _Vision_Point: {fileID: 1325336044}
-  scanInterval: 0.2
-  _scanTimer: 0
+  _FOVAngle: 180
+  _InspectionRange: 12
+  _ChaseRange: 8
+  _AttackRange: 1.5
+  _SenseRange: 3
+  _VisionPoint: {fileID: 0}
+  _ScanTimer: 0
 --- !u!1 &1966063959
 GameObject:
   m_ObjectHideFlags: 0
@@ -60154,6 +60421,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8534516714360729684, guid: c95a6058959e6f840985156a2c417f68,
+        type: 3}
+      propertyPath: items.Array.data[0].Amount
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 8534516714360729684, guid: c95a6058959e6f840985156a2c417f68,
+        type: 3}
+      propertyPath: items.Array.data[1].Amount
+      value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

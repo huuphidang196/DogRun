@@ -30,9 +30,11 @@ public class DogInputMovement : ObjInputMovement
             case DogState.Idle:
             case DogState.Attack:
             case DogState.Stun:
+            case DogState.Sleep:
                 this._Output_Velocity = Vector2.zero;
                 break;
             case DogState.Patrol:
+            case DogState.Search:
                 this._Output_Velocity = new Vector2(this._Speed_Patrol_Inspection, 0);
                 break;
             case DogState.Inspect:       

@@ -9,6 +9,11 @@ public class ItemThrowableInteraction : ObjInteraction
 
     protected bool _HasInteracted = false; // 👉 cờ chặn xử lý nhiều lần
 
+    [Header("Throwable Item")]
+    [SerializeField] private ThrowableItemType _ItemType;
+
+    public ThrowableItemType ItemType => this._ItemType;
+
     protected override void OnEnable()
     {
         base.OnEnable();

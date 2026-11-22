@@ -1,5 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿
 using UnityEngine;
 
 public class DogChaseState : DogStateAbstract, IDogState
@@ -8,31 +7,30 @@ public class DogChaseState : DogStateAbstract, IDogState
 
     public void Enter()
     {
-        // dogCtrl.Animation.SetRun();
-        this.DogObjCtrl.DogInputMovement.ChangeSpeedData(this.StateType);
-        this.DogObjCtrl.DogCollisionController.UpdateCollisionByState(this.StateType); 
-        this.DogObjCtrl.DogModel.Play(DogAnimationState.Run);
+        this.DogObjCtrl.DogInputMovement.ChangeSpeedData(
+            this.StateType);
 
+        this.DogObjCtrl.DogCollisionController.UpdateCollisionByState(
+            this.StateType);
+
+        this.DogObjCtrl.DogModel.Play(
+            DogAnimationState.Run);
     }
 
     public void Tick()
     {
-        /*
-        if (dogCtrl.InputData.Target == null)
-        {
-            brain.ChangeState(
-                brain.SearchState);
+        Transform target =
+            this.DogObjCtrl.DogInputData.Target;
 
-            return;
-        }
+        if (target == null) return;
 
-        dogCtrl.Navigation.MoveTo(
-            dogCtrl.InputData.Target.position);
-        */
+        Vector2 targetPosition = target.position;
+
+        this.DogObjCtrl.DogInputData.SetMoveTargetPosition(
+            targetPosition);
     }
 
     public void Exit()
     {
-
     }
 }

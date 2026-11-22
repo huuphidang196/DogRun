@@ -11,3 +11,11 @@ public class ItemDefinition : ScriptableObject
     public Sprite Icon;
 
 }
+
+
+public enum ThrowableItemType
+{
+    None,
+    Banana,
+    Slipper
+}

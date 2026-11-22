@@ -26,7 +26,7 @@ public class DogModel : ObjMovementModel
 
     protected virtual void LoadSpriteRenderer()
     {
-        if (this._SP == null) return;
+        if (this._SP != null) return;
 
         this._SP = GetComponent<SpriteRenderer>();
     }
@@ -63,5 +63,7 @@ public enum DogAnimationState
     Walk = 1,
     Run = 2,
     Attack = 3,
-    Stun = 4
+    Stun = 4,
+    Jump = 5,
+    Sleep = 6
 }

@@ -98,10 +98,12 @@
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\InputManagerInstance.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\DisableInPlayModeAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogChaseState.cs" />
+    <Compile Include="Assets\_Data\Resources\SO\Character\1.Dog\DogConfigSO.cs" />
     <Compile Include="Assets\_Data\Scripts\Area\MarketAreaManager.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HelpBoxIfAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\1.Spawner\Spawner.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogModel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogHearingAbility.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\ItemButtonExchangeSpawner.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButton.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\SpriteColorAnimation.cs" />
@@ -110,8 +112,10 @@
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogBrain.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HideLabelAttribute.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\RequiredAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogSmellAbility.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjInputMovement.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\ContentPurchasingManagerAbstract.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogSleepState.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjCtrl.cs" />
     <Compile Include="Assets\_Data\Resources\SO\Tilemap\CropDefinitionSO.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjDespawnAbstract.cs" />
@@ -134,6 +138,7 @@
     <Compile Include="Assets\_Data\Resources\SO\Item\ItemDefinition.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\btnSelectItemThrow.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\GUIColorAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogAbilityBase.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogStateAbstract.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogCollisionController.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Enum.cs" />
@@ -142,7 +147,9 @@
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButtonUIActive.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButtonUIActiveParent.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\BaseText.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogSleepingAbility.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ShowInInspectorAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogInspectState.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Center_UI\UI_Fishing_Achivements\TextShowCountFishAchivement.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\SectionHeaderAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogVision.cs" />
@@ -151,6 +158,7 @@
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerModel.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\OnValueChangedAttribute.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ReadOnlyAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\DogPathValidator.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\Singleton.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\PropertyGroupAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\GroundPlant.cs" />
@@ -172,15 +180,18 @@
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogIdleState.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonParent.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\AssetsOnlyAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogAlertAbility.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogObjCtrl.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomPlantManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableInteraction.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogInputData.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogSearchState.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameController.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\BlockquoteAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonThrowParent.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\BoundingPlatform.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HideMonoScript.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogJumpingAbility.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\TabGroupAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\JoyStick\ActiveJoyStick.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjReceiver.cs" />
@@ -199,6 +210,7 @@
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\PlotData.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\ItemButtonExchangeManager.cs" />
     <Compile Include="Assets\_Data\Scripts\StandMonoBehaviour.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\System\DogAlertSystem.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableInputMovement.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\FoldoutGroupAttribute.cs" />
   </ItemGroup>

@@ -1,5 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
+﻿
 using UnityEngine;
 
 public class DogReceiver : ObjReceiver
@@ -8,30 +7,40 @@ public class DogReceiver : ObjReceiver
 
     [SerializeField]
     protected bool isStun = false;
+
     public bool IsStun => this.isStun;
 
     protected override void OnReceive(ObjInteraction sender)
     {
         if (this.isStun) return;
 
-        //Banana. Slipper
-        if (this.IsItemThrowable(sender)) return;
+        DogJumpingAbility jumpingAbility = this.DogCtrl.DogAbilityBase as DogJumpingAbility;
+
+        if (jumpingAbility != null &&
+            jumpingAbility.ShouldIgnoreStun(sender))
+        {
+            return;
+        }
+
+        this.IsItemThrowable(sender);
     }
 
     private bool IsItemThrowable(ObjInteraction sender)
     {
-        ItemThrowableInteraction item = sender as ItemThrowableInteraction;
+        ItemThrowableInteraction item =
+            sender as ItemThrowableInteraction;
 
         if (item == null) return false;
 
         this.isStun = true;
 
-        //Set false after timeDelay
         Debug.Log("Stun");
 
         return true;
-        
     }
 
-    public virtual void ExitStunState() => this.isStun = false;
+    public virtual void ExitStunState()
+    {
+        this.isStun = false;
+    }
 }
