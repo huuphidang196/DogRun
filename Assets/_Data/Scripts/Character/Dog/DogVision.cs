@@ -37,7 +37,7 @@ public class DogVision : DogCtrlAbstract
 
     protected virtual void Update()
     {
-        if (this.DogObjCtrl.transform.position.y < 2f)
+        if (this.DogObjCtrl.transform.position.y < 2f || FarmingPlantManager.Instance != null && FarmingPlantManager.Instance.CheckPlayerInPlot())
         {
             this.DogObjCtrl.DogInputData.ClearVisionResult();
             return;

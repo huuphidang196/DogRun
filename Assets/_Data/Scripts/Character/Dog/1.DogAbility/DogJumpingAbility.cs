@@ -1,6 +1,4 @@
-﻿
-using System;
-using UnityEngine;
+﻿using UnityEngine;
 
 public class DogJumpingAbility : DogAbilityBase
 {
@@ -26,12 +24,12 @@ public class DogJumpingAbility : DogAbilityBase
 
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
-        if (this.IsActive) return;
+        if (this._IsActive) return;
 
-        ItemThrowableInteraction item =
-            other.GetComponentInParent<ItemThrowableInteraction>();
+        ItemThrowableInteraction item = other.GetComponent<ItemThrowableInteraction>();
 
         if (item == null) return;
+
         if (!this.CanJumpOver(item)) return;
 
         this.TryActivate();
@@ -51,7 +49,8 @@ public class DogJumpingAbility : DogAbilityBase
                 return config.CanJumpOverBanana;
 
             case ThrowableItemType.Slipper:
-                return config.CanJumpOverSlipper;
+                return config.CanJumpOverSlipper &&
+                       this.DogObjCtrl.DogInputData.VisionDetected;
 
             default:
                 return false;
@@ -61,6 +60,10 @@ public class DogJumpingAbility : DogAbilityBase
     protected override void OnAbilityStarted()
     {
         base.OnAbilityStarted();
+
+        this.DogObjCtrl.DogInputMovement.ChangeSpeed(
+            this.DogObjCtrl.DogConfig.SpeedAbility
+        );
 
         this.DogObjCtrl.DogModel.Play(
             DogAnimationState.Jump
@@ -82,6 +85,9 @@ public class DogJumpingAbility : DogAbilityBase
     protected override void OnAbilityEnded()
     {
         base.OnAbilityEnded();
+
+        // Khôi phục tốc độ theo trạng thái AI hiện tại
+        this.DogObjCtrl.DogInputMovement.ChangeSpeedData(this.DogObjCtrl.DogBrain.CurrentState);
 
         this.RestoreAnimation();
     }

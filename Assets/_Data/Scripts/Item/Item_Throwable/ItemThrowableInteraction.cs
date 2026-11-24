@@ -21,6 +21,36 @@ public class ItemThrowableInteraction : ObjInteraction
         this._HasInteracted = false;
     }
 
+    protected override void LoadComponents()
+    {
+        base.LoadComponents();
+
+        this.LoadItemType();
+    }
+    protected virtual void LoadItemType()
+    {
+        if (this.ItemThrowableCtrl == null) return;
+
+        string itemName = this.ItemThrowableCtrl.gameObject.name;
+
+        // Loại bỏ hậu tố (Clone) khi Instantiate
+        itemName = itemName.Replace("(Clone)", "").Trim();
+
+        if (Enum.TryParse(
+            itemName,
+            true,
+            out ThrowableItemType itemType))
+        {
+            this._ItemType = itemType;
+        }
+        else
+        {
+            Debug.LogWarning(
+                $"Cannot parse ThrowableItemType from GameObject name: {itemName}",
+                this
+            );
+        }
+    }
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (this._HasInteracted) return; // 👉 đã xử lý rồi thì bỏ qua mọi va chạm tiếp theo

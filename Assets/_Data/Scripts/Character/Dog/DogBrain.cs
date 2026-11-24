@@ -167,7 +167,7 @@ public class DogBrain : DogCtrlAbstract
 
         Vector3 pos = this.DogObjCtrl.transform.position;
         // 3. Return Home
-        if (pos.y < -2f)
+        if (pos.y < -2f || FarmingPlantManager.Instance != null && FarmingPlantManager.Instance.CheckPlayerInPlot())
         {
             inputData.ClearTarget();
             inputData.ClearAlarm();

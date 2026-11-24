@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dog_LeaderSO
   m_EditorClassIdentifier: 
   DogType: 0
-  FOVAngle: 180
+  FOVAngle: 220
   InspectionRange: 12
   ChaseRange: 8
   AttackRange: 1.5
@@ -22,10 +22,11 @@ MonoBehaviour:
   SpeedInspection: 2
   SpeedChase: 5
   SpeedReturnHome: 1
+  SpeedAbility: 3
   StunDuration: 3
   CanJumpOverBanana: 0
   CanJumpOverSlipper: 1
   CanAlertOthers: 0
-  DogAbilityTimer: 0.6
-  _SearchRadius: 2
-  _SearchDuration: 10
+  DogAbilityTimer: 0.5
+  _SearchRadius: 1
+  _SearchDuration: 5

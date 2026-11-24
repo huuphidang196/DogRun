@@ -50,7 +50,10 @@ public class DogInputMovement : ObjInputMovement
                 break;
         }
     }
-
+    public virtual void ChangeSpeed(float speed)
+    {
+        this._Output_Velocity = new Vector2(speed, 0f);
+    }
     public override Vector2 OutputMovement()
     {
         return this._Output_Velocity;// * this.DogObjCtrl.DogMovementNavigation.Rigidbody2D.velocity;

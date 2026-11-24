@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class MarketAreaManager : StandMonoBehaviour
@@ -14,6 +12,7 @@ public class MarketAreaManager : StandMonoBehaviour
     protected override void LoadComponents()
     {
         base.LoadComponents();
+
         this.LoadMarketCollider();
     }
 
@@ -21,7 +20,8 @@ public class MarketAreaManager : StandMonoBehaviour
     {
         if (this._MarketCollider != null) return;
 
-        this._MarketCollider = GetComponentInChildren<BoxCollider2D>();
+        this._MarketCollider =
+            GetComponentInChildren<BoxCollider2D>();
     }
 
     public virtual bool CheckPlayerInMarketArea()
@@ -32,5 +32,10 @@ public class MarketAreaManager : StandMonoBehaviour
         return this._MarketCollider.OverlapPoint(
             PlayerCtrl.Instance.transform.position
         );
+    }
+
+    public virtual void SetPurchasing(bool value)
+    {
+        this.isPurchasing = value;
     }
 }

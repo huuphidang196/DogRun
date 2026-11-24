@@ -23,6 +23,7 @@ public class DogConfigSO : ScriptableObject
     public float SpeedInspection = 2f;
     public float SpeedChase = 5f;
     public float SpeedReturnHome = 1f;
+    public float SpeedAbility = 3f; //special for jump
 
     [Header("Combat")]
     public float StunDuration = 3f;

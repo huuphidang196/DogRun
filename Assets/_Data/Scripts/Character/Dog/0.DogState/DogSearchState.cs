@@ -6,7 +6,7 @@ public class DogSearchState : DogStateAbstract, IDogState
     public DogState StateType => DogState.Search;
 
     [Header("Search")]
-    [SerializeField] private int _MaxAttempts = 8;
+    [SerializeField] private int _MaxAttempts = 5;
 
     private const int MAX_SEARCH_POINTS = 4;
 

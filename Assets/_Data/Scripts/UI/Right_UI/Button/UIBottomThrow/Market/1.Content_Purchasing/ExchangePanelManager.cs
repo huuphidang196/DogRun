@@ -86,10 +86,10 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
         if (this._TextExchangeNotify != null) return;
 
         this._TextExchangeNotify = transform.Find(
-            "Exchange_Panel/Exchange_Information/Text_Exchange_Notify").GetComponent<TMP_Text>();
+            "Exchange_Panel/Exchange_Information/Exchange_Notify_Parent/Text_Exchange_Notify").GetComponent<TMP_Text>();
 
         if (this._TextExchangeNotify != null)
-            this._TextExchangeNotify.gameObject.SetActive(false);
+            this._TextExchangeNotify.transform.parent.gameObject.SetActive(false);
     }
     protected virtual void LoadTextExchangeMode()
     {
@@ -104,6 +104,7 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
         if (this._Panel != null) return;
 
         this._Panel = transform.Find("Exchange_Panel").gameObject;
+        this._Panel.gameObject.SetActive(false);
     }
 
     protected virtual void LoadItemIcon()
@@ -185,7 +186,7 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
 
         this._TextExchangeNotify.text = message;
         this._TextExchangeNotify.color = color;
-        this._TextExchangeNotify.gameObject.SetActive(true);
+        this._TextExchangeNotify.transform.parent.gameObject.SetActive(true);
     }
 
     protected virtual void HideExchangeNotify()
@@ -193,7 +194,7 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
         if (this._TextExchangeNotify == null) return;
 
         this._TextExchangeNotify.text = string.Empty;
-        this._TextExchangeNotify.gameObject.SetActive(false);
+        this._TextExchangeNotify.transform.parent.gameObject.SetActive(false);
     }
 
     public virtual void Show(ItemExchangeDataSO itemData, ExchangeMode mode)
@@ -331,9 +332,8 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
             return;
         }
 
-        this.ShowExchangeNotify(
-            "Số tiền không đủ để thực hiện giao dịch!",
-            Color.red
+        this.ShowExchangeNotify(this._CurrentMode == ExchangeMode.Buy? "Số tiền không đủ để thực hiện giao dịch!" : "Hàng hóa không đủ để thực hiện giao dịch!"
+            , Color.red
         );
 
         Debug.Log("Giao dịch thất bại!");

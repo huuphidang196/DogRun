@@ -11,13 +11,24 @@ public class ItemThrowableCtrl : ObjCtrl
 
     [SerializeField] protected ItemThrowableDespawn _ItemThrowableDespawn;
     public ItemThrowableDespawn ItemThrowableDespawn => this._ItemThrowableDespawn;
+    [SerializeField]
+    protected ItemThrowableInteraction _ItemThrowableInteraction;
+    public ItemThrowableInteraction ItemThrowableInteraction => this._ItemThrowableInteraction;
 
-    protected override void LoadComponents()
+   protected override void LoadComponents()
     {
         base.LoadComponents();
 
         this.LoadItemData();
         this.LoadItemThrowableDespawn();
+        this.LoadItemThrowableInteraction();
+    }
+
+    protected virtual void LoadItemThrowableInteraction()
+    {
+        if (this._ItemThrowableInteraction != null) return;
+
+        this._ItemThrowableInteraction = GetComponentInChildren<ItemThrowableInteraction>();
     }
 
     protected virtual void LoadItemData()

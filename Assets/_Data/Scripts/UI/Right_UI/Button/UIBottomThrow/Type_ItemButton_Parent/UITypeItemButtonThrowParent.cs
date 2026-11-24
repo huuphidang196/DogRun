@@ -36,7 +36,8 @@ public class UITypeItemButtonThrowParent : UITypeItemButtonParent
     {
         if (type == ItemType.Fish) return;
 
-        if (!PlayerCtrl.Instance.PlayerInventory.HasItem(type)) return;
+        //Không cần check nữa vì nếu muốn swap thì đã check trước, đề phòng trường hợp update count item selected không được chọn
+       // if (!PlayerCtrl.Instance.PlayerInventory.HasItem(type)) return; 
 
         this._CurrentSelected = type;
 

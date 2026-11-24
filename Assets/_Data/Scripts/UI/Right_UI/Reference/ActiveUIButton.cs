@@ -25,6 +25,7 @@ public class ActiveUIButton : StandMonoBehaviour
         if (this._img_UI_Cooldown_Active != null) return;
 
         this._img_UI_Cooldown_Active = GetComponent<Image>();
+        this._img_UI_Cooldown_Active.enabled = false;
     }
 
     protected virtual void LoadButtonUIActiveParent()

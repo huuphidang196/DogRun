@@ -9,12 +9,22 @@ public class AreaManager : Singleton<AreaManager>
 
     public LakeFishingManager LakeFishingManager => _LakeFishingManager;
 
-    
+    [SerializeField] protected MarketAreaManager _MarketAreaManager;
+
+    public MarketAreaManager MarketAreaManager => _MarketAreaManager;
     protected override void LoadComponents()
     {
         base.LoadComponents();
 
         this.LoadLakeFishingManager();
+        this.LoadMarketAreaManager();
+    }
+
+    protected virtual void LoadMarketAreaManager()
+    {
+        if (this._MarketAreaManager != null) return;
+
+        this._MarketAreaManager = GetComponentInChildren<MarketAreaManager>();
     }
 
     protected virtual void LoadLakeFishingManager()

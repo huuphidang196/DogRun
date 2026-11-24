@@ -10,7 +10,7 @@ public class PlayerThrowItemAction : PlayerActionManagerAbstract, IPlayerAction
     [SerializeField] protected Transform _Point_Throw;
 
     [SerializeField] protected float _Speed_Throw = 15f;
-    [SerializeField] protected bool isThrown = true;
+    [SerializeField] protected bool isThrown = false;
     protected override void OnEnable()
     {
         base.OnEnable();
