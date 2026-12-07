@@ -38,7 +38,7 @@ public class DogHearingAbility : DogAbilityBase
     protected virtual void ScanHearing()
     {
         float range =
-            this.DogObjCtrl.DogConfig.InspectionRange;
+            this.DogObjCtrl.DogConfig.InspectionRange * 2f;
 
         Collider2D target = Physics2D.OverlapCircle(
             this.DogObjCtrl.transform.position,

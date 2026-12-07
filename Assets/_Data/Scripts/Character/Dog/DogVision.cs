@@ -37,6 +37,16 @@ public class DogVision : DogCtrlAbstract
 
     protected virtual void Update()
     {
+        // Đang ngủ: xoá Vision và không quét (mỗi frame)
+        DogSleepingAbility sleeping =
+            this.DogObjCtrl.DogAbilityBase as DogSleepingAbility;
+
+        if (sleeping != null && sleeping.IsSleeping)
+        {
+            this.DogObjCtrl.DogInputData.ClearVisionResult();
+            return;
+        }
+
         if (this.DogObjCtrl.transform.position.y < 2f || FarmingPlantManager.Instance != null && FarmingPlantManager.Instance.CheckPlayerInPlot())
         {
             this.DogObjCtrl.DogInputData.ClearVisionResult();
@@ -54,15 +64,6 @@ public class DogVision : DogCtrlAbstract
 
     protected virtual void ScanVision()
     {
-        DogSleepingAbility sleeping =
-        this.DogObjCtrl.DogAbilityBase as DogSleepingAbility;
-
-        if (sleeping != null && sleeping.IsSleeping)
-        {
-            this.DogObjCtrl.DogInputData.ClearVisionResult();
-            return;
-        }
-
         Collider2D[] targets = Physics2D.OverlapCircleAll(
             transform.position,
             this._InspectionRange,

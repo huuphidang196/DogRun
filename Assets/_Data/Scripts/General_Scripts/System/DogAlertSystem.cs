@@ -1,13 +1,14 @@
-
+﻿
 using System;
 using UnityEngine;
 
 public class DogAlertSystem : StandMonoBehaviour
 {
-    public static event Action<Vector2> OnDogAlert;
+    // sender: con chó phát cảnh báo (để bên nhận bỏ qua cảnh báo của chính mình)
+    public static event Action<DogObjCtrl, Vector2> OnDogAlert;
 
-    public static void BroadcastAlert(Vector2 alarmPosition)
+    public static void BroadcastAlert(DogObjCtrl sender, Vector2 alarmPosition)
     {
-        OnDogAlert?.Invoke(alarmPosition);
+        OnDogAlert?.Invoke(sender, alarmPosition);
     }
 }

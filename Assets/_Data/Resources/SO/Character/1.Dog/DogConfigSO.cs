@@ -1,4 +1,4 @@
-
+﻿
 using UnityEngine;
 
 [CreateAssetMenu(
@@ -40,6 +40,35 @@ public class DogConfigSO : ScriptableObject
 
     public float SearchRadius => this._SearchRadius;
     public float SearchDuration => this._SearchDuration;
+
+    [Header("Idle")]
+    [SerializeField] private float _MinIdleTime = 0.5f;
+    [SerializeField] private float _MaxIdleTime = 5f;
+
+    public float MinIdleTime => this._MinIdleTime;
+    public float MaxIdleTime => this._MaxIdleTime;
+
+    [Header("Stuck")]
+    [Tooltip("Mỗi bao lâu kiểm tra kẹt một lần (giây)")]
+    [SerializeField] private float _StuckTime = 1.5f;
+
+    [Tooltip("Trong StuckTime nhích ít hơn khoảng này thì coi là kẹt")]
+    [SerializeField] private float _StuckMinDistance = 0.2f;
+
+    [Tooltip("Số lần thử thoát kẹt tối đa (đổi điểm / đi vòng)")]
+    [SerializeField] private int _MaxStuckRetries = 3;
+
+    [Tooltip("Khoảng cách đi vòng khi kẹt")]
+    [SerializeField] private float _DetourDistance = 2f;
+
+    [Tooltip("Thời gian đi vòng tối đa rồi quay lại đuổi (giây)")]
+    [SerializeField] private float _DetourMaxTime = 1.5f;
+
+    public float StuckTime => this._StuckTime;
+    public float StuckMinDistance => this._StuckMinDistance;
+    public int MaxStuckRetries => this._MaxStuckRetries;
+    public float DetourDistance => this._DetourDistance;
+    public float DetourMaxTime => this._DetourMaxTime;
 }
 public enum DogType
 {

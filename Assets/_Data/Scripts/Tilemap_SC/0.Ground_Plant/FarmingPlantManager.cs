@@ -131,8 +131,15 @@ public class FarmingPlantManager : Singleton<FarmingPlantManager>
             if (plot.State != PlotState.Growing)
                 continue;
 
+            // Ô đang lớn mà không có cây (dữ liệu hỏng): trả về đất trống, tránh kẹt vĩnh viễn
             if (plot.CropSO == null)
+            {
+                plot.State = PlotState.Empty;
+                plot.GrowthStage = GrowthStage.Seed;
+                plot.GrowTimer = 0f;
+                this.GroundPlant.ClearPlot(plot.Origin);
                 continue;
+            }
 
             if (plot.GrowthStage == GrowthStage.Mature)
                 continue;
@@ -158,7 +165,15 @@ public class FarmingPlantManager : Singleton<FarmingPlantManager>
         }
     }
 
-    public virtual bool CheckPlayerInPlot() => this.m_FarmArea.OverlapPoint(PlayerCtrl.Instance.transform.position);
+    /// <summary>
+    /// Một điểm bất kỳ có nằm trong khu ruộng không (dùng cho Player và điểm đến của chó).
+    /// </summary>
+    public virtual bool CheckInsideFarmArea(Vector2 position)
+    {
+        return this.m_FarmArea != null && this.m_FarmArea.OverlapPoint(position);
+    }
+
+    public virtual bool CheckPlayerInPlot() => this.CheckInsideFarmArea(PlayerCtrl.Instance.transform.position);
     public virtual void CheckPlayerPlotWantChangeState()
     {
         Vector2 playerPos = PlayerCtrl.Instance.transform.position;

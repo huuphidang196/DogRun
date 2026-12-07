@@ -13,7 +13,7 @@ public class DogSpawner : Spawner<DogSpawner>
     {
         base.Start();
 
-        InvokeRepeating(nameof(SpawnDog), 0f, 10f);
+     //   InvokeRepeating(nameof(SpawnDog), 0f, 10f);
     }
 
     // =========================================================
@@ -26,7 +26,7 @@ public class DogSpawner : Spawner<DogSpawner>
         if (this._Holder.childCount >= this.Max_Dog_Spawned)
             return;
 
-        string nameDog = "Dog_Leader";
+        string nameDog = "Dog_Clever";
 
         // Thử tìm vị trí sinh hợp lệ
         for (int i = 0; i < this._MaxSpawnAttempts; i++)

@@ -28,6 +28,9 @@ public class DogObjCtrl : ObjCtrl
     [SerializeField] protected DogVision _DogVision;
     public DogVision DogVision => this._DogVision;
 
+    [SerializeField] protected DogStuckDetector _DogStuckDetector;
+    public DogStuckDetector DogStuckDetector => this._DogStuckDetector;
+
     [Header("Receiver")]
     [SerializeField] protected DogReceiver _DogReceiver;
     public DogReceiver DogReceiver => this._DogReceiver;
@@ -56,6 +59,7 @@ public class DogObjCtrl : ObjCtrl
         this.LoadDogMovementNavigation();
         this.LoadDogBrain();
         this.LoadDogVision();
+        this.LoadDogStuckDetector();
         this.LoadDogReceiver();
         this.LoadDogCollisionController();
         this.LoadDogAbilityBase();
@@ -146,5 +150,13 @@ public class DogObjCtrl : ObjCtrl
 
         this._DogVision =
             GetComponentInChildren<DogVision>(true);
+    }
+
+    protected virtual void LoadDogStuckDetector()
+    {
+        if (this._DogStuckDetector != null) return;
+
+        this._DogStuckDetector =
+            GetComponentInChildren<DogStuckDetector>(true);
     }
 }

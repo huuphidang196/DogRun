@@ -138,6 +138,7 @@
     <Compile Include="Assets\_Data\Resources\SO\Item\ItemDefinition.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\btnSelectItemThrow.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\GUIColorAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\DogStuckDetector.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogAbilityBase.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ButtonExitPurchasing.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogStateAbstract.cs" />

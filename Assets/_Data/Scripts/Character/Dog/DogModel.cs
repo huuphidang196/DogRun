@@ -65,5 +65,6 @@ public enum DogAnimationState
     Attack = 3,
     Stun = 4,
     Jump = 5,
-    Sleep = 6
+    Sleep = 6,
+    Search = 7
 }

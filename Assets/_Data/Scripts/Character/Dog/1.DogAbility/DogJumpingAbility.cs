@@ -104,10 +104,15 @@ public class DogJumpingAbility : DogAbilityBase
 
             case DogState.Patrol:
             case DogState.Inspect:
-            case DogState.Search:
             case DogState.ReturnHome:
                 this.DogObjCtrl.DogModel.Play(
                     DogAnimationState.Walk
+                );
+                break;
+
+            case DogState.Search:
+                this.DogObjCtrl.DogModel.Play(
+                    DogAnimationState.Search
                 );
                 break;
 

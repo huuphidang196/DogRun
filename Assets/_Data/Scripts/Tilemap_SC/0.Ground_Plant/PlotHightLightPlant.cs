@@ -68,6 +68,9 @@ public class PlotHightLightPlant : FarmingPlantAbstract
     protected virtual void UpdateElementsHightLightChangeState()
     {
         //Change pos
+        // Không còn ô đất nào được chọn (FarmingPlantManager sẽ tắt highlight)
+        if (this._FarmingPlantManager.CurrentPlotData == null) return;
+
         this.transform.position = this._FarmingPlantManager.CurrentPlotData.Origin;
        // Debug.Log("Pos: " + this.transform.position + ", origin : " + this._FarmingPlantManager.CurrentPlotData.Origin);
        // if (this.UI_Type_Action_Plant.gameObject.activeInHierarchy == this._FarmingPlantManager.AllowChangeState) return;
@@ -89,7 +92,7 @@ public class PlotHightLightPlant : FarmingPlantAbstract
 
         int index_Icon = this._FarmingPlantManager.CurrentPlotData.State != PlotState.Harvestable ? (int)this._FarmingPlantManager.CurrentPlotData.State : 2;
         
-        if (index_Icon > this.UI_Type_Action_Plant.childCount) return;
+        if (index_Icon >= this.UI_Type_Action_Plant.childCount) return;
 
         this.UI_Type_Action_Plant.GetChild(index_Icon).gameObject.SetActive(true);
     }

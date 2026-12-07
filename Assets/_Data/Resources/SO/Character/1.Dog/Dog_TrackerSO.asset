@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1cee6f90de65e45b0de5307f116464, type: 3}
+  m_Name: Dog_TrackerSO
+  m_EditorClassIdentifier: 
+  DogType: 2
+  FOVAngle: 270
+  InspectionRange: 12
+  ChaseRange: 8
+  AttackRange: 1.5
+  ScanInterval: 0.2
+  SpeedPatrol: 1.2
+  SpeedInspection: 2
+  SpeedChase: 4.5
+  SpeedReturnHome: 1
+  SpeedAbility: 3
+  StunDuration: 3
+  CanJumpOverBanana: 0
+  CanJumpOverSlipper: 0
+  CanAlertOthers: 0
+  DogAbilityTimer: 3
+  _SearchRadius: 2
+  _SearchDuration: 5

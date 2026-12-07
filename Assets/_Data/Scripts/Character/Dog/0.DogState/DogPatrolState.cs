@@ -1,15 +1,21 @@
-﻿using Pathfinding;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class DogPatrolState : DogStateAbstract, IDogState
+/// <summary>
+/// Patrol: đi tới 1 điểm hợp lệ trong PatrolArea. Tới nơi thì DogBrain (bước 10) chuyển Idle.
+/// Điểm không đi tới được thì chọn điểm khác; bị kẹt giữa đường thì đổi điểm.
+/// </summary>
+public class DogPatrolState : DogStateAbstract, IDogState, IDogStuckHandler
 {
     public DogState StateType => DogState.Patrol;
 
-    [Header("Patrol")]
-    [SerializeField] private int _MaxAttempts = 8;
+    // Dự phòng khi thiếu DogConfigSO
+    private const int DEFAULT_MAX_STUCK_RETRIES = 3;
 
-    private bool _HasDestination;
-    public bool IsFinished { get; private set; }
+    [Header("Patrol")]
+    [Tooltip("Số điểm ngẫu nhiên thử mỗi lần chọn đích")]
+    [SerializeField] private int _MaxAttempts = 20;
+
+    private int _StuckRetryCount;
 
     public void Enter()
     {
@@ -23,92 +29,94 @@ public class DogPatrolState : DogStateAbstract, IDogState
 
         this.DogObjCtrl.DogModel.Play(DogAnimationState.Walk);
 
-        if (!this.TrySetRandomPatrolDestination())
-        {
-            Debug.LogWarning(
-                "DogPatrolState: Cannot find valid destination!",
-                this.DogObjCtrl.gameObject
-            );
-        }
+        this._StuckRetryCount = 0;
+
+        if (this.TryFindDestination()) return;
+
+        Debug.LogWarning(
+            "DogPatrolState: Cannot find valid destination!",
+            this.DogObjCtrl.gameObject
+        );
+
+        this.StopHere();
     }
 
     public void Tick()
     {
-        if (this.IsFinished) return;
-
-        if (!this._HasDestination)
-            return;
-
-        AIPath aiPath = this.DogObjCtrl.AIPath;
-
-        if (aiPath.pathPending)
-            return;
-
-        if (aiPath.reachedDestination)
-        {
-            this.FindNextDestination();
-        }
+        // Tới đích thì DogBrain (bước 10) tự chuyển sang Idle.
     }
 
     public void Exit()
     {
-        this._HasDestination = false;
     }
 
-    protected virtual void FindNextDestination()
+    // Bị kẹt giữa đường: đổi sang điểm khác, quá số lần thì dừng tại chỗ
+    public void OnStuck()
     {
-        this._HasDestination = false;
+        this._StuckRetryCount++;
 
-        for (int i = 0; i < this._MaxAttempts; i++)
+        DogConfigSO config = this.DogObjCtrl.DogConfig;
+
+        int maxRetries = config != null
+            ? config.MaxStuckRetries
+            : DEFAULT_MAX_STUCK_RETRIES;
+
+        if (this._StuckRetryCount <= maxRetries &&
+            this.TryFindDestination())
         {
-            if (!InputManagerInstance.Instance
-                .TryGetRandomPointInPatrolArea(
-                    out Vector2 candidate))
-            {
-                break;
-            }
-
-            if (!this.DogObjCtrl.DogPathValidator
-                .TrySetDestination(candidate))
-            {
-                continue;
-            }
-
-            this._HasDestination = true;
             return;
         }
 
-        // Không tìm được điểm hợp lệ.
-        this.IsFinished = true;
+        // Nghỉ: DogBrain chuyển Idle, lượt Patrol sau thử lại
+        this.StopHere();
     }
 
-    private bool TrySetRandomPatrolDestination()
+    /// <summary>
+    /// Chọn 1 điểm ngẫu nhiên đi tới được, và điểm (sau khi nắn) phải nằm trong PatrolArea.
+    /// </summary>
+    protected virtual bool TryFindDestination()
     {
-        DogPathValidator validator =
-            this.DogObjCtrl.GetComponent<DogPathValidator>();
+        DogPathValidator validator = this.DogObjCtrl.DogPathValidator;
+        InputManagerInstance patrolArea = InputManagerInstance.Instance;
 
-        if (validator == null)
+        if (validator == null || patrolArea == null)
             return false;
 
-        for (int i = 0; i < 20; i++)
+        for (int i = 0; i < this._MaxAttempts; i++)
         {
-            if (!InputManagerInstance.Instance
-                .TryGetRandomPointInPatrolArea(out Vector2 candidate))
-            {
+            if (!patrolArea.TryGetRandomPointInPatrolArea(out Vector2 candidate))
                 return false;
-            }
 
-            if (!InputManagerInstance.Instance
-                .CheckInsidePatrolArea(candidate))
-            {
+            if (!validator.TryGetValidDestination(candidate, out Vector2 point))
                 continue;
-            }
 
-            if (validator.TrySetDestination(candidate))
-                return true;
+            // Điểm sau khi nắn về node đi được vẫn phải nằm trong PatrolArea
+            if (!patrolArea.CheckInsidePatrolArea(point))
+                continue;
+
+            validator.SetDestination(point);
+            return true;
         }
 
         return false;
     }
 
+    /// <summary>
+    /// Đích = chỗ đang đứng → DogBrain thấy "đã tới" → Idle.
+    /// Không bao giờ đi tới đích cũ chưa được kiểm tra.
+    /// </summary>
+    protected virtual void StopHere()
+    {
+        Vector2 here = this.DogObjCtrl.transform.position;
+
+        DogPathValidator validator = this.DogObjCtrl.DogPathValidator;
+
+        if (validator != null)
+        {
+            validator.SetDestination(here);
+            return;
+        }
+
+        this.DogObjCtrl.DogInputData.SetMoveTargetPosition(here);
+    }
 }

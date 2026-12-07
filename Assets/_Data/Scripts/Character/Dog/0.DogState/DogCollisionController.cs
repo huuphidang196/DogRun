@@ -26,19 +26,15 @@ public class DogCollisionController : DogCtrlAbstract
     {
         switch (dogState)
         {
-            case DogState.Patrol:
-            case DogState.Inspect:
-            case DogState.ReturnHome:
-            case DogState.Stun:
-                this.SetLayer(LAYER_DOG_PASSIVE);
-                break;
-
+            // Chase (kể cả chạy theo Alarm), Attack: Solid để các con chó không chồng lên nhau
             case DogState.Chase:
             case DogState.Attack:
                 this.SetLayer(LAYER_DOG_SOLID);
                 break;
 
+            // Mọi State khác: Passive
             default:
+                this.SetLayer(LAYER_DOG_PASSIVE);
                 break;
         }
     }
