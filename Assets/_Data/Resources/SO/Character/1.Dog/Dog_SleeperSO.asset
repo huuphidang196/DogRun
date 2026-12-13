@@ -27,6 +27,13 @@ MonoBehaviour:
   CanJumpOverBanana: 0
   CanJumpOverSlipper: 1
   CanAlertOthers: 0
-  DogAbilityTimer: 0.5
+  DogAbilityTimer: 5
   _SearchRadius: 1
   _SearchDuration: 5
+  _MinIdleTime: 0.5
+  _MaxIdleTime: 2
+  _StuckTime: 1.5
+  _StuckMinDistance: 0.2
+  _MaxStuckRetries: 3
+  _DetourDistance: 2
+  _DetourMaxTime: 1.5

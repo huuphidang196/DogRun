@@ -24,7 +24,7 @@ public class DogBrain : DogCtrlAbstract
     private const float DEFAULT_MIN_IDLE_TIME = 0.5f;
     private const float DEFAULT_MAX_IDLE_TIME = 5f;
 
-    private float _wanderTimer_State;
+    [SerializeField] protected float _wanderTimer_State;
     public float WanderTimer => _wanderTimer_State;
 
     private float _wanderDuration_Idle;

@@ -34,7 +34,7 @@ public class DogReceiver : ObjReceiver
 
         this.isStun = true;
 
-        Debug.Log("Stun");
+       // Debug.Log("Stun");
 
         return true;
     }
