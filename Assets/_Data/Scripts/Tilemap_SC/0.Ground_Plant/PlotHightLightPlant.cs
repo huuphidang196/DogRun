@@ -3,18 +3,29 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Chỉ vẽ viền quanh thửa đang chọn.
+/// Thao tác cuốc / tưới / thu hoạch nhận từ PlantActionButton trên Canvas, không đọc cú chạm ở đây
+/// để tránh đụng với joystick.
+/// </summary>
 public class PlotHightLightPlant : FarmingPlantAbstract
 {
-    [SerializeField] protected Transform UI_Type_Action_Plant;
-    [SerializeField] protected BoxCollider2D _StateArea;
     [SerializeField] protected PlotHighLightCountFly _PlotHighLightCountFly;
+
+    [SerializeField] protected Transform _Frame_UI;
+    [SerializeField] protected Transform _BG_HightLight;
     protected override void LoadComponents()
     {
         base.LoadComponents();
 
-        this.LoadUITypeActionPlant();
-        this.LoadCollider2DStateArea();
         this.LoadPlotHighLightCountFly();
+        this.LoadFrameAndBackGround();
+    }
+    protected virtual void LoadFrameAndBackGround()
+    {
+        if (this._Frame_UI == null) this._Frame_UI = transform.Find("Frame_UI");
+
+        if (this._BG_HightLight == null) this._BG_HightLight = transform.Find("BG_HightLight");
     }
     protected virtual void LoadPlotHighLightCountFly()
     {
@@ -23,77 +34,33 @@ public class PlotHightLightPlant : FarmingPlantAbstract
         this._PlotHighLightCountFly = GetComponentInChildren<PlotHighLightCountFly>();
      }
 
-    protected virtual void LoadCollider2DStateArea()
-    {
-        if (this._StateArea != null || this.UI_Type_Action_Plant == null) return;
-
-        this._StateArea = this.UI_Type_Action_Plant.GetComponent<BoxCollider2D>();
-    }
-
-    protected virtual void LoadUITypeActionPlant()
-    {
-        if (this.UI_Type_Action_Plant != null) return;
-
-        this.UI_Type_Action_Plant = transform.Find("UI_Type_Action_Plant");
-    }
-
-
     private void Update()
     {
-        this.UpdateElementsHightLightChangeState();
-
-        if (!this._FarmingPlantManager.AllowChangeState) return;
-
-        if (Input.touchCount == 0) return;
-
-        Touch touch = Input.GetTouch(0);
-
-        if (touch.phase != TouchPhase.Began) return;
-
-        Vector3 worldPos = Camera.main.ScreenToWorldPoint(touch.position);
-
-        // Không nằm trong khu vực HightLight
-        if (!this._StateArea.OverlapPoint(worldPos)) return;
-     
-        // Chọn thửa này
-        this.NotifyForManagerChangeState();
+        this.UpdatePositionHightLight();
+        this.UpdateActiveHightLight();
     }
 
-    protected virtual void NotifyForManagerChangeState()
+    /// <summary>
+    /// Có viền nghĩa là thửa đang có việc để làm, cùng điều kiện với nút hành động.
+    /// Chỉ ẩn viền và nền, không tắt cả object: hình bay (HightLight_Count_Fly) là con của nó và sẽ mất theo.
+    /// </summary>
+    protected virtual void UpdateActiveHightLight()
     {
-        //user want to change state
-        this._FarmingPlantManager.GroundPlant.ChangePlotStateByUserAction();
+        if (this._Frame_UI == null || this._BG_HightLight == null) return;
+
+        bool isShow = this._FarmingPlantManager.AllowChangeState;
+
+        if (this._Frame_UI.gameObject.activeSelf != isShow) this._Frame_UI.gameObject.SetActive(isShow);
+
+        if (this._BG_HightLight.gameObject.activeSelf != isShow) this._BG_HightLight.gameObject.SetActive(isShow);
     }
 
-    protected virtual void UpdateElementsHightLightChangeState()
+    protected virtual void UpdatePositionHightLight()
     {
         //Change pos
         // Không còn ô đất nào được chọn (FarmingPlantManager sẽ tắt highlight)
         if (this._FarmingPlantManager.CurrentPlotData == null) return;
 
         this.transform.position = this._FarmingPlantManager.CurrentPlotData.Origin;
-       // Debug.Log("Pos: " + this.transform.position + ", origin : " + this._FarmingPlantManager.CurrentPlotData.Origin);
-       // if (this.UI_Type_Action_Plant.gameObject.activeInHierarchy == this._FarmingPlantManager.AllowChangeState) return;
-
-        this.ChangeStateElementsHightLight();
-    }
-
-    protected virtual void ChangeStateElementsHightLight()
-    {
-        this.UI_Type_Action_Plant.gameObject.SetActive(this._FarmingPlantManager.AllowChangeState);
-
-        //Update Rep Icon
-        foreach (Transform item in this.UI_Type_Action_Plant)
-        {
-            item.gameObject.SetActive(false);
-        }
-
-        if (!this._FarmingPlantManager.AllowChangeState) return;
-
-        int index_Icon = this._FarmingPlantManager.CurrentPlotData.State != PlotState.Harvestable ? (int)this._FarmingPlantManager.CurrentPlotData.State : 2;
-        
-        if (index_Icon >= this.UI_Type_Action_Plant.childCount) return;
-
-        this.UI_Type_Action_Plant.GetChild(index_Icon).gameObject.SetActive(true);
     }
 }

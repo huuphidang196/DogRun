@@ -4,22 +4,52 @@ using UnityEngine;
 
 public class DogInputMovement : ObjInputMovement
 {
-    //Read data speed from scriptable_Obj
     public DogObjCtrl DogObjCtrl => this._ObjCtrl as DogObjCtrl;
 
-    [SerializeField] protected float _Speed_Chase = 5f; //Run
-    public float Speed_Chase => this._Speed_Chase;
+    // Dự phòng khi thiếu DogObjCtrl hoặc DogConfigSO
+    private const float DEFAULT_SPEED_CHASE = 5f;
+    private const float DEFAULT_SPEED_INSPECTION = 2f;
+    private const float DEFAULT_SPEED_PATROL = 1f;
+    private const float DEFAULT_SPEED_RETURN_HOME = 1f;
 
-    [SerializeField] protected float _Speed_Inspection = 2f; //Walk
+    //Read data speed from scriptable_Obj (DogConfigSO in DogObjCtrl)
+    public float Speed_Chase => //Run
+        this.TryGetDogConfig(out DogConfigSO config) ? config.SpeedChase : DEFAULT_SPEED_CHASE;
 
-    [SerializeField] protected float _Speed_Patrol_Inspection = 1f; //Walk
-    public float Speed_Patrol_Inspection => this._Speed_Patrol_Inspection;
+    public float Speed_Inspection => //Walk
+        this.TryGetDogConfig(out DogConfigSO config) ? config.SpeedInspection : DEFAULT_SPEED_INSPECTION;
 
-    [SerializeField] protected float _Speed_ReturnHome = 1f; //Walk
-    public float Speed_ReturnHome => this._Speed_ReturnHome;
+    public float Speed_Patrol => //Walk
+        this.TryGetDogConfig(out DogConfigSO config) ? config.SpeedPatrol : DEFAULT_SPEED_PATROL;
+
+    public float Speed_ReturnHome => //Walk
+        this.TryGetDogConfig(out DogConfigSO config) ? config.SpeedReturnHome : DEFAULT_SPEED_RETURN_HOME;
+
+    protected virtual bool TryGetDogConfig(out DogConfigSO config)
+    {
+        config = null;
+
+        if (this.DogObjCtrl == null)
+        {
+            Debug.LogError("DogInputMovement: DogObjCtrl is null, using default speed", this.gameObject);
+            return false;
+        }
+
+        config = this.DogObjCtrl.DogConfig;
+
+        if (config == null)
+        {
+            Debug.LogError("DogInputMovement: DogConfigSO is null, using default speed", this.gameObject);
+            return false;
+        }
+
+        return true;
+    }
 
     public virtual bool CheckInsidePatrolArea()
     {
+        if (this.DogObjCtrl == null) return false;
+
         return InputManagerInstance.Instance.CheckInsidePatrolArea(this.DogObjCtrl.transform.position);
     }
 
@@ -35,16 +65,16 @@ public class DogInputMovement : ObjInputMovement
                 break;
             case DogState.Patrol:
             case DogState.Search:
-                this._Output_Velocity = new Vector2(this._Speed_Patrol_Inspection, 0);
+                this._Output_Velocity = new Vector2(this.Speed_Patrol, 0);
                 break;
             case DogState.Inspect:       
-                this._Output_Velocity = new Vector2(this._Speed_Inspection, 0);
+                this._Output_Velocity = new Vector2(this.Speed_Inspection, 0);
                 break;
             case DogState.Chase:
-                this._Output_Velocity = new Vector2(this._Speed_Chase, 0);
+                this._Output_Velocity = new Vector2(this.Speed_Chase, 0);
                 break;
             case DogState.ReturnHome:
-                this._Output_Velocity = new Vector2(this._Speed_ReturnHome, 0);
+                this._Output_Velocity = new Vector2(this.Speed_ReturnHome, 0);
                 break;
             default:
                 break;

@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Pumpkin_PlantSo
   m_EditorClassIdentifier: 
   CropType: 2
-  SeedTile: {fileID: 11400000, guid: 7f0678ecb7629a543ad14e5b4097f375, type: 2}
-  GrowingTile: {fileID: 11400000, guid: f65522cd471fbd14cb587948527b20a9, type: 2}
-  MatureTile: {fileID: 11400000, guid: 5e7db344f4bfee34db13c12fc228c401, type: 2}
+  SeedTile: {fileID: 11400000, guid: 2805f5e9146685e43ae2f098b69e4120, type: 2}
+  GrowingTile: {fileID: 11400000, guid: 66d99a79e50072a489c67329c80d7c78, type: 2}
+  MatureTile: {fileID: 11400000, guid: abe73fd415c990846905b5a9e1998d63, type: 2}
   GrowTime: 10
   MinHarvestAmount: 4
   MaxHarvestAmount: 6

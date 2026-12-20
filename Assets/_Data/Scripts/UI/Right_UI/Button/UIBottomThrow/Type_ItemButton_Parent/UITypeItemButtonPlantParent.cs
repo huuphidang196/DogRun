@@ -15,6 +15,18 @@ public class UITypeItemButtonPlantParent : UITypeItemButtonParent
         }
 
         RefreshButtons();
+        RefreshSelectedSeed();
+    }
+
+    /// <summary>
+    /// Lúc bảng bị ẩn không nhận được sự kiện kho thay đổi (VD: hết hạt rồi ra chợ mua loại khác).
+    /// Hiện lại thì chọn lại: loại cũ còn hạt thì giữ nguyên, hết thì SelectItem tự chuyển sang loại còn hạt.
+    /// </summary>
+    protected virtual void RefreshSelectedSeed()
+    {
+        if (GameDataManager.Instance == null || PlayerCtrl.Instance == null) return;
+
+        this.SelectItem(GameDataManager.Instance.CropPlantUsing);
     }
 
     protected override void OnDisable()

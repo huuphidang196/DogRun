@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7b95b9e7f90522469e70e4e1ac64fa3, type: 3}
+  m_Name: EnglishSO
+  m_EditorClassIdentifier: 
+  _Language: 1
+  _LanguageDatas:
+  - Key: market.sign
+    Value: SHOP
+  - Key: market.greeting.1
+    Value: Buying or selling today, dear?
+  - Key: market.greeting.2
+    Value: Fresh fruit and veggies, come on over!
+  - Key: market.greeting.3
+    Value: Got anything to sell me, kid?

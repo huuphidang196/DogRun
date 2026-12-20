@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Rice_PlantSo
   m_EditorClassIdentifier: 
   CropType: 1
-  SeedTile: {fileID: 11400000, guid: 7f0678ecb7629a543ad14e5b4097f375, type: 2}
-  GrowingTile: {fileID: 11400000, guid: e73a5772d37bd614dbef9b014ee53411, type: 2}
-  MatureTile: {fileID: 11400000, guid: 6cb93c79a3b59ab4eaf3fa8eb161f394, type: 2}
+  SeedTile: {fileID: 11400000, guid: 83cb9916d9fc870478f327303f11730c, type: 2}
+  GrowingTile: {fileID: 11400000, guid: 51aea53cf291db641b39b5ac6ce89039, type: 2}
+  MatureTile: {fileID: 11400000, guid: 7e966b98d5d5fec429b2492b101419e0, type: 2}
   GrowTime: 15
   MinHarvestAmount: 6
   MaxHarvestAmount: 9

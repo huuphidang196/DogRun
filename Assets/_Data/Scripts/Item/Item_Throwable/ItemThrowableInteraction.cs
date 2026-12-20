@@ -78,7 +78,10 @@ public class ItemThrowableInteraction : ObjInteraction
     protected virtual bool CheckIsObstacle(GameObject target)
     {
         if (target == null) return false;
-        return target.layer == LayerMask.NameToLayer("Obstacle");
+
+        // Bãi cỏ cũng ở layer Obstacle (để A* né) nhưng vật ném bay qua được
+        return target.layer == LayerMask.NameToLayer("Obstacle") &&
+               !target.CompareTag("Grass");
     }
 
     protected virtual void ProcessInteractWithObstacle(GameObject target)

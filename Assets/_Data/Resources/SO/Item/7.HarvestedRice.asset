@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ItemType: 7
   Throwable: 0
-  Icon: {fileID: -663802234, guid: 26283aa3ceba30a46aca7de7bb9ba5dd, type: 3}
+  Icon: {fileID: 7753551179415313450, guid: 464d0fff809b92f4088155db823cacc0, type: 3}

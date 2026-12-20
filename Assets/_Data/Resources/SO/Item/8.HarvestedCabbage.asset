@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dd2ffb9de148524d8e4ef2ee8e550cf, type: 3}
   m_Name: 8.HarvestedCabbage
   m_EditorClassIdentifier: 
-  ItemType: 9
+  ItemType: 8
   Throwable: 0
-  Icon: {fileID: 433038088, guid: 26283aa3ceba30a46aca7de7bb9ba5dd, type: 3}
+  Icon: {fileID: -6610665418610207703, guid: 464d0fff809b92f4088155db823cacc0, type: 3}

@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Cabbage_PlantSo
   m_EditorClassIdentifier: 
   CropType: 3
-  SeedTile: {fileID: 11400000, guid: 7f0678ecb7629a543ad14e5b4097f375, type: 2}
-  GrowingTile: {fileID: 11400000, guid: 2cc15016313988649a3e1760e09339dd, type: 2}
-  MatureTile: {fileID: 11400000, guid: 6cf07d284b974fe47936c872cdc9f71a, type: 2}
+  SeedTile: {fileID: 11400000, guid: f641cd6a25853e844bdbb8ea3bc2a28c, type: 2}
+  GrowingTile: {fileID: 11400000, guid: ec7fd30286fc70b448b71f320d3661c4, type: 2}
+  MatureTile: {fileID: 11400000, guid: a708ec97ab4ac634bbc70b6c86396898, type: 2}
   GrowTime: 5
   MinHarvestAmount: 1
   MaxHarvestAmount: 3

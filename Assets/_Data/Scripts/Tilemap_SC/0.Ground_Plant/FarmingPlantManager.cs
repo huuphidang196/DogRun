@@ -10,7 +10,7 @@ public class FarmingPlantManager : Singleton<FarmingPlantManager>
     public CropDefinitionSO CropSO_Needed(CropType cropType) => this._List_CropSO.Find(x => x.CropType == cropType);
 
     [SerializeField] protected List<PlotData> _Plots;
-    private const int Count_Plot = 3;
+    private const int Count_Plot = 2;
 
     [SerializeField] protected GroundPlant _GroundPlant;
     public GroundPlant GroundPlant => this._GroundPlant;
@@ -63,7 +63,7 @@ public class FarmingPlantManager : Singleton<FarmingPlantManager>
             for (int j = 0; j < Count_Plot; j++)
             {
                 PlotData plot = new PlotData();
-                plot.Origin = new Vector3Int(-40 + 6 * i, 22 + 6 * j, 0);
+                plot.Origin = new Vector3Int(-90 + 6 * i, 52 + 6 * j, 0);
                 plot.State = PlotState.Empty;
                 plot.CropSO = null;
                 plot.GrowthStage = 0;

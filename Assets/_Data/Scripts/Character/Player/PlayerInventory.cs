@@ -34,6 +34,7 @@ public class PlayerInventory : PlayerCtrlAbstract
         base.LoadComponents();
 
         this.LoadAllItem();
+        this.CheckDuplicateItemType();
     }
     protected virtual void LoadAllItem()
     {
@@ -50,21 +51,50 @@ public class PlayerInventory : PlayerCtrlAbstract
         }
     }
 
+    /// <summary>
+    /// Hai SO trùng ItemType thì SO đứng sau không bao giờ được tìm thấy → báo lỗi ngay khi vào game.
+    /// </summary>
+    protected virtual void CheckDuplicateItemType()
+    {
+        Dictionary<ItemType, ItemDefinition> checkedItems = new Dictionary<ItemType, ItemDefinition>();
+
+        foreach (ItemData item in this.items)
+        {
+            if (item == null || item.ItemDefinitionSO == null) continue;
+
+            ItemDefinition definition = item.ItemDefinitionSO;
+
+            if (checkedItems.TryGetValue(definition.ItemType, out ItemDefinition existed))
+            {
+                Debug.LogError($"Trùng ItemType '{definition.ItemType}': '{existed.name}' và '{definition.name}'.", definition);
+                continue;
+            }
+
+            checkedItems.Add(definition.ItemType, definition);
+        }
+    }
+
     //------------------------------------
     // Add
     //------------------------------------
 
-    public void AddItem(ItemType type, int amount = 1)
+    /// <returns>true nếu đã cộng được vật phẩm vào kho.</returns>
+    public bool AddItem(ItemType type, int amount = 1)
     {
         ItemData item = items.Find(x =>
             x.ItemDefinitionSO.ItemType == type);
 
         if (item == null)
-            return;
+        {
+            Debug.LogError($"Không cộng được '{type}': kho chưa có ItemDefinition nào mang ItemType này.", this);
+            return false;
+        }
 
         item.Amount += amount;
 
         OnItemAmountChanged?.Invoke(type, amount);
+
+        return true;
     }
 
     //------------------------------------

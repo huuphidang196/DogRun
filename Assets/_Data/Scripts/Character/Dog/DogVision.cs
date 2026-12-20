@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class DogVision : DogCtrlAbstract
 {
+    private const string GRASS_TAG = "Grass";
+
     [Header("Layer")]
     [SerializeField] private LayerMask _TargetMask;
     [SerializeField] private LayerMask _ObstacleMask;
@@ -130,7 +132,7 @@ public class DogVision : DogCtrlAbstract
         Vector2 direction,
         float distance)
     {
-        RaycastHit2D hit = Physics2D.Raycast(
+        RaycastHit2D[] hits = Physics2D.RaycastAll(
             this._VisionPoint.position,
             direction,
             distance,
@@ -143,10 +145,16 @@ public class DogVision : DogCtrlAbstract
             Color.red
         );
 
-        if (hit.collider == null) return false;
+        // Vật đầu tiên chắn tầm nhìn. Bãi cỏ chỉ chặn đường đi, không che mắt.
+        foreach (RaycastHit2D hit in hits)
+        {
+            if (hit.collider.CompareTag(GRASS_TAG)) continue;
 
-        return hit.collider.transform == target ||
-               hit.collider.transform.IsChildOf(target);
+            return hit.collider.transform == target ||
+                   hit.collider.transform.IsChildOf(target);
+        }
+
+        return false;
     }
 
     protected virtual VisionLevel GetVisionLevel(float distance)

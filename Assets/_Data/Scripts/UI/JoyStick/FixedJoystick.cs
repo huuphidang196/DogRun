@@ -11,6 +11,10 @@ public class FixedJoystick : CanvasCameraBehaviour
 
     [Range(0f, 1f)]
     [SerializeField] private float handleRange = 0.35f;
+
+    [Tooltip("Vùng chết, tính theo bán kính joystick. Ngón tay lệch ít hơn khoảng này thì player đứng yên")]
+    [Range(0f, 1f)]
+    [SerializeField] private float deadZone = 0.2f;
     [SerializeField] private float maxRadius;
 
     [SerializeField] private RectTransform background = null;
@@ -82,7 +86,9 @@ public class FixedJoystick : CanvasCameraBehaviour
 
         // 👉 2. INPUT (logic) → normalize về [-1,1]
         //this.input = clamped / radius;
-        this.input = delta.normalized;
+        // delta tính bằng pixel màn hình nên vùng chết phải nhân scaleFactor của Canvas
+        float deadRadius = this.maxRadius * this.deadZone * this._canvas.scaleFactor;
+        this.input = delta.magnitude <= deadRadius ? Vector2.zero : delta.normalized;
 
         // 👉 3. HANDLE (UI) → smooth tới vị trí
         this.handle.anchoredPosition = Vector2.Lerp(

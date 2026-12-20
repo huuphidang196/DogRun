@@ -9,8 +9,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: b7b95b9e7f90522469e70e4e1ac64fa3, type: 3}
   m_Name: VietnameseSO
-  m_EditorClassIdentifier: Assembly-CSharp::LanguageConfigSO
+  m_EditorClassIdentifier: 
   _Language: 0
-  _LanguageDatas: []
+  _LanguageDatas:
+  - Key: market.sign
+    Value: "MUA B\xC1N"
+  - Key: market.greeting.1
+    Value: "Mua b\xE1n g\xEC \u1EDF \u0111\xE2y ch\xE1u \u01A1i!"
+  - Key: market.greeting.2
+    Value: "Rau qu\u1EA3 t\u01B0\u01A1i ngon \u0111\xE2y, gh\xE9 \xF4ng nh\xE9!"
+  - Key: market.greeting.3
+    Value: "C\xF3 g\xEC b\xE1n cho \xF4ng kh\xF4ng ch\xE1u?"

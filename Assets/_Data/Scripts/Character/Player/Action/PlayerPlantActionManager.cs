@@ -107,13 +107,13 @@ public class PlayerPlantActionManager : PlayerActionManagerAbstract, IPlayerActi
         {
             ItemType harvestedType = this.GetHarvestedItem(plot.CropSO.CropType);
 
-            if (harvestedType != ItemType.None)
-            {
-                this._PlayerActionManager.PlayerCtrl.PlayerInventory.AddItem(
-                    harvestedType,
-                    plot.CropSO.HarvestAmount
-                );
-            }
+            bool isAdded = this._PlayerActionManager.PlayerCtrl.PlayerInventory.AddItem(
+                harvestedType,
+                plot.CropSO.HarvestAmount
+            );
+
+            // Chưa cộng được nông sản vào kho → giữ nguyên cây, không để mất trắng
+            if (!isAdded) return;
         }
 
         // Thu hoạch xong: xoá cây trên Tilemap và dữ liệu ô đất
