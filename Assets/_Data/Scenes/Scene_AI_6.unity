@@ -9951,9 +9951,9 @@ RectTransform:
   - {fileID: 1966063960}
   m_Father: {fileID: 2086789614}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0, y: -20}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &107220833
@@ -18592,6 +18592,11 @@ MonoBehaviour:
   _fishingConfigSO: {fileID: 11400000, guid: 2beeaccfaebac2043a1ea656987e5d1d, type: 2}
   isAutoFishing: 0
   _Pos_Player_Fishing: {x: 32, y: -28, z: 0}
+  _FishingFaceDir: 1
+  _BigCatchMinFish: 3
+  _CelebrateTime: 1.8
+  _CelebrateBigTime: 2.3
+  _PanelWaitMax: 8
 --- !u!1 &222814054
 GameObject:
   m_ObjectHideFlags: 0
@@ -19166,7 +19171,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.87, y: 1.91}
+    oldSize: {x: 2.8737614, y: 1.9100001}
     newSize: {x: 2.87, y: 1.91}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -28242,9 +28247,9 @@ RectTransform:
   - {fileID: 1049298601}
   m_Father: {fileID: 2086789614}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0, y: -260}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &348303237
@@ -35898,9 +35903,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _FarmingPlantManager: {fileID: 922784473}
-  UI_Type_Action_Plant: {fileID: 107945051}
-  _StateArea: {fileID: 107945052}
   _PlotHighLightCountFly: {fileID: 441547746}
+  _Frame_UI: {fileID: 0}
+  _BG_HightLight: {fileID: 0}
 --- !u!1 &436370302
 GameObject:
   m_ObjectHideFlags: 0
@@ -36960,7 +36965,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 2.28}
+    oldSize: {x: 3.06219, y: 2.2800002}
     newSize: {x: 3.06, y: 2.28}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -48072,6 +48077,8 @@ MonoBehaviour:
   maxX: 75.9
   minY: -45
   maxY: 53
+  _Zones: []
+  _ZoneBlendTime: 0.8
 --- !u!1 &575305780
 GameObject:
   m_ObjectHideFlags: 0
@@ -55193,7 +55200,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 2.28}
+    oldSize: {x: 3.06219, y: 2.2800002}
     newSize: {x: 3.06, y: 2.28}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -63307,9 +63314,9 @@ RectTransform:
   - {fileID: 1100546866}
   m_Father: {fileID: 2086789614}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0, y: -140}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &764429907
@@ -73672,7 +73679,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.84, y: 2.76}
+    oldSize: {x: 3.8400002, y: 2.7648}
     newSize: {x: 3.84, y: 2.76}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -74207,6 +74214,7 @@ MonoBehaviour:
   _txt_fishCountText: {fileID: 1398750903}
   itemType: 3
   _TimeDelayDisablePanel: 3
+  _Fx: {fileID: 0}
 --- !u!1 &900419615
 GameObject:
   m_ObjectHideFlags: 0
@@ -84951,7 +84959,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.87, y: 1.91}
+    oldSize: {x: 2.8737614, y: 1.9100001}
     newSize: {x: 2.87, y: 1.91}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -86323,7 +86331,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.87, y: 1.91}
+    oldSize: {x: 2.8737614, y: 1.9100001}
     newSize: {x: 2.87, y: 1.91}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -96147,6 +96155,7 @@ MonoBehaviour:
   _canvas: {fileID: 1375104228}
   m_cam: {fileID: 0}
   handleRange: 0.35
+  deadZone: 0.2
   maxRadius: 0
   background: {fileID: 1138800396}
   handle: {fileID: 419362725}
@@ -108249,7 +108258,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.84, y: 2.76}
+    oldSize: {x: 3.8400002, y: 2.7648}
     newSize: {x: 3.84, y: 2.76}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -114217,6 +114226,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _UITypeItemButtonThrowParent: {fileID: 1706583332}
   _ThrowButtonUIActiveParent: {fileID: 939772015}
+  _ButtonSwapManager: {fileID: 0}
 --- !u!1 &1375104225
 GameObject:
   m_ObjectHideFlags: 0
@@ -121780,7 +121790,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.56, y: 1.86}
+    oldSize: {x: 3.5681634, y: 1.8599999}
     newSize: {x: 3.56, y: 1.86}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -134757,6 +134767,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _Scroll_UI_Plant: {fileID: 415253478}
   isPlantable: 1
+  _Plant_Action_ButtonParent: {fileID: 0}
+  _Image_Rep_Action: {fileID: 0}
+  _Sprite_Hoe: {fileID: 0}
+  _Sprite_WateringCan: {fileID: 0}
+  _Sprite_Sickle: {fileID: 0}
 --- !u!1 &1613051709
 GameObject:
   m_ObjectHideFlags: 0
@@ -141460,7 +141475,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.87, y: 1.91}
+    oldSize: {x: 2.8737614, y: 1.9100001}
     newSize: {x: 2.87, y: 1.91}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -161809,7 +161824,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.56, y: 1.86}
+    oldSize: {x: 3.5681634, y: 1.8599999}
     newSize: {x: 3.56, y: 1.86}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -162693,7 +162708,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.06, y: 2.28}
+    oldSize: {x: 3.06219, y: 2.2800002}
     newSize: {x: 3.06, y: 2.28}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

@@ -61,16 +61,21 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Extensions\EnumExtensions.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Hero04.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Utils\ProcessorUtil.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Editor\ChestEditor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\PropertyGroupProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\LabelTextAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Layout.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\GroupAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\HideLabelAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\InspectorProperty\InspectorField.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_DockWater.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\InspectorProperty\InspectorPropertyGroup.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\InspectorProperty\InspectorProperty.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageV3PlaceActors.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\TitleHeaderAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Hero.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\DisableInEditModeAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\LucidEditorGUILayout.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\ReadOnlyAttributeProcessor.cs" />
@@ -80,33 +85,43 @@
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\InspectorProperty\EditableInspectorProperty.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\LucidGUIEvent.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\LucidEditorPrefs.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageV3RefLayoutBuilder.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\ShowIfAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\InspectorProperty\InspectorButton.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\SerializedPropertyUtility.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\BoxGroupAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Extras.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Experimental\SimpleTreeView.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Extensions\SerializedPropertyExtensions.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Utils\TypeUtil.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Builder.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\ValidateInputAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\HorizontalLineAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\HorizontalGroupAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\HelpBoxAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\LucidEditorUtility.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_FishingFx.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Utils\InspectorPropertyUtil.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\IndentAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\OnValueChangedAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\AssetsOnlyAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageV3Diag.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\LucidEditor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Experimental\Toolbar.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\EditorIcons.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Editor\ElevatorEditor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Catch04.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\FoldoutGroupAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageV3Builder.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Utils\ReflectionUtil.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\DisableInPlayModeAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Ground.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Experimental\TextFieldPopup.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\EditorColors.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_ExtrasArt.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\HideIfAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Experimental\TreeMenu.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Pathfinding.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\LucidEditorGUI.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\GUIColorAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\DisableIfAttributeProcessor.cs" />
@@ -114,6 +129,8 @@
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\InspectorProperty\NonSerializedProperty.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\HelpBoxIfAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\BlockquoteAttributeProcessor.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Life.cs" />
+    <Compile Include="Assets\_Data\Editor\VillageNatural_Art.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\PropertyOrderAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\LabelWidthAttributeProcessor.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Editor\Attributes\SectionHeaderAttributeProcessor.cs" />
@@ -498,6 +515,10 @@
     </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.4\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.TextureAssets">
@@ -1116,12 +1137,20 @@
       <HintPath>Library\ScriptAssemblies\Unity.2D.Aseprite.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="MCPForUnity.Editor">
+      <HintPath>Library\ScriptAssemblies\MCPForUnity.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MCPForUnity.Runtime">
+      <HintPath>Library\ScriptAssemblies\MCPForUnity.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="PsdPlugin">

@@ -13,11 +13,15 @@ public class UICenterFishingAchivement : StandMonoBehaviour
 
     [SerializeField] protected float _TimeDelayDisablePanel = 3f;
 
+    [SerializeField] protected UIFishingAchievementFx _Fx;     // hiệu ứng hiện / tắt bảng, không có thì bật tắt thẳng như cũ
+
+    public static event Action OnPanelClosed;                   // bảng "Câu được" đã tắt hẳn: LakeFishingManager cho nhân vật ngồi câu lại
+
     protected override void ResetValue()
     {
         base.ResetValue();
 
-        this.ScheduleDisablePanel();
+        this.RefreshStatePanel(false);                           // lúc mới bật: ẩn ngay, không chạy hiệu ứng tắt
     }
 
     protected override void Start()
@@ -54,6 +58,8 @@ public class UICenterFishingAchivement : StandMonoBehaviour
         base.LoadComponents();
 
         this.LoadTextShowCountFishAchivement();
+
+        if (this._Fx == null) this._Fx = GetComponent<UIFishingAchievementFx>();
     }
 
     protected virtual void LoadTextShowCountFishAchivement()
@@ -80,12 +86,17 @@ public class UICenterFishingAchivement : StandMonoBehaviour
 
         if (PlayerCtrl.Instance.PlayerInventory == null) return;
 
-        if (amountChanged == 0) return;
+        // chỉ khi câu được thêm cá; bán cá ở chợ (số âm) không hiện bảng "Câu được"
+        if (amountChanged <= 0) return;
 
-        this._txt_fishCountText.SetText("x" + amountChanged.ToString());
+        this._txt_fishCountText.SetText("x " + amountChanged.ToString());
 
         this.RefreshStatePanel(true);
 
+        if (this._Fx != null) this._Fx.Play(amountChanged);
+
+        // câu liên tiếp: hẹn giờ tắt tính lại từ lần mới nhất, không để lần cũ tắt bảng giữa chừng
+        CancelInvoke(nameof(this.ScheduleDisablePanel));
         Invoke(nameof(this.ScheduleDisablePanel), this._TimeDelayDisablePanel);
     }
 
@@ -98,6 +109,13 @@ public class UICenterFishingAchivement : StandMonoBehaviour
     }
     private void ScheduleDisablePanel()
     {
+        if (this._Fx != null) this._Fx.Hide(this.ClosePanel);
+        else this.ClosePanel();
+    }
+
+    private void ClosePanel()
+    {
         this.RefreshStatePanel(false);
+        OnPanelClosed?.Invoke();
     }
 }

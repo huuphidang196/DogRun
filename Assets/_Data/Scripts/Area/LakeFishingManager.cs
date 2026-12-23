@@ -15,7 +15,23 @@ public class LakeFishingManager : StandMonoBehaviour
     public bool IsAutoFishing => this.isAutoFishing;
 
     [Header("OutSide")]
-    [SerializeField] protected Vector3 _Pos_Player_Fishing = new Vector3(32f, -28f, 0);
+    [SerializeField] protected Vector3 _Pos_Player_Fishing = new Vector3(74f, -30f, 0);
+    [SerializeField] protected int _FishingFaceDir = 1;               // hướng mặt nước so với chỗ ngồi câu: 1 = bên phải, -1 = bên trái
+    public int FishingFaceDir => this._FishingFaceDir >= 0 ? 1 : -1;
+
+    [Header("Catch (ăn mừng trước khi hiện bảng Câu được)")]
+    [SerializeField] protected int _BigCatchMinFish = 3;            // câu được từ chừng này con trở lên: đứng bật dậy giơ cá, ít hơn: ngồi ôm cá
+    [SerializeField] protected float _CelebrateTime = 1.8f;         // từ lúc cá cắn câu tới lúc hiện bảng (ngồi ôm cá), khớp clip Player_04_Catch 1,3 giây + 0,5 giây ôm cá
+    [SerializeField] protected float _CelebrateBigTime = 2.3f;      // như trên khi đứng dậy mừng
+    [SerializeField] protected float _PanelWaitMax = 8f;            // bảng không báo đã tắt thì sau chừng này giây vẫn câu tiếp
+
+    private bool _isCatching;
+    private bool _isBigCatch;
+    private bool _panelClosed;
+    private Coroutine _catchRoutine;
+
+    public bool IsCatching => this._isCatching;                     // từ lúc cá cắn câu tới khi bảng Câu được tắt
+    public bool IsBigCatch => this._isBigCatch;
 
     protected override void LoadComponents()
     {
@@ -43,6 +59,11 @@ public class LakeFishingManager : StandMonoBehaviour
 
     public virtual bool SetAutoFishing() => this.isAutoFishing = !this.isAutoFishing;
 
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        UICenterFishingAchivement.OnPanelClosed += this.HandlePanelClosed;
+    }
 
     private void Update()
     {
@@ -74,6 +95,7 @@ public class LakeFishingManager : StandMonoBehaviour
     {
         _isFishing = false;
 
+        // lượt đang ăn mừng (cá đã cắn câu) vẫn chạy hết để nhận cá, chỉ huỷ lượt chờ kế tiếp
         CancelInvoke(nameof(CatchFish));
     }
 
@@ -81,10 +103,14 @@ public class LakeFishingManager : StandMonoBehaviour
     {
         if (!_isFishing) return;
 
+        // đang ăn mừng thì lượt sau được hẹn khi bảng Câu được tắt
+        if (_isCatching) return;
+
         //Set pos
         PlayerCtrl.Instance.transform.position = this._Pos_Player_Fishing;
 
         float waitTime = _fishingConfigSO.RandomWaitTime;
+        CancelInvoke(nameof(CatchFish));
         Invoke(nameof(CatchFish), waitTime);
     }
 
@@ -98,21 +124,52 @@ public class LakeFishingManager : StandMonoBehaviour
             return;
         }
 
-        int fishAmount = _fishingConfigSO.RandomFishAmount;
+        if (_isCatching) return;
 
-        PlayerCtrl.Instance.PlayerInventory.AddItem(
-            ItemType.Fish,
-            fishAmount
-        );
+        _catchRoutine = StartCoroutine(this.CatchRoutine(_fishingConfigSO.RandomFishAmount));
+    }
 
-        // Lên lịch cho lượt câu tiếp theo.
+    // Cá cắn câu -> nhân vật giật cần, ăn mừng -> cộng cá (bảng Câu được hiện lúc này) -> chờ bảng tắt -> câu lượt sau
+    private IEnumerator CatchRoutine(int fishAmount)
+    {
+        _isCatching = true;
+        _isBigCatch = fishAmount >= this._BigCatchMinFish;
+        _panelClosed = false;
+
+        yield return new WaitForSeconds(_isBigCatch ? this._CelebrateBigTime : this._CelebrateTime);
+
+        bool added = PlayerCtrl.Instance != null &&
+                     PlayerCtrl.Instance.PlayerInventory != null &&
+                     PlayerCtrl.Instance.PlayerInventory.AddItem(ItemType.Fish, fishAmount);
+
+        // không cộng được cá thì không có bảng nào để chờ
+        float waited = 0f;
+        while (added && !_panelClosed && waited < this._PanelWaitMax)
+        {
+            waited += Time.deltaTime;
+            yield return null;
+        }
+
+        _isCatching = false;
+        _catchRoutine = null;
+
+        // Lên lịch cho lượt câu tiếp theo (nếu người chơi vẫn đang câu).
         ScheduleNextCatch();
+    }
+
+    private void HandlePanelClosed()
+    {
+        _panelClosed = true;
     }
 
     protected override void OnDisable()
     {
         base.OnDisable();
+        UICenterFishingAchivement.OnPanelClosed -= this.HandlePanelClosed;
         CancelInvoke(nameof(CatchFish));
+        if (_catchRoutine != null) StopCoroutine(_catchRoutine);
+        _catchRoutine = null;
+        _isCatching = false;
         _isFishing = false;
     }
 }

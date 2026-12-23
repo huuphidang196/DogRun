@@ -11,6 +11,8 @@ Shader "Village/Ground"
         _Bright ("Do sang", Range(.6,1.4)) = 1
         _Sat ("Do tuoi mau", Range(.5,1.5)) = 1
         _Macro ("Loang sang toi tren co", Range(0,1)) = .5
+        _EdgeTint ("Doi mau bong mep duong (0 = nhu cu)", Vector) = (0,0,0,0)
+        _TrackTint ("Doi mau vet xe (0 = nhu cu)", Vector) = (0,0,0,0)
     }
     SubShader
     {
@@ -27,7 +29,7 @@ Shader "Village/Ground"
             TEXTURE2D(_MaskA); SAMPLER(sampler_MaskA);
             TEXTURE2D(_MaskB); SAMPLER(sampler_MaskB);
             CBUFFER_START(UnityPerMaterial)
-            float4 _MapRect; float _Bright, _Sat, _Macro;
+            float4 _MapRect, _EdgeTint, _TrackTint; float _Bright, _Sat, _Macro;
             CBUFFER_END
             struct A { float4 p : POSITION; };
             struct V { float4 p : SV_POSITION; float2 w : TEXCOORD0; };
@@ -73,7 +75,7 @@ Shader "Village/Ground"
                 // đường đất: mép lượn theo bụi cỏ, có bóng đổ nhẹ của cỏ xuống đất
                 half3 d1 = S(1, p * .125, dx * .125, dy * .125);
                 float dd = dirt + (gl - .38) * .55;
-                half3 soilc = d1 * (1 + .10 * tone) * lerp(.80, 1, smoothstep(.0, .65, -dd)) * lerp(1, .93, b.b);
+                half3 soilc = d1 * (1 + .10 * tone) * lerp(.80 + _EdgeTint.rgb, half3(1, 1, 1), smoothstep(.0, .65, -dd)) * lerp(half3(1, 1, 1), .93 + _TrackTint.rgb, b.b);
                 c *= 1 + .10 * smoothstep(1.0, .1, dd) * step(0, dd);
                 c = lerp(c, soilc, smoothstep(aa, -aa, dd));
 

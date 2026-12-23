@@ -63,6 +63,7 @@
     <Compile Include="Assets\_Data\Scripts\Character\Player\Action\PlayerPlantActionManager.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\TopDownCharacterController.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\ObjMovementModel.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Language\LanguageManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogStunState.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerActionManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\Action\PlayerThrowItemAction.cs" />
@@ -70,6 +71,7 @@
     <Compile Include="Assets\_Data\Scripts\UI\Camera\CameraFollower.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Elevator.cs" />
     <Compile Include="Assets\_Data\Scripts\Area\LakeFishingManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Npc\NpcGreeting.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\PlotHighLightCountFly.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjModel.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\ActiveUIButton.cs" />
@@ -78,7 +80,6 @@
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HelpBoxAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerCtrl.cs" />
     <Compile Include="Assets\_Data\Scripts\Area\AreaManager.cs" />
-    <Compile Include="Assets\_Data\Resources\SO\System\Language\LanguageData.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogReturnHomeState.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonPlantParent.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerInventory.cs" />
@@ -127,6 +128,7 @@
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjInteraction.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameDataManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableDespawn.cs" />
+    <Compile Include="Assets\_Data\Scripts\Environment\Railway\TrainController.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\IndentAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ItemExchangeManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogCtrlAbstract.cs" />
@@ -146,6 +148,7 @@
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Enum.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\FarmingPlantAbstract.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButtonUIActive.cs" />
+    <Compile Include="Assets\_Data\Resources\SO\System\Language\LanguageConfigSO.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButtonUIActiveParent.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ItemButtonExchangeManager.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\BaseText.cs" />
@@ -167,6 +170,7 @@
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableCtrl.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HorizontalGroupAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\ButtonSwapManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Environment\Railway\RailCrossing.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerCtrlAbstract.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerMovement.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\BoxGroupAttribute.cs" />
@@ -176,6 +180,7 @@
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\TextShowCountItem.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\1.Spawner\DogSpawner.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerWallet.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Center_UI\UI_Fishing_Achivements\UIFishingAchievementFx.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogAttackState.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjMovement.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\DisableIfAttribute.cs" />
@@ -193,6 +198,7 @@
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameController.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\BlockquoteAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonThrowParent.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Language\LocalizedText.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\BoundingPlatform.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HideMonoScript.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogJumpingAbility.cs" />
@@ -205,6 +211,7 @@
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ValidateInputAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjDespawnByTime.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\LabelWidthAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\PlantActionButton.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ExchangePanelManager.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\MovingPlatform.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\CameraFollow.cs" />
@@ -219,6 +226,8 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Cainos\Third Party\Lucid Editor\License.txt" />
+    <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_CloudShadow.shader" />
+    <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_Ground.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
@@ -228,16 +237,20 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
     <None Include="Assets\Cainos\Pixel Art Top Down - Basic\Shader\SH Sprite Shadow.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_SpriteWind.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_FlagWave.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
+    <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_EdgeStrip.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\Baloo2_ExtraBold_Unity_Package\README.txt" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
+    <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_Water.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
     <None Include="Assets\Cainos\Pixel Art Top Down - Basic\Shader\SH Sprite Shadow Mask.shader" />
@@ -573,6 +586,10 @@
     </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.4\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Pathfinding.Ionic.Zip.Reduced">
@@ -1163,12 +1180,20 @@
       <HintPath>Library\ScriptAssemblies\Unity.2D.Aseprite.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="MCPForUnity.Editor">
+      <HintPath>Library\ScriptAssemblies\MCPForUnity.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MCPForUnity.Runtime">
+      <HintPath>Library\ScriptAssemblies\MCPForUnity.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="PsdPlugin">

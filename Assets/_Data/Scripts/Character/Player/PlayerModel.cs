@@ -60,15 +60,60 @@ public class PlayerModel : ObjMovementModel
     // ================= ANIMATION =================
     protected virtual void ProcessAnimation()
     {
-        bool isFishing = AreaManager.Instance != null &&
-                     AreaManager.Instance.LakeFishingManager != null &&
-                     AreaManager.Instance.LakeFishingManager.IsAutoFishing;
+        LakeFishingManager lake = AreaManager.Instance != null ? AreaManager.Instance.LakeFishingManager : null;
+        bool isFishing = lake != null && lake.IsAutoFishing;
 
         isRun = !_isThrowing && !isFishing && _moveInput != Vector2.zero;
 
         this._Char_Animator.SetBool("Run", isRun);
         this._Char_Animator.SetBool("Throw", isThrow);
         this._Char_Animator.SetBool("Fishing", isFishing);
+
+        // ngồi câu luôn quay ra mặt nước, không theo hướng lúc chạy tới (cần, phao, cá vọt lên phải nằm trên nước)
+        if (isFishing && !_isThrowing) this.ApplyFlip(lake.FishingFaceDir);
+
+        this.ProcessCatchAnimation(lake);
+    }
+
+    // ================= CATCH (câu được cá) =================
+    [SerializeField] protected bool isCatch = false;
+    private bool _wasCatching;
+    private RuntimeAnimatorController _catchParamOwner;
+    private readonly HashSet<int> _animParams = new HashSet<int>();
+    private static readonly int CATCH = Animator.StringToHash("Catch");
+    private static readonly int CATCH_BIG = Animator.StringToHash("CatchBig");
+    private static readonly int CATCH_START = Animator.StringToHash("CatchStart");
+
+    // Cá cắn câu: bật CatchStart một lần để vào chuỗi giật cần, giữ Catch tới khi bảng Câu được tắt.
+    // Animator cũ (Sprite_Model_03) không có các tham số này thì bỏ qua, không báo lỗi.
+    protected virtual void ProcessCatchAnimation(LakeFishingManager lake)
+    {
+        isCatch = lake != null && lake.IsCatching;
+
+        if (this.HasAnimParam(CATCH))
+        {
+            this._Char_Animator.SetBool(CATCH, isCatch);
+            if (this.HasAnimParam(CATCH_BIG)) this._Char_Animator.SetBool(CATCH_BIG, isCatch && lake.IsBigCatch);
+            if (this.HasAnimParam(CATCH_START))
+            {
+                if (isCatch && !_wasCatching) this._Char_Animator.SetTrigger(CATCH_START);
+                if (!isCatch) this._Char_Animator.ResetTrigger(CATCH_START);
+            }
+        }
+
+        _wasCatching = isCatch;
+    }
+
+    protected bool HasAnimParam(int hash)
+    {
+        RuntimeAnimatorController ctrl = this._Char_Animator.runtimeAnimatorController;
+        if (ctrl != _catchParamOwner)
+        {
+            _animParams.Clear();
+            if (ctrl != null) foreach (AnimatorControllerParameter p in this._Char_Animator.parameters) _animParams.Add(p.nameHash);
+            if (_animParams.Count > 0) _catchParamOwner = ctrl;            // animator chưa sẵn sàng (chưa có tham số) thì frame sau đọc lại
+        }
+        return _animParams.Contains(hash);
     }
     // 👉 Override: khi đang ném thì KHÔNG cho movement tự flip nữa (giữ hướng đã quay về chó)
     protected override void ProcessFlipModel()
