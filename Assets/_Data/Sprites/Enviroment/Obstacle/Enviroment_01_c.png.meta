@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: 25d825fd140d60247aead3a59c22f31b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enviroment_01_c_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 737
+        width: 560
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78081093f65149439608a36ae0c34e7
+      internalID: -1313204368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_1
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 724
+        width: 423
+        height: 291
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 140.5, y: 145.5}
+        - {x: -163.5, y: 145.5}
+        - {x: -189.5, y: 132.5}
+        - {x: -211.5, y: 115.5}
+        - {x: -211.5, y: -143.5}
+        - {x: -202.5, y: -145.5}
+        - {x: 188.5, y: -145.5}
+        - {x: 211.5, y: -124.8858}
+        - {x: 211.5, y: 95.5}
+        - {x: 183.5, y: 137.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375a5cb3d123f7d4f90143c418a184a0
+      internalID: -1869362760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_2
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 736
+        width: 534
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 267, y: 78}
+        - {x: 260, y: 92}
+        - {x: 206, y: 135}
+        - {x: -245, y: 135}
+        - {x: -267, y: 115}
+        - {x: -267, y: -55}
+        - {x: -230, y: -105}
+        - {x: -140, y: -135}
+        - {x: 238, y: -135}
+        - {x: 267, y: -111}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 238fd969e266c6a459f620ae70ab9895
+      internalID: -758163638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 557
+        width: 225
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -54.5, y: -73}
+        - {x: -97.5, y: -41}
+        - {x: -111.5, y: 45}
+        - {x: -79.5, y: 85}
+        - {x: -51.044464, y: 66.50964}
+        - {x: 96.5, y: 68}
+        - {x: 100.5, y: -57}
+        - {x: 72.5, y: -75}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e932b0cae086d54b8475f6a3a6b00d7
+      internalID: 34728764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_4
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 555
+        width: 226
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -62, y: -80}
+        - {x: -100, y: -36}
+        - {x: -98, y: 68}
+        - {x: 105, y: 68}
+        - {x: 105, y: -80}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034c9039334478145b3ea5881bc454ba
+      internalID: -1203503717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_5
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 192
+        width: 213
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1933fe2e5fbe1c45bfa33346cfd8c39
+      internalID: -1246811275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_6
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 194
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19890193c16e0384fb5bc3d8c9c76741
+      internalID: -1290586154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_7
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 244
+        width: 68
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2e86fc4a0df5048aac57577f0c5d33
+      internalID: 1010168845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_8
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 245
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fcc46dff3eef5c41a1c66e38275b249
+      internalID: -778034345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 195
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2f56b13641c58409918ff5c890d6d9
+      internalID: -633994041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_10
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 196
+        width: 56
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4548c3dc479ee54e93a51933cbabb00
+      internalID: -600320592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_11
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 205
+        width: 121
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5bd6053da6afa4bbcc259c00d06310
+      internalID: -1513174242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_12
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 327
+        width: 57
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f577ef2f7566824680126f4b21a7748
+      internalID: -41126350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_13
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 206
+        width: 81
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7803c00ca71c30f4b829916c102310ee
+      internalID: -1894114193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_14
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 556
+        width: 261
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56.5, y: 87}
+        - {x: -130.5, y: 87}
+        - {x: -130.5, y: -21}
+        - {x: -123.5, y: -57}
+        - {x: -102.5, y: -87}
+        - {x: 130.5, y: -87}
+        - {x: 130.5, y: 73}
+      physicsShape:
+      - - {x: -114.5, y: -58}
+        - {x: -117.5, y: 58}
+        - {x: 109.5, y: 58}
+        - {x: 106.5, y: -69}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 741ada7a1b98740408ef75dd7c0d06dd
+      internalID: -209901699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_15
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 555
+        width: 400
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 98.06958, y: 101.5}
+        - {x: 73, y: 101.5}
+        - {x: 28, y: 64.5}
+        - {x: -123.01294, y: 65.16235}
+        - {x: -200, y: 25.5}
+        - {x: -200, y: -80.5}
+        - {x: -138, y: -101.5}
+        - {x: 200, y: -101.5}
+        - {x: 200, y: 74.5}
+      physicsShape:
+      - - {x: -179, y: -84.5}
+        - {x: -194, y: -40.5}
+        - {x: -179, y: 57.5}
+        - {x: 96, y: 57.5}
+        - {x: 191, y: -0.5}
+        - {x: 200, y: -76.5}
+        - {x: 96, y: -84.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b7d22162845c942a17731198461c00
+      internalID: -1418040671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enviroment_01_c_16
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 557
+        width: 371
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -160.26685, y: 87}
+        - {x: -185.5, y: 40}
+        - {x: -185.5, y: -38}
+        - {x: -122.5, y: -87}
+        - {x: 185.5, y: -87}
+        - {x: 185.5, y: 51}
+        - {x: 109.5, y: 87}
+      physicsShape:
+      - - {x: -109.5, y: -77}
+        - {x: -170.5, y: 2}
+        - {x: -166.5, y: 72}
+        - {x: 97.5, y: 75}
+        - {x: 180.5, y: 38}
+        - {x: 180.5, y: -77}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78bea67e55484504f9066594da1a7b62
+      internalID: -274746056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Enviroment_01_c_0: -1313204368
+      Enviroment_01_c_1: -1869362760
+      Enviroment_01_c_10: -600320592
+      Enviroment_01_c_11: -1513174242
+      Enviroment_01_c_12: -41126350
+      Enviroment_01_c_13: -1894114193
+      Enviroment_01_c_14: -209901699
+      Enviroment_01_c_15: -1418040671
+      Enviroment_01_c_16: -274746056
+      Enviroment_01_c_2: -758163638
+      Enviroment_01_c_3: 34728764
+      Enviroment_01_c_4: -1203503717
+      Enviroment_01_c_5: -1246811275
+      Enviroment_01_c_6: -1290586154
+      Enviroment_01_c_7: 1010168845
+      Enviroment_01_c_8: -778034345
+      Enviroment_01_c_9: -633994041
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

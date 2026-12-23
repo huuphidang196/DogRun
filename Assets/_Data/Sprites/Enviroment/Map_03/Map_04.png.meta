@@ -1,0 +1,4627 @@
+fileFormatVersion: 2
+guid: 49831100c48ed3b46a5043a72622064f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 78
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Map_04_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44926b29bf99c1e499c4b744bc32187f
+      internalID: -960074663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_1
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5f0dce088f4b644eb54a9afd62b59db
+      internalID: -2038980854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ceea995db29ee043b9076f896489d53
+      internalID: -2065648138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_3
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7678a609862ee340bf1816294050dff
+      internalID: 1222963155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_4
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f80b18855d2a54999e7867d32eeba0
+      internalID: -1509085893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_5
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8bb7a1ebe2ff1448a09dd1179ea490d
+      internalID: 1670215626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_6
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a64001fcc940d3a4ab8d49686d2de44d
+      internalID: 1309164922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_7
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49320e586903096489bcaaadf4be27ce
+      internalID: 1245734789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_8
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9496dd715eadc439208b1a4164a62b
+      internalID: -729157747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_9
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cfa464980b035b45b0f2996a8c7f47c
+      internalID: 2122597935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_10
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dbaa2f4f25c03c4faa01367cf131fb7
+      internalID: -1094128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_11
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1327
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10a31b8403340ac4b9f13b2bcd3b6320
+      internalID: -1293813690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_12
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776552eb124438844b66860bbd87ab42
+      internalID: -1578535483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_13
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eea9183b5f24574f82a06afba2dbc5d
+      internalID: -886631544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_14
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01526d0de8b2503408dddf3a9d5fdb30
+      internalID: -2120257705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_15
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42025c808330a343aada3f836500a50
+      internalID: -2001313193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_16
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e99707590cc1b1a4bb8957d64b7a3e6f
+      internalID: 761330181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_17
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88dd781f54fd5e940a5f36cecc5e5ff8
+      internalID: 903851929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_18
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b0d437f8091624aac4460978fb106c
+      internalID: -233684161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_19
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63bb2ed1d2bb97944a9bb6f975bd083b
+      internalID: -1851238688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_20
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad331e460fc129145b09f5fef1d828e4
+      internalID: -559933156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_21
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef36567a52b870409f9ea03455b87cc
+      internalID: -842262555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_22
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a405bbec221ae4684f8ae15ea01470
+      internalID: 2076550045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_23
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1249
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56217bd48bf73f84784c7a7805267c0f
+      internalID: -2083763446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_24
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b200377706cc15943b5ca9eadae794d9
+      internalID: -824482723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_25
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d040dac1c2a070144966f6714b46bee4
+      internalID: 1049836133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_26
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944c46c9e99e4af4da34473d28fc0006
+      internalID: 764688408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_27
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 826871054c9543c4ca7b8f3417a5927a
+      internalID: -1569145791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_28
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02c12385a46b7543ad12ec6b39709ea
+      internalID: -2014374474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_29
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab10ac168a0aaf43a9092a8af57493f
+      internalID: 99089092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_30
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdb7c378d62b2b84cae5a9f1b14655e4
+      internalID: -269517387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_31
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cf89591c74cfd4c8043aeaf8295094
+      internalID: 1648189786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_32
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce5993a800d474243900aea021a93a5a
+      internalID: 946837057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_33
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbbcfbf0aad32334b97fdea6decd3ec4
+      internalID: 254283055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_34
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f3fbb73abd07d45ada20d7b8b200f0
+      internalID: 992673734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_35
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1171
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe936145be09eb24f876f88198a5188f
+      internalID: -391471118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_36
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd9978ac987188498949f6fa4f638e7
+      internalID: 304420306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_37
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7952d85bbd125e7468229d6a20622d08
+      internalID: 693065788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_38
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc4d34fa5fb88f948bbf13fa36df0520
+      internalID: -647551379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_39
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49a56aba0378d24fb5ff4d26aad3a75
+      internalID: 444192653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_40
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f68cb631e28f0e4ba857ae97cf2c538
+      internalID: -159543822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_41
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dacf6ca5d6b13941b2acea03d509421
+      internalID: -782993902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_42
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 718cf759e56598246ab5af64e50643d2
+      internalID: -1218901579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_43
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63dc119127fc7e54885ff622b9f0f688
+      internalID: 253098335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_44
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63c67d650a138bb4c905be07b181700e
+      internalID: 956531785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_45
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e6940e55d9a9643ae06e50b739d30f
+      internalID: 4803252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_46
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb3d5b59cc9e554da0311491911ed07
+      internalID: 356128723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_47
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1093
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0b6390f45dfc748b7a850920a9e227
+      internalID: -1454102332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_48
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e095f75709b7df47bbdb082c60463b6
+      internalID: -1972489817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_49
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec424b8c1e129db4a9a6f71b697eeae7
+      internalID: -1129938965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_50
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d09ae790d339fe49aba38fd26497889
+      internalID: -1879856376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_51
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b05efeb84bf3e49804d2952b77aed0
+      internalID: -1530898205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_52
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29d2a7a23d240844691f352b508602e6
+      internalID: 1531389010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_53
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971ff36269dce534d964a6a86bb040c3
+      internalID: -387485772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_54
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4d81b78787ed574a84e39263a534a8a
+      internalID: -1481477966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_55
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f7769427584ed4b8b044770ea3a617
+      internalID: 615903182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_56
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d554be2e6f261e40b5b175c0b950288
+      internalID: -1759400681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_57
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb009fe5cfcc884b8d3eded326d09f4
+      internalID: 656211285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_58
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c9bd83c11fb864da1b280718f3f197
+      internalID: -1921455379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_59
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1015
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424a1ff5c0381c5419baac1fb6be7a7b
+      internalID: 867791038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_60
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 561b8861aa532124ea5abaf9b6963bd8
+      internalID: 1816242374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_61
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4512a7fd5e73eca4eb8a4661aed15dc3
+      internalID: 2077032349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_62
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882abfa913b6d9b4c91ef3e135ca6f01
+      internalID: 372090006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_63
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858a97f56038ceb4bb8cb8ea36fd6a55
+      internalID: 1349648346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_64
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf13b40c4733a241bd79a71cb9ca565
+      internalID: 133893690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_65
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec0afacb54a37f548ab48e191ef1a677
+      internalID: 1023424722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_66
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90d52c75d1e970c48adc273dee7306d6
+      internalID: -1309554418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_67
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fa9732693c1d6e4a805fc3893e9a352
+      internalID: 595180547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_68
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b77914fee66d2ff4e89b59e8710d1e86
+      internalID: -1927935520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_69
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df404a745fcc3c64fbf9fa92c8389998
+      internalID: -596122069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_70
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786fe623d908a6e408bf9e05cdba0228
+      internalID: 2846442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_71
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 937
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19234c0ddc72168419cf1e2f1cc15af0
+      internalID: -1615847156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_72
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffcb816977537c241b8ccb9ff9f10a8c
+      internalID: 1558129118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_73
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db244e7dfc4784e44a1a6a2914e2e27d
+      internalID: 1726403187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_74
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09af1f098ed221f4299180b2537eee10
+      internalID: -1549283721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_75
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c53629ee63d84e439ab6f9280557eee
+      internalID: -55348285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_76
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407e5a27f87826f43a37e731222936ca
+      internalID: 1771939982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_77
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7c56e76c362b44eb564473ae6f1e89
+      internalID: -1485093304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_78
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b4098f3e33a8a44b13d0f792177bbe
+      internalID: 1686547987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_79
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebc27f7403e6bc4b9a967f8a5fbbb1c
+      internalID: -1698979687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_80
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91292f3234783844090bc30ec07cc17d
+      internalID: 774116554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_81
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a81a6542ed2c3146bedb05b58135e6b
+      internalID: 1629104705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_82
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86c9f798c105e7c479810ac40b4478cf
+      internalID: 366135943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_83
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 859
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11689b0fe11f1e44cb8693ddd4092439
+      internalID: 1039503698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_84
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db9edf5f049fd4243ad24ac49399cedc
+      internalID: -398494633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_85
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1edce1e39cdb4004a9db8fc7c4e1d47e
+      internalID: 2024758458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_86
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10126e62efece2a46bd77762871e91f8
+      internalID: 1705811605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_87
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d4f88b7c5f0ee47ad52e79f68c2d05
+      internalID: 92921227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_88
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db25e468348850e4c997e15f30b3af66
+      internalID: 2097632181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_89
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a5840711001db2428c3282f5018e1f3
+      internalID: -629646680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_90
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e9153b81ad7fe744acfb411e479295b
+      internalID: -1470331506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_91
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d356feb797936b40bbfcd95bcdd617c
+      internalID: -972644258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_92
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0885a34533f759a4897db5d982db070f
+      internalID: 1233319275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_93
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35260c622a245244f89b35c733ffb7f8
+      internalID: 634062005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_94
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde704b397ad35f49936596395587259
+      internalID: 876850012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_95
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 781
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c62ec74212d53746a503b1a5ac7800b
+      internalID: -1285782372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_96
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b41ecbb6b0c08cf438d4660745581d9f
+      internalID: -1920813217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_97
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5333091f6258ff479f4087f256b38c9
+      internalID: 1658858215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_98
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d460086b3d98bb4cbed8653f0acff36
+      internalID: -1023450445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_99
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874125e9f315bee4da51a81db053a733
+      internalID: -1118652203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_100
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd38936235eab4347a0c8e1a45689052
+      internalID: -1089905067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_101
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 833e9d4fda01d644b9557e9f58881603
+      internalID: -1766772377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_102
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102eec05a8490da41b8e8ed20138b835
+      internalID: 250226290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_103
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0442a6e43f66c724184374717ea8c385
+      internalID: 813857529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_104
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c80f3fd98596045a915b502ceec827
+      internalID: -1600845095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_105
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6221b00ddd6f541981b1b5977b1160
+      internalID: 924162531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_106
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95f01ed6a2dbef4bb0c2363ed8d42f0
+      internalID: 1206168955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_107
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 703
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96b710d7628c4a840985c30d634e3c1d
+      internalID: -320709843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_108
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201dc99258f1f64449d02c15f61cf2da
+      internalID: -223961164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_109
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3470ab3288a657345b76459cf4019ace
+      internalID: -516223023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_110
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de41b82c8b985a43b1f10619d498763
+      internalID: -473867876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_111
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54cb2ba52f404b74e8a57566b8ed9dca
+      internalID: -1020213874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_112
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa9850a5263706479001b911ac740c3
+      internalID: 617178900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_113
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f6f33e83941cb44a47c4f12ae8c07e
+      internalID: -610096518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_114
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44eee06bb06c43546b6d6ec7dd82c9ab
+      internalID: -1561757988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_115
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c0bf0ba7673f4469e65ebc2742a326
+      internalID: -2144049359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_116
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e85ff1e4afadb64aa0f72b3bedbfc49
+      internalID: 2125040098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_117
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7196a463ac2522b43898e366f3884e1b
+      internalID: -1686149591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_118
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc45740130e76434fad91246ede30721
+      internalID: 2067040695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_119
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 625
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06c4d4e74c5dfe74faf132449bca184c
+      internalID: 1094923526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_120
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c97fde8983e71141bfe281cff2fb95d
+      internalID: -695032941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_121
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7904e132a95034a45a46723b3329d6e4
+      internalID: 1894431179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_122
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d57deec40a361c042b5bb7174c004d15
+      internalID: -1501081649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_123
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d772d2edeb846ab4ab749c8f429a2cd0
+      internalID: 283794601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_124
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882221673a4bc0345adb31083da90dce
+      internalID: 2128657713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_125
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c2354191d3c504b9db80b2465ea095
+      internalID: -1250873830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_126
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c659e80ac353946bfa10079a12d292
+      internalID: 1884658794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_127
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87c8a85b530bd89479321a96071adb73
+      internalID: -855113546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_128
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf81a000d844354d835bf4c5f32c255
+      internalID: -916909842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_129
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6e2075ab016bb4f8ac5e7b0ed651d5
+      internalID: 2009377754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_130
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6a90708168861d46b91e6aa7a757d60
+      internalID: 2007142747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_131
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 547
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81cdc267f9c03054f8a5122f72a6d783
+      internalID: 349457091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_132
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218cfb69bbd1df047b8f3f8285b7204d
+      internalID: -314492038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_133
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce04f2798acd944d853f87659966956
+      internalID: 1788754072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_134
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a73aa1eb8c5ff743931eb66e4430e00
+      internalID: 365676632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_135
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba1a29b40572fb479478f0e61bb61a4
+      internalID: -172473186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_136
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb78479969e9f644ab8f786cbf8666f
+      internalID: -1167319358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_137
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c94f7d2e225504992dc4ffa7abc1e1
+      internalID: 1796649266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_138
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4043899f72cbe074f81f195d8401cb74
+      internalID: 798741200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_139
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965b926d8595cd142b2db4c861c1126b
+      internalID: 311968713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_140
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50af84f179e755b42abba3d3c1728d48
+      internalID: 675726032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_141
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 137c16eacb53ecc45a5296cdcae679d8
+      internalID: -564581916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_142
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a44dc9dd3a4954d4aa064d8a7e214498
+      internalID: 1413559932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_143
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 469
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991982056877b80448517d16b76da50f
+      internalID: 634477692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_144
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0e26ee0cab7ce64c80e126a081fce7f
+      internalID: -445169076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_145
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5793c2b7f97194f4a9186471231010cd
+      internalID: 621066542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_146
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc68f0b589cf35046a0a2130f71c76cf
+      internalID: 151583834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_147
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c916ed59dd7695f458036203e8b7105e
+      internalID: 904413590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_148
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1ecfa21e3cc6040b8e30383dd058fb
+      internalID: 776722279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_149
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d936c4e0311a27544ba6b844f2d3cbf4
+      internalID: -212083215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_150
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e427a33307053049b8815f7a82cba9d
+      internalID: -906989079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_151
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c768183eab1d844290325f84b777d6e
+      internalID: -1033682551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_152
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ebae590073f3d4f8df5a7259c16a64
+      internalID: -837860417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_153
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e30d08f6c6887f44bbec00c315abc2f
+      internalID: -545546598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_154
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44f86a2fe9b90c408b8f2c8073a96eb
+      internalID: 1921246321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_155
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 391
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4b9064101fe744589a640f6668109f
+      internalID: 1744724884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_156
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d75bea64c9526949b21122b816e9988
+      internalID: -1788674674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_157
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 661208e23a59dc346a386a1e52252180
+      internalID: -1796338586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_158
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a854116e778c8c4fb2beb5ee279ef08
+      internalID: -1959251524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_159
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087a345e1e1530d4f8f22bead1d6cdcf
+      internalID: -35946905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_160
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec16381dc76d4bc4c969cd60bec7d119
+      internalID: -901126803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_161
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f714fa36a3dfb3499fe946544f56735
+      internalID: 500796535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_162
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ee1d6c1f5253f4ebc07e6ac5fd5913
+      internalID: -1091335226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_163
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b7585c3c75f6bb4eb48c7a4625bc407
+      internalID: -1801421765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_164
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7e3e4ad39700c54d9356aaaecb6055c
+      internalID: 1078709149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_165
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d5ce71532a5624fb98b62c01b493ae
+      internalID: -1400473541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_166
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c0191f7e02f45408a56b47fb17a238
+      internalID: 1274248382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_167
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 313
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c50a5c38fea9b64191631999a6b625e
+      internalID: -621406564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_168
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad41c8cf530c54f41923833e6a6ab4d1
+      internalID: -296643516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_169
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd656e6956a66e4da29d1bcef941096
+      internalID: -1133662212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_170
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b895adbb9db54848bc22d62a6c50565
+      internalID: -1680076354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_171
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0677f3f4ffd89c40ba7faef2428ecf1
+      internalID: 675627168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_172
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7964510cef417934c9a4d0363184831c
+      internalID: 1655837178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_173
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20884e87384691442808034f6d25b427
+      internalID: 41154125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_174
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50cf6b63f4a1af428a93843ed544c61
+      internalID: -526055964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_175
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c1f096d6e13a54a853fa9b2ddfdc0a
+      internalID: 429654078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_176
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081294b4b312c4c4db586c72213fb8f2
+      internalID: 808365896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_177
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee90bd6ca67738c46b5a661dcae44dfe
+      internalID: 1919718686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_178
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17866cac579a6994ba8bd082e4757035
+      internalID: 864811753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_179
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 235
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea4e095f831d3d458b3f6fc6198f646
+      internalID: -2023980001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_180
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6a9670f2526a9b42bb5f3ae8b6c2d4e
+      internalID: 165706594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_181
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f9914af10d1e34f80c033c1d1da876
+      internalID: -18144841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_182
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eec3644d0b3cb743b41a8687f965cb9
+      internalID: -821824832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_183
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e253065dbe789fb45a53df26f7595869
+      internalID: -1409353229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_184
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171e2bbda2000d947901c721ed9cba99
+      internalID: 2144778706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_185
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd16320c3d4a1445825de3aa0f3dd37
+      internalID: -348907653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_186
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e41bb479e31724585602dd252bb89c
+      internalID: 838644105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_187
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966255ca9586b1d489ae1c92a0732202
+      internalID: 190323902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_188
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026a7e8f01a89574db7afe01e4f89905
+      internalID: -1991554521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_189
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb6182659eca1c44bc3af16bae0fc04
+      internalID: -1707805688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_190
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f48d9f4fe6f957479717255644ff3d8
+      internalID: -96939425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_191
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 157
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee157a690f4fb6a4b9a384f5369e9a5e
+      internalID: -1118869678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_192
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef77734204fe3a84c9b0a94b22dd7a89
+      internalID: -877913240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_193
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e2e9f24cf24ff439bde54ebb91e096
+      internalID: -2018807584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_194
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adde4c723d4632c4d916a68a90ffde9d
+      internalID: -615183719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_195
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d03a94c53ab3dd4189c24da4b6d86d3
+      internalID: -1842594376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_196
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb740ebeb2b46548874485ede3b807f
+      internalID: 1901999853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_197
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16febaeb018e4c2408d00cf86cec59c8
+      internalID: -809234493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_198
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b607111fb92ff4a97839af4f6d628f
+      internalID: -2077587770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_199
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f56375fc8770a864a83a2c47878f04e7
+      internalID: 2032670745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_200
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef51ec20abb5c6f479bdf0148beb8336
+      internalID: -605264441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_201
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5a57618652b8d4cb10ab642709b70c
+      internalID: -811845881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_202
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5f2731d2cf38524b87e7b6d8971ebbe
+      internalID: 925745607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map_04_203
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 79
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dda574a13cf5cfb40ac5ffb1624b06b2
+      internalID: 1415385676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Map_04_0: -960074663
+      Map_04_1: -2038980854
+      Map_04_10: -1094128
+      Map_04_100: -1089905067
+      Map_04_101: -1766772377
+      Map_04_102: 250226290
+      Map_04_103: 813857529
+      Map_04_104: -1600845095
+      Map_04_105: 924162531
+      Map_04_106: 1206168955
+      Map_04_107: -320709843
+      Map_04_108: -223961164
+      Map_04_109: -516223023
+      Map_04_11: -1293813690
+      Map_04_110: -473867876
+      Map_04_111: -1020213874
+      Map_04_112: 617178900
+      Map_04_113: -610096518
+      Map_04_114: -1561757988
+      Map_04_115: -2144049359
+      Map_04_116: 2125040098
+      Map_04_117: -1686149591
+      Map_04_118: 2067040695
+      Map_04_119: 1094923526
+      Map_04_12: -1578535483
+      Map_04_120: -695032941
+      Map_04_121: 1894431179
+      Map_04_122: -1501081649
+      Map_04_123: 283794601
+      Map_04_124: 2128657713
+      Map_04_125: -1250873830
+      Map_04_126: 1884658794
+      Map_04_127: -855113546
+      Map_04_128: -916909842
+      Map_04_129: 2009377754
+      Map_04_13: -886631544
+      Map_04_130: 2007142747
+      Map_04_131: 349457091
+      Map_04_132: -314492038
+      Map_04_133: 1788754072
+      Map_04_134: 365676632
+      Map_04_135: -172473186
+      Map_04_136: -1167319358
+      Map_04_137: 1796649266
+      Map_04_138: 798741200
+      Map_04_139: 311968713
+      Map_04_14: -2120257705
+      Map_04_140: 675726032
+      Map_04_141: -564581916
+      Map_04_142: 1413559932
+      Map_04_143: 634477692
+      Map_04_144: -445169076
+      Map_04_145: 621066542
+      Map_04_146: 151583834
+      Map_04_147: 904413590
+      Map_04_148: 776722279
+      Map_04_149: -212083215
+      Map_04_15: -2001313193
+      Map_04_150: -906989079
+      Map_04_151: -1033682551
+      Map_04_152: -837860417
+      Map_04_153: -545546598
+      Map_04_154: 1921246321
+      Map_04_155: 1744724884
+      Map_04_156: -1788674674
+      Map_04_157: -1796338586
+      Map_04_158: -1959251524
+      Map_04_159: -35946905
+      Map_04_16: 761330181
+      Map_04_160: -901126803
+      Map_04_161: 500796535
+      Map_04_162: -1091335226
+      Map_04_163: -1801421765
+      Map_04_164: 1078709149
+      Map_04_165: -1400473541
+      Map_04_166: 1274248382
+      Map_04_167: -621406564
+      Map_04_168: -296643516
+      Map_04_169: -1133662212
+      Map_04_17: 903851929
+      Map_04_170: -1680076354
+      Map_04_171: 675627168
+      Map_04_172: 1655837178
+      Map_04_173: 41154125
+      Map_04_174: -526055964
+      Map_04_175: 429654078
+      Map_04_176: 808365896
+      Map_04_177: 1919718686
+      Map_04_178: 864811753
+      Map_04_179: -2023980001
+      Map_04_18: -233684161
+      Map_04_180: 165706594
+      Map_04_181: -18144841
+      Map_04_182: -821824832
+      Map_04_183: -1409353229
+      Map_04_184: 2144778706
+      Map_04_185: -348907653
+      Map_04_186: 838644105
+      Map_04_187: 190323902
+      Map_04_188: -1991554521
+      Map_04_189: -1707805688
+      Map_04_19: -1851238688
+      Map_04_190: -96939425
+      Map_04_191: -1118869678
+      Map_04_192: -877913240
+      Map_04_193: -2018807584
+      Map_04_194: -615183719
+      Map_04_195: -1842594376
+      Map_04_196: 1901999853
+      Map_04_197: -809234493
+      Map_04_198: -2077587770
+      Map_04_199: 2032670745
+      Map_04_2: -2065648138
+      Map_04_20: -559933156
+      Map_04_200: -605264441
+      Map_04_201: -811845881
+      Map_04_202: 925745607
+      Map_04_203: 1415385676
+      Map_04_204: -676328033
+      Map_04_205: 1024780783
+      Map_04_206: 324365921
+      Map_04_207: -1509488706
+      Map_04_208: -1030142491
+      Map_04_209: 1454941224
+      Map_04_21: -842262555
+      Map_04_210: -1556152627
+      Map_04_211: 2024357035
+      Map_04_212: -926097067
+      Map_04_213: -2009796354
+      Map_04_214: -465489498
+      Map_04_215: -44869205
+      Map_04_22: 2076550045
+      Map_04_23: -2083763446
+      Map_04_24: -824482723
+      Map_04_25: 1049836133
+      Map_04_26: 764688408
+      Map_04_27: -1569145791
+      Map_04_28: -2014374474
+      Map_04_29: 99089092
+      Map_04_3: 1222963155
+      Map_04_30: -269517387
+      Map_04_31: 1648189786
+      Map_04_32: 946837057
+      Map_04_33: 254283055
+      Map_04_34: 992673734
+      Map_04_35: -391471118
+      Map_04_36: 304420306
+      Map_04_37: 693065788
+      Map_04_38: -647551379
+      Map_04_39: 444192653
+      Map_04_4: -1509085893
+      Map_04_40: -159543822
+      Map_04_41: -782993902
+      Map_04_42: -1218901579
+      Map_04_43: 253098335
+      Map_04_44: 956531785
+      Map_04_45: 4803252
+      Map_04_46: 356128723
+      Map_04_47: -1454102332
+      Map_04_48: -1972489817
+      Map_04_49: -1129938965
+      Map_04_5: 1670215626
+      Map_04_50: -1879856376
+      Map_04_51: -1530898205
+      Map_04_52: 1531389010
+      Map_04_53: -387485772
+      Map_04_54: -1481477966
+      Map_04_55: 615903182
+      Map_04_56: -1759400681
+      Map_04_57: 656211285
+      Map_04_58: -1921455379
+      Map_04_59: 867791038
+      Map_04_6: 1309164922
+      Map_04_60: 1816242374
+      Map_04_61: 2077032349
+      Map_04_62: 372090006
+      Map_04_63: 1349648346
+      Map_04_64: 133893690
+      Map_04_65: 1023424722
+      Map_04_66: -1309554418
+      Map_04_67: 595180547
+      Map_04_68: -1927935520
+      Map_04_69: -596122069
+      Map_04_7: 1245734789
+      Map_04_70: 2846442
+      Map_04_71: -1615847156
+      Map_04_72: 1558129118
+      Map_04_73: 1726403187
+      Map_04_74: -1549283721
+      Map_04_75: -55348285
+      Map_04_76: 1771939982
+      Map_04_77: -1485093304
+      Map_04_78: 1686547987
+      Map_04_79: -1698979687
+      Map_04_8: -729157747
+      Map_04_80: 774116554
+      Map_04_81: 1629104705
+      Map_04_82: 366135943
+      Map_04_83: 1039503698
+      Map_04_84: -398494633
+      Map_04_85: 2024758458
+      Map_04_86: 1705811605
+      Map_04_87: 92921227
+      Map_04_88: 2097632181
+      Map_04_89: -629646680
+      Map_04_9: 2122597935
+      Map_04_90: -1470331506
+      Map_04_91: -972644258
+      Map_04_92: 1233319275
+      Map_04_93: 634062005
+      Map_04_94: 876850012
+      Map_04_95: -1285782372
+      Map_04_96: -1920813217
+      Map_04_97: 1658858215
+      Map_04_98: -1023450445
+      Map_04_99: -1118652203
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

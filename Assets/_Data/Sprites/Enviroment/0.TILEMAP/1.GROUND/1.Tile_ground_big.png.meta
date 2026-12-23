@@ -1,0 +1,323 @@
+fileFormatVersion: 2
+guid: 817234a4acd13744ea9ecdc50594cdaa
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_5
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 255
+        width: 1
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 680180cf00da9174589d2bf36e41d59d
+      internalID: -1906090959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 64
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feaf54d3e5991fc478b625c5a287fe49
+      internalID: -5315988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 255
+        width: 64
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e66713152a5a74bbf3a47a21ca0a08
+      internalID: 1134392814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_18
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 255
+        width: 1
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcbd64848609cd74193b8b60c23782bd
+      internalID: -1999573056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_19
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 255
+        width: 1
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a9bb5bab77e3d4a86b73989db085a0
+      internalID: -708095383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_32
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 166
+        width: 1
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92b1b82b5110ae4d8b60bf28a467811
+      internalID: 1566993958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1.Tile_ground_big_33
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 166
+        width: 1
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e14cd5870933984f92072705fd5aa72
+      internalID: 799031329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      1.Tile_ground_big_0: 1071106784
+      1.Tile_ground_big_1: 1458756880
+      1.Tile_ground_big_10: 1419487178
+      1.Tile_ground_big_11: -1158218192
+      1.Tile_ground_big_12: 1216824707
+      1.Tile_ground_big_13: 1040268025
+      1.Tile_ground_big_14: -1869670727
+      1.Tile_ground_big_15: 150544312
+      1.Tile_ground_big_16: -1008039658
+      1.Tile_ground_big_17: 428560391
+      1.Tile_ground_big_18: -1999573056
+      1.Tile_ground_big_19: -708095383
+      1.Tile_ground_big_2: 654982303
+      1.Tile_ground_big_20: -329317211
+      1.Tile_ground_big_21: 1884386253
+      1.Tile_ground_big_22: 1195182383
+      1.Tile_ground_big_23: -806514953
+      1.Tile_ground_big_24: 957177475
+      1.Tile_ground_big_25: -785654433
+      1.Tile_ground_big_26: -1057698403
+      1.Tile_ground_big_27: -387796922
+      1.Tile_ground_big_28: 1418717670
+      1.Tile_ground_big_29: -372585995
+      1.Tile_ground_big_3: -649209703
+      1.Tile_ground_big_30: 441264793
+      1.Tile_ground_big_31: 1437515377
+      1.Tile_ground_big_32: 1566993958
+      1.Tile_ground_big_33: 799031329
+      1.Tile_ground_big_34: 1954854406
+      1.Tile_ground_big_35: 1837797556
+      1.Tile_ground_big_36: 280108285
+      1.Tile_ground_big_37: -172334888
+      1.Tile_ground_big_38: 1193403796
+      1.Tile_ground_big_39: 616156497
+      1.Tile_ground_big_4: 271901140
+      1.Tile_ground_big_40: -1804740834
+      1.Tile_ground_big_41: 1406898652
+      1.Tile_ground_big_42: -44699838
+      1.Tile_ground_big_43: 1979866855
+      1.Tile_ground_big_44: -1469252057
+      1.Tile_ground_big_45: -25324588
+      1.Tile_ground_big_46: -287514394
+      1.Tile_ground_big_47: 629958840
+      1.Tile_ground_big_48: -1211828416
+      1.Tile_ground_big_5: -1906090959
+      1.Tile_ground_big_6: -1371862108
+      1.Tile_ground_big_7: -5315988
+      1.Tile_ground_big_8: 1134392814
+      1.Tile_ground_big_9: 581674126
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
