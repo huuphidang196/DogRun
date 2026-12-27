@@ -1,0 +1,1408 @@
+{
+ "sheets": [
+  {
+   "ppu": 100,
+   "w": 1672,
+   "h": 941,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Begin_BG.png"
+  },
+  {
+   "ppu": 100,
+   "w": 804,
+   "h": 480,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Begin_BG_Front.png"
+  },
+  {
+   "ppu": 100,
+   "w": 992,
+   "h": 344,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Begin_Gate_Sign.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1672,
+   "h": 396,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Begin_FG.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1395,
+   "h": 994,
+   "sprites": [
+    {
+     "name": "Begin_Hero_0",
+     "x": 0,
+     "y": 501,
+     "w": 461,
+     "h": 493,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "Begin_Hero_1",
+     "x": 465,
+     "y": 501,
+     "w": 461,
+     "h": 493,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "Begin_Hero_2",
+     "x": 930,
+     "y": 501,
+     "w": 461,
+     "h": 493,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "Begin_Hero_3",
+     "x": 0,
+     "y": 4,
+     "w": 461,
+     "h": 493,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "Begin_Hero_4",
+     "x": 465,
+     "y": 4,
+     "w": 461,
+     "h": 493,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "Begin_Hero_5",
+     "x": 930,
+     "y": 4,
+     "w": 461,
+     "h": 493,
+     "px": 0.5,
+     "py": 0.0
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/Begin_Hero.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1300,
+   "h": 632,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Logo.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1300,
+   "h": 636,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Logo_VI.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 1024,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Door_Leaf.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1416,
+   "h": 1776,
+   "sprites": [
+    {
+     "name": "guide_move",
+     "x": 1,
+     "y": 1337,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_market",
+     "x": 713,
+     "y": 1337,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_farm",
+     "x": 1,
+     "y": 893,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_fish",
+     "x": 713,
+     "y": 893,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_sneak",
+     "x": 1,
+     "y": 449,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_throw",
+     "x": 713,
+     "y": 449,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_carry",
+     "x": 1,
+     "y": 5,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "guide_return",
+     "x": 713,
+     "y": 5,
+     "w": 702,
+     "h": 438,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/Guide.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1100,
+   "h": 732,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Panel_GameOver.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1100,
+   "h": 732,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Panel_Win.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1280,
+   "h": 720,
+   "sprites": [],
+   "path": "Assets/_Data/Sprites/5.Story/Panel_Ending.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1232,
+   "h": 972,
+   "sprites": [
+    {
+     "name": "por_ti",
+     "x": 6,
+     "y": 651,
+     "w": 296,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_teo",
+     "x": 335,
+     "y": 651,
+     "w": 253,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_na",
+     "x": 620,
+     "y": 651,
+     "w": 300,
+     "h": 315,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_bom",
+     "x": 928,
+     "y": 651,
+     "w": 300,
+     "h": 313,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_truongga",
+     "x": 20,
+     "y": 327,
+     "w": 267,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_tu",
+     "x": 313,
+     "y": 327,
+     "w": 298,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_nam",
+     "x": 626,
+     "y": 327,
+     "w": 287,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_tam",
+     "x": 939,
+     "y": 327,
+     "w": 278,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_bay",
+     "x": 11,
+     "y": 3,
+     "w": 286,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_yta",
+     "x": 342,
+     "y": 3,
+     "w": 239,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_truongthon",
+     "x": 624,
+     "y": 3,
+     "w": 292,
+     "h": 316,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "por_ti_so",
+     "x": 928,
+     "y": 3,
+     "w": 300,
+     "h": 313,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/Portraits.png"
+  },
+  {
+   "ppu": 120,
+   "w": 992,
+   "h": 744,
+   "sprites": [
+    {
+     "name": "it_ball",
+     "x": 6,
+     "y": 502,
+     "w": 236,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_kite",
+     "x": 268,
+     "y": 502,
+     "w": 208,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_flute",
+     "x": 502,
+     "y": 526,
+     "w": 236,
+     "h": 188,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_flag",
+     "x": 752,
+     "y": 502,
+     "w": 231,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_rod",
+     "x": 23,
+     "y": 254,
+     "w": 202,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_king",
+     "x": 310,
+     "y": 254,
+     "w": 123,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_drum",
+     "x": 506,
+     "y": 254,
+     "w": 228,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_collar",
+     "x": 750,
+     "y": 267,
+     "w": 236,
+     "h": 210,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "it_syringe",
+     "x": 22,
+     "y": 6,
+     "w": 204,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "mark_spot",
+     "x": 254,
+     "y": 10,
+     "w": 236,
+     "h": 229,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "mark_doubt",
+     "x": 502,
+     "y": 10,
+     "w": 236,
+     "h": 229,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "mark_growl",
+     "x": 750,
+     "y": 12,
+     "w": 236,
+     "h": 225,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/Items.png"
+  },
+  {
+   "ppu": 78,
+   "w": 992,
+   "h": 496,
+   "sprites": [
+    {
+     "name": "sign_cross",
+     "x": 53,
+     "y": 254,
+     "w": 141,
+     "h": 236,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "sign_fish",
+     "x": 282,
+     "y": 282,
+     "w": 180,
+     "h": 181,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "sign_farm",
+     "x": 530,
+     "y": 282,
+     "w": 179,
+     "h": 181,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "sign_market",
+     "x": 778,
+     "y": 282,
+     "w": 180,
+     "h": 181,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "sign_dog",
+     "x": 42,
+     "y": 22,
+     "w": 164,
+     "h": 205,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "sign_house",
+     "x": 287,
+     "y": 22,
+     "w": 170,
+     "h": 205,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "mark_arrow",
+     "x": 535,
+     "y": 34,
+     "w": 169,
+     "h": 180,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "mark_ring",
+     "x": 778,
+     "y": 87,
+     "w": 180,
+     "h": 75,
+     "px": 0.5,
+     "py": 0.03
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/Signs.png"
+  },
+  {
+   "ppu": 72,
+   "w": 537,
+   "h": 356,
+   "sprites": [
+    {
+     "name": "NPC_Bay_0",
+     "x": 2,
+     "y": 181,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Bay_1",
+     "x": 181,
+     "y": 181,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Bay_2",
+     "x": 360,
+     "y": 181,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Bay_3",
+     "x": 2,
+     "y": 3,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Bay_4",
+     "x": 181,
+     "y": 3,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Bay_5",
+     "x": 360,
+     "y": 3,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/NPC_Bay.png"
+  },
+  {
+   "ppu": 72,
+   "w": 537,
+   "h": 356,
+   "sprites": [
+    {
+     "name": "NPC_Nurse_0",
+     "x": 2,
+     "y": 181,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Nurse_1",
+     "x": 181,
+     "y": 181,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Nurse_2",
+     "x": 360,
+     "y": 181,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Nurse_3",
+     "x": 2,
+     "y": 3,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Nurse_4",
+     "x": 181,
+     "y": 3,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    },
+    {
+     "name": "NPC_Nurse_5",
+     "x": 360,
+     "y": 3,
+     "w": 175,
+     "h": 174,
+     "px": 0.5,
+     "py": 0.03
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/NPC_Nurse.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Leader_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Leader_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/1.Dog_Leader/8.Special_Leader.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Listener_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Listener_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/2.Dog_Listener/7.Special_Listener.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Tracker_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Tracker_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/3.Dog_Tracker/7.Special_Tracker.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Alarm_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Alarm_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/4.Dog_Alarm/7.Special_Alarm.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Sleeper_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Sleeper_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/5.Dog_Sleeper/8.Special_Sleeper.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Patrol_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Patrol_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/6.Dog_Patrol/7.Special_Patrol.png"
+  },
+  {
+   "ppu": 100,
+   "w": 1024,
+   "h": 384,
+   "sprites": [
+    {
+     "name": "Special_Clever_0",
+     "x": 0,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_1",
+     "x": 256,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_2",
+     "x": 512,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_3",
+     "x": 768,
+     "y": 192,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_4",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_5",
+     "x": 256,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_6",
+     "x": 512,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "Special_Clever_7",
+     "x": 768,
+     "y": 0,
+     "w": 256,
+     "h": 192,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/Animation/Character/Dog/7.Dog_Clever/8.Special_Clever.png"
+  },
+  {
+   "path": "Assets/_Data/Sprites/5.Story/Clouds.png",
+   "ppu": 100,
+   "w": 1136,
+   "h": 616,
+   "sprites": [
+    {
+     "name": "cloud_0",
+     "x": 4,
+     "y": 394,
+     "w": 560,
+     "h": 137,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "cloud_1",
+     "x": 592,
+     "y": 313,
+     "w": 520,
+     "h": 298,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "cloud_2",
+     "x": 154,
+     "y": 66,
+     "w": 260,
+     "h": 176,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "cloud_3",
+     "x": 572,
+     "y": 66,
+     "w": 560,
+     "h": 176,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ]
+  },
+  {
+   "ppu": 100,
+   "w": 1440,
+   "h": 248,
+   "sprites": [
+    {
+     "name": "load_leader_0",
+     "x": 0,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_1",
+     "x": 180,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_2",
+     "x": 360,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_3",
+     "x": 540,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_4",
+     "x": 720,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_5",
+     "x": 900,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_6",
+     "x": 1080,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_leader_7",
+     "x": 1260,
+     "y": 124,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_0",
+     "x": 0,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_1",
+     "x": 180,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_2",
+     "x": 360,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_3",
+     "x": 540,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_4",
+     "x": 720,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_5",
+     "x": 900,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_6",
+     "x": 1080,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    },
+    {
+     "name": "load_listener_7",
+     "x": 1260,
+     "y": 0,
+     "w": 180,
+     "h": 124,
+     "px": 0.5,
+     "py": 0.5
+    }
+   ],
+   "path": "Assets/_Data/Sprites/5.Story/Loading_Dogs.png"
+  }
+ ]
+}
