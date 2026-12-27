@@ -43,7 +43,7 @@ public class ButtonSwapManager : ButtonSelectItemManager
     public override void SetSelected(ItemType typeSelected)
     {
         //if select slipper swap change to banana. ItemType of Manager => want change and parent is current Type for using
-        this._ItemType = typeSelected == ItemType.Slipper ? ItemType.Banana : ItemType.Slipper;
+        this._ItemType = this._Parent.GetNextItem(typeSelected);
 
         //if type selected does has
         if (this._Image_WantChanging == null) return;
@@ -53,16 +53,31 @@ public class ButtonSwapManager : ButtonSelectItemManager
 
     protected virtual void Update()
     {
+        this.ProcessNextItem();
         this.ProcessSwapAutomation();
         this.ProcessActiveUISwap();
     }
 
+    // Vừa nhặt thêm món mới hoặc món kia vừa hết thì đổi hình trên nút
+    protected virtual void ProcessNextItem()
+    {
+        ItemType next = this._Parent.GetNextItem(this._Parent.CurrentItem_Selected);
+        if (next == this._ItemType) return;
+
+        this._ItemType = next;
+        if (this._Image_WantChanging != null) this._Image_WantChanging.sprite = this._Parent.GetItemSpriteByType(next);
+    }
+
     protected virtual void ProcessActiveUISwap()
     {
-        if (PlayerCtrl.Instance.PlayerInventory.HasItem(this._ItemType) == this._Image_WantChanging.gameObject.activeInHierarchy) return;
+        // Hết món kia thì nút mờ đi, có lại (mua thêm, được thưởng) thì sáng lên
+        bool hasItem = PlayerCtrl.Instance.PlayerInventory.HasItem(this._ItemType);
 
-        this._Button_Select.BtnExect.interactable = !this._Image_WantChanging.gameObject.activeInHierarchy;
-        this._Image_WantChanging.enabled = !this._Image_WantChanging.gameObject.activeInHierarchy;
+        if (this._Image_WantChanging.enabled == hasItem &&
+            this._Button_Select.BtnExect.interactable == hasItem) return;
+
+        this._Button_Select.BtnExect.interactable = hasItem;
+        this._Image_WantChanging.enabled = hasItem;
     }
 
     protected virtual void ProcessSwapAutomation()

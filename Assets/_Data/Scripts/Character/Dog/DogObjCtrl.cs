@@ -45,6 +45,20 @@ public class DogObjCtrl : ObjCtrl
 
     public DogModel DogModel => this._ObjModel as DogModel;
 
+    /// <summary>Bản mới: chỗ con này canh giữ. PatrolRadius = 0 thì đi tuần khắp sân như bản cũ.</summary>
+    public Vector2 PatrolCenter { get; private set; }
+    public float PatrolRadius { get; private set; }
+
+    public virtual void SetPatrolZone(Vector2 center, float radius)
+    {
+        this.PatrolCenter = center;
+        this.PatrolRadius = Mathf.Max(0f, radius);
+    }
+
+    // Object cũ chưa gắn thì để trống: chó vẫn đuổi nhưng không cắn được
+    [SerializeField] protected DogBiteInteraction _DogBiteInteraction;
+    public DogBiteInteraction DogBiteInteraction => this._DogBiteInteraction;
+
     [SerializeField]
     protected DogPathValidator _DogPathValidator;
 
@@ -64,6 +78,15 @@ public class DogObjCtrl : ObjCtrl
         this.LoadDogCollisionController();
         this.LoadDogAbilityBase();
         this.LoadDogPathValidator();
+        this.LoadDogBiteInteraction();
+    }
+
+    protected virtual void LoadDogBiteInteraction()
+    {
+        if (this._DogBiteInteraction != null) return;
+
+        this._DogBiteInteraction =
+            GetComponentInChildren<DogBiteInteraction>(true);
     }
     protected virtual void LoadDogPathValidator()
     {

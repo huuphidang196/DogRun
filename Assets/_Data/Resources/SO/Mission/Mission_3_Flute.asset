@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891fff5c448e77645ab57322d531937a, type: 3}
+  m_Name: Mission_3_Flute
+  m_EditorClassIdentifier: 
+  Id: flute
+  ItemNameKey: item.flute
+  ItemSprite: {fileID: 8876253712127250582, guid: a115108119f0bdc448a0e8f2ad6853dd,
+    type: 3}
+  ItemHeight: 1
+  ItemPosition: {x: 37, y: 30.2}
+  OwnerNameKey: npc.bom
+  OwnerPortrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  OwnerPosition: {x: 27.6, y: -1.6}
+  TalkRadius: 3.4
+  IsAutoIntro: 0
+  Intro:
+  - SpeakerKey: npc.bom
+    Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m3.in1
+  - SpeakerKey: npc.ti
+    Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 1
+    TextKey: m3.in2
+  - SpeakerKey: npc.bom
+    Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m3.in3
+  Outro:
+  - SpeakerKey: npc.bom
+    Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m3.out1
+  - SpeakerKey: npc.bom
+    Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m3.out2
+  Guards:
+  - Type: 1
+    Center: {x: 38.8, y: 33.6}
+    Radius: 2
+  - Type: 5
+    Center: {x: 20.4, y: 27.6}
+    Radius: 3.2
+  - Type: 2
+    Center: {x: 27.4, y: 31.4}
+    Radius: 1.8
+  - Type: 4
+    Center: {x: 43, y: 27.6}
+    Radius: 1.2
+  DogSpeedScale: 0.77
+  LeashScale: 0.65
+  TheftAlertRange: 7
+  MaxAttackers: 1
+  AttackInterval: 1.5
+  RewardMoney: 250
+  RewardSlipper: 2
+  RewardBanana: 2

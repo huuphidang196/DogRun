@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Dog_06_dog_patrol
+  m_EditorClassIdentifier: 
+  Id: dog_patrol
+  Group: 1
+  Order: 6
+  TitleKey: q.dog_patrol.title
+  NoteKey: q.dog_patrol.note
+  Icon: {fileID: -6415185702402756890, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  GiverKey: npc.bay
+  GiverPortrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 0
+  Steps:
+  - Type: 0
+    TextKey: q.dog_patrol.3
+    Position: {x: 28.4, y: 29.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.bay
+      Portrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.dog_patrol.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.dog_patrol.2
+    RetryFrom: -1
+  - Type: 17
+    TextKey: q.dog_patrol.4
+    Position: {x: 17, y: 27.6}
+    Radius: 3
+    Points:
+    - {x: 18, y: 27.6}
+    - {x: -6.5, y: 32.5}
+    - {x: -25.500008, y: 9.499996}
+    - {x: -10.5, y: -8.5}
+    - {x: 14, y: 14}
+    - {x: 17, y: 27.6}
+    Sprite: {fileID: -6415185702402756890, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: ong_bay,cho_Patrol
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 18.6
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.dog_patrol.7
+    Position: {x: 28.4, y: 29.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.bay
+      Portrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.dog_patrol.5
+    - SpeakerKey: npc.bay
+      Portrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.dog_patrol.6
+    RetryFrom: -1
+  StarTime: 90
+  RewardMoney: 240
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_dog_patrol
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

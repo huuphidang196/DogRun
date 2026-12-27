@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4983225c769f54c48b3e4d3ce69eb5b3, type: 3}
+  m_Name: co_giao
+  m_EditorClassIdentifier: 
+  Id: co_giao
+  Idle:
+  - {fileID: -7935800002320805493, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -6024648201854116313, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -7935800002320805493, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -6024648201854116313, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -3683256207369272456, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -7935800002320805493, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  IdleRate: 1.6
+  Move:
+  - {fileID: -8010396063051121542, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -1951788211177785883, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -6937110805385261177, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: 7121021139754387203, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  MoveRate: 7
+  MoveSpeed: 2.2
+  Special:
+  - {fileID: 377511952555976946, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  SpecialRate: 2
+  Height: 2.4333334
+  Shadow: {x: 1.15, y: 0.345}
+  Animator: {fileID: 0}

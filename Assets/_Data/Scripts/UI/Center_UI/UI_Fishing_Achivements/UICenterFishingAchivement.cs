@@ -13,6 +13,10 @@ public class UICenterFishingAchivement : StandMonoBehaviour
 
     [SerializeField] protected float _TimeDelayDisablePanel = 3f;
 
+    [Header("Bản mới: đúng loài cá vừa câu (để trống thì giữ hình cũ)")]
+    [SerializeField] protected UnityEngine.UI.Image _ImageFish;
+    [SerializeField] protected TMPro.TMP_Text _TextFishName;
+
     [SerializeField] protected UIFishingAchievementFx _Fx;     // hiệu ứng hiện / tắt bảng, không có thì bật tắt thẳng như cũ
 
     public static event Action OnPanelClosed;                   // bảng "Câu được" đã tắt hẳn: LakeFishingManager cho nhân vật ngồi câu lại
@@ -42,6 +46,7 @@ public class UICenterFishingAchivement : StandMonoBehaviour
         if (PlayerCtrl.Instance.PlayerInventory == null) return;
 
         PlayerCtrl.Instance.PlayerInventory.OnItemAmountChanged += HandleItemAmountChanged;
+        LakeFishingManager.OnCaught += this.HandleCaught;
     }
 
     private void UnsubscribeInventoryEvent()
@@ -50,6 +55,7 @@ public class UICenterFishingAchivement : StandMonoBehaviour
 
         if (PlayerCtrl.Instance.PlayerInventory == null) return;
 
+        LakeFishingManager.OnCaught -= this.HandleCaught;
         PlayerCtrl.Instance.PlayerInventory.OnItemAmountChanged -= HandleItemAmountChanged;
     }
 
@@ -77,7 +83,17 @@ public class UICenterFishingAchivement : StandMonoBehaviour
     {
         if (type != itemType) return;
 
+        // Bản mới hiện bảng theo loài cá, không theo số cá trong túi (thưởng, quà cũng cộng cá)
+        if (AreaManager.Instance != null && AreaManager.Instance.LakeFishingManager != null && AreaManager.Instance.LakeFishingManager.IsGame) return;
+
         RefreshCount(amountChanged);
+    }
+
+    private void HandleCaught(FishSO fish, int amount)
+    {
+        if (this._ImageFish != null) this._ImageFish.sprite = fish.Icon;
+        if (this._TextFishName != null) this._TextFishName.text = LanguageManager.Get(fish.NameKey);
+        this.RefreshCount(amount);
     }
 
     private void RefreshCount(int amountChanged)

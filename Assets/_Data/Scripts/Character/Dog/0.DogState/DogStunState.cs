@@ -14,7 +14,8 @@ public class DogStunState : DogStateAbstract, IDogState
 
         this.DogObjCtrl.DogBrain.ResetWander();
 
-        this.DogObjCtrl.DogModel.Play(DogAnimationState.Stun);
+        // Gặm xương thì cúi xuống đất, không phải dáng choáng váng
+        this.DogObjCtrl.DogModel.Play(this.DogObjCtrl.DogReceiver.IsChewing ? DogAnimationState.Search : DogAnimationState.Stun);
     }
 
     public void Exit()

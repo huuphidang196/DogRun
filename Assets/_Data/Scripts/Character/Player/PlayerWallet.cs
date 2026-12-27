@@ -26,6 +26,13 @@ public class PlayerWallet : PlayerCtrlAbstract
         return true;
     }
 
+    /// <summary>Đặt thẳng số tiền khi nạp game đã lưu.</summary>
+    public virtual void SetMoney(int amount)
+    {
+        _Money = Mathf.Max(0, amount);
+        OnMoneyChanged?.Invoke(_Money);
+    }
+
     public virtual void AddMoney(int amount)
     {
         if (amount <= 0) return;

@@ -1,0 +1,1408 @@
+fileFormatVersion: 2
+guid: 05e786c7ebccdff459c7aea4e3933fb4
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 823
+        width: 202
+        height: 192
+      alignment: 9
+      pivot: {x: 0.45713, y: 0.4199}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30bf89963164f6a0800000000000000
+      internalID: -6416396681963655110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 821
+        width: 203
+        height: 194
+      alignment: 9
+      pivot: {x: 0.46049, y: 0.40825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1817450509a192fa0800000000000000
+      internalID: -5825095435901701759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 813
+        width: 204
+        height: 202
+      alignment: 9
+      pivot: {x: 0.46103, y: 0.395}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f0b2edd82d51080800000000000000
+      internalID: -9217229555584266429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 813
+        width: 203
+        height: 202
+      alignment: 9
+      pivot: {x: 0.46611, y: 0.39782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2bde632c0ab1a60800000000000000
+      internalID: 7645881548397195993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 821
+        width: 203
+        height: 194
+      alignment: 9
+      pivot: {x: 0.45768, y: 0.40825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4396282e36877cb20800000000000000
+      internalID: 3154622434393614644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 627
+        width: 206
+        height: 184
+      alignment: 9
+      pivot: {x: 0.46485, y: 0.43495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f901a107b2593550800000000000000
+      internalID: 6141030512856205811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 631
+        width: 206
+        height: 180
+      alignment: 9
+      pivot: {x: 0.46762, y: 0.44139}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e028bec31338e5800800000000000000
+      internalID: 603063647612928526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 826
+        width: 203
+        height: 189
+      alignment: 9
+      pivot: {x: 0.46751, y: 0.41974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372f4950b8f9b0900800000000000000
+      internalID: 651789990528086643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 455
+        width: 211
+        height: 168
+      alignment: 9
+      pivot: {x: 0.49343, y: 0.47381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d051a4912018c3360800000000000000
+      internalID: 7150732154371708173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 455
+        width: 209
+        height: 168
+      alignment: 9
+      pivot: {x: 0.49571, y: 0.47738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f794babf0fb82e830800000000000000
+      internalID: 4098992477991291263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 454
+        width: 209
+        height: 169
+      alignment: 9
+      pivot: {x: 0.49063, y: 0.46982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ddddb0db5bd8510800000000000000
+      internalID: 1553097270065224978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 633
+        width: 209
+        height: 178
+      alignment: 9
+      pivot: {x: 0.49192, y: 0.44944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdcb6cc31c124be0800000000000000
+      internalID: -1494601254974009908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 454
+        width: 212
+        height: 169
+      alignment: 9
+      pivot: {x: 0.48969, y: 0.46982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41021ee1afe7721e0800000000000000
+      internalID: -2222668278359056364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 451
+        width: 210
+        height: 172
+      alignment: 9
+      pivot: {x: 0.48333, y: 0.46512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78688bc84e53e7670800000000000000
+      internalID: 8538321199270758023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 638
+        width: 209
+        height: 173
+      alignment: 9
+      pivot: {x: 0.48733, y: 0.46474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8010f2277dfb083a0800000000000000
+      internalID: -6665116516453777144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 635
+        width: 211
+        height: 176
+      alignment: 9
+      pivot: {x: 0.48913, y: 0.45682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b2817f65d0db110800000000000000
+      internalID: 1278192536406993671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 4
+        width: 239
+        height: 132
+      alignment: 9
+      pivot: {x: 0.52817, y: 0.41962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d576017188478f00800000000000000
+      internalID: 1118942753209087446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 141
+        width: 213
+        height: 147
+      alignment: 9
+      pivot: {x: 0.49647, y: 0.54088}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5d0e5b46a3cc190800000000000000
+      internalID: -7940907838738475524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 295
+        width: 204
+        height: 154
+      alignment: 9
+      pivot: {x: 0.47156, y: 0.51364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9886ff26c65501050800000000000000
+      internalID: 5769205046667339913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 142
+        width: 198
+        height: 146
+      alignment: 9
+      pivot: {x: 0.47207, y: 0.45185}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27ec033d15dba830800000000000000
+      internalID: 4083591808528738092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 149
+        width: 198
+        height: 139
+      alignment: 9
+      pivot: {x: 0.48262, y: 0.43655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa5eb83a0635a920800000000000000
+      internalID: 3000864144241875627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 457
+        width: 198
+        height: 166
+      alignment: 9
+      pivot: {x: 0.48687, y: 0.48355}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c1231fd5ebaa120800000000000000
+      internalID: 2425960659980262477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 458
+        width: 214
+        height: 165
+      alignment: 9
+      pivot: {x: 0.49623, y: 0.48388}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0892a3bfe9eabd50800000000000000
+      internalID: 6753967806915713034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 144
+        width: 238
+        height: 144
+      alignment: 9
+      pivot: {x: 0.52847, y: 0.39674}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde17af5bf88fdb00800000000000000
+      internalID: 855553067446640349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 146
+        width: 218
+        height: 142
+      alignment: 9
+      pivot: {x: 0.4722, y: 0.56275}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1832d20bb3470e060800000000000000
+      internalID: 6980707222131909505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 205
+        height: 133
+      alignment: 9
+      pivot: {x: 0.46366, y: 0.60106}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57d37d430a0fa5e0800000000000000
+      internalID: -1896285908799072421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 296
+        width: 220
+        height: 153
+      alignment: 9
+      pivot: {x: 0.48349, y: 0.52042}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583c3dbc80998b3f0800000000000000
+      internalID: -884789063719861371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 11
+        width: 233
+        height: 125
+      alignment: 9
+      pivot: {x: 0.51874, y: 0.40396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8ded90e2fc9f390800000000000000
+      internalID: -7783962684292146993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 155
+        width: 237
+        height: 133
+      alignment: 9
+      pivot: {x: 0.47541, y: 0.4483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761a1a4f448a5a230800000000000000
+      internalID: 3649508087169130855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 298
+        width: 213
+        height: 151
+      alignment: 9
+      pivot: {x: 0.50738, y: 0.52528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4807f1c7f720ee0800000000000000
+      internalID: -1296333571649141591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 143
+        width: 210
+        height: 145
+      alignment: 9
+      pivot: {x: 0.47513, y: 0.55234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02631880d23aec360800000000000000
+      internalID: 7191865068768802336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 140
+        width: 211
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46546, y: 0.53472}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedbc4c893659e8d0800000000000000
+      internalID: -2816625286776570389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1024
+        width: 223
+        height: 230
+      alignment: 9
+      pivot: {x: 0.51069, y: 0.34604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3937a43bdf8f52c0800000000000000
+      internalID: -4440672535920035522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1046
+        width: 222
+        height: 208
+      alignment: 9
+      pivot: {x: 0.49235, y: 0.38351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b8999505e254dd0800000000000000
+      internalID: -2502543095298946265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 823
+        width: 236
+        height: 192
+      alignment: 9
+      pivot: {x: 0.43763, y: 0.41465}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db52297afd914170800000000000000
+      internalID: 8160977698871729112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1024
+        width: 224
+        height: 230
+      alignment: 9
+      pivot: {x: 0.49506, y: 0.34604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc1f2bb0bf982b70800000000000000
+      internalID: 8874518647137049817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1017
+        width: 210
+        height: 237
+      alignment: 9
+      pivot: {x: 0.49232, y: 0.33861}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab81f032cd82d39f0800000000000000
+      internalID: -487188258740037446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1029
+        width: 226
+        height: 225
+      alignment: 9
+      pivot: {x: 0.49798, y: 0.35404}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc997ab386c546890800000000000000
+      internalID: -7465740679526245937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 1049
+        width: 234
+        height: 205
+      alignment: 9
+      pivot: {x: 0.47448, y: 0.38994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc21fc6bcf1096be0800000000000000
+      internalID: -1483652417331457333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1025
+        width: 222
+        height: 229
+      alignment: 9
+      pivot: {x: 0.51042, y: 0.34595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951a41cb77e57bc00800000000000000
+      internalID: 916304917542773081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 290
+        width: 249
+        height: 159
+      alignment: 9
+      pivot: {x: 0.45594, y: 0.49932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb7be029f8a26420800000000000000
+      internalID: 2621843721035676660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 295
+        width: 250
+        height: 154
+      alignment: 9
+      pivot: {x: 0.45778, y: 0.51927}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96e0f3c8762e69d0800000000000000
+      internalID: -2779241619915741541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 461
+        width: 248
+        height: 162
+      alignment: 9
+      pivot: {x: 0.46265, y: 0.48947}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a850e6cadbe5fa0800000000000000
+      internalID: -5809997920983479688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 462
+        width: 247
+        height: 161
+      alignment: 9
+      pivot: {x: 0.46338, y: 0.49399}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ebc89204f141290800000000000000
+      internalID: -7920671484202402238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 295
+        width: 248
+        height: 154
+      alignment: 9
+      pivot: {x: 0.45156, y: 0.51525}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b592a114eb95420800000000000000
+      internalID: 2619333845113723733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 298
+        width: 249
+        height: 151
+      alignment: 9
+      pivot: {x: 0.44768, y: 0.53434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2427e06e2489b7580800000000000000
+      internalID: -8828295231434755518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 138
+        width: 249
+        height: 150
+      alignment: 9
+      pivot: {x: 0.44369, y: 0.53123}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c086a3633cdc2cc0800000000000000
+      internalID: -3734367877723684665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 298
+        width: 252
+        height: 151
+      alignment: 9
+      pivot: {x: 0.45287, y: 0.53434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16130900ba83b9f80800000000000000
+      internalID: -8098817197795692191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_00
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 824
+        width: 223
+        height: 191
+      alignment: 9
+      pivot: {x: 0.47752, y: 0.41686}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b4934a55e04f580800000000000000
+      internalID: -8794388411357508807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_01
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 817
+        width: 217
+        height: 198
+      alignment: 9
+      pivot: {x: 0.5086, y: 0.40061}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a936d998831e202c0800000000000000
+      internalID: -4466760247454899302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_02
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 1048
+        width: 210
+        height: 206
+      alignment: 9
+      pivot: {x: 0.51704, y: 0.3855}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec46a991eddd08a30800000000000000
+      internalID: 4215613197200811214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_03
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 628
+        width: 220
+        height: 183
+      alignment: 9
+      pivot: {x: 0.47606, y: 0.43457}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c13521676c980c0800000000000000
+      internalID: -4572905736202150904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_04
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1043
+        width: 238
+        height: 211
+      alignment: 9
+      pivot: {x: 0.44447, y: 0.377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd83bf63f501e600800000000000000
+      internalID: 495683977096695254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_05
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 625
+        width: 219
+        height: 186
+      alignment: 9
+      pivot: {x: 0.48148, y: 0.42734}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3022c2d003444b50800000000000000
+      internalID: 6576455026682765372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_06
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 638
+        width: 235
+        height: 173
+      alignment: 9
+      pivot: {x: 0.4612, y: 0.46166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c579e0460c1edc0800000000000000
+      internalID: -3611393890200363996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Alarm_07
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 630
+        width: 223
+        height: 181
+      alignment: 9
+      pivot: {x: 0.48224, y: 0.43841}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249e08826a1647290800000000000000
+      internalID: -7893576880601634494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Alarm_00: 6980707222131909505
+      Attack_Alarm_01: -1896285908799072421
+      Attack_Alarm_02: -884789063719861371
+      Attack_Alarm_03: -7783962684292146993
+      Attack_Alarm_04: 3649508087169130855
+      Attack_Alarm_05: -1296333571649141591
+      Attack_Alarm_06: 7191865068768802336
+      Attack_Alarm_07: -2816625286776570389
+      Attack_Alarm_08: -4178855809322199924
+      Attack_Alarm_09: -3001688341840778522
+      Attack_Alarm_10: -3574814370396880357
+      Attack_Alarm_11: -7579446726550162699
+      Attack_Alarm_12: 7083111817309631525
+      Attack_Alarm_13: 6461113732441526597
+      Attack_Alarm_14: -2675241274188258258
+      Attack_Alarm_15: 6851397004318446774
+      Idle_Alarm_00: -6416396681963655110
+      Idle_Alarm_01: -5825095435901701759
+      Idle_Alarm_02: -9217229555584266429
+      Idle_Alarm_03: 7645881548397195993
+      Idle_Alarm_04: 3154622434393614644
+      Idle_Alarm_05: 6141030512856205811
+      Idle_Alarm_06: 603063647612928526
+      Idle_Alarm_07: 651789990528086643
+      Idle_Alarm_08: -9081917767342307798
+      Idle_Alarm_09: -6156751168959185157
+      Idle_Alarm_10: 771433931418862523
+      Idle_Alarm_11: 5069279430148526682
+      Idle_Alarm_12: 5543359440365075957
+      Idle_Alarm_13: 6716040792221371455
+      Idle_Alarm_14: -6914245367911699082
+      Idle_Alarm_15: -5238308666897650595
+      Idle_Alarm_16: 2030471757117325427
+      Idle_Alarm_17: 5332976805659559128
+      Idle_Alarm_18: 3125791974826453998
+      Idle_Alarm_19: 563348636232359711
+      Idle_Alarm_20: 8717019576456299390
+      Idle_Alarm_21: -4489108717536433449
+      Idle_Alarm_22: -2089310724463057897
+      Idle_Alarm_23: 7748280295923831142
+      Run_Alarm_00: 1118942753209087446
+      Run_Alarm_01: -7940907838738475524
+      Run_Alarm_02: 5769205046667339913
+      Run_Alarm_03: 4083591808528738092
+      Run_Alarm_04: 3000864144241875627
+      Run_Alarm_05: 2425960659980262477
+      Run_Alarm_06: 6753967806915713034
+      Run_Alarm_07: 855553067446640349
+      Run_Alarm_08: -1932747814323383685
+      Run_Alarm_09: -2929097946734750084
+      Run_Alarm_10: -5589028196922543088
+      Run_Alarm_11: -2058137026860677153
+      Search_Alarm_00: 2621843721035676660
+      Search_Alarm_01: -2779241619915741541
+      Search_Alarm_02: -5809997920983479688
+      Search_Alarm_03: -7920671484202402238
+      Search_Alarm_04: 2619333845113723733
+      Search_Alarm_05: -8828295231434755518
+      Search_Alarm_06: -3734367877723684665
+      Search_Alarm_07: -8098817197795692191
+      Search_Alarm_08: -5297579128515266354
+      Search_Alarm_09: 2061641941928774538
+      Search_Alarm_10: 8029180672415823871
+      Search_Alarm_11: 5151812918540409858
+      Special_Alarm_00: -8794388411357508807
+      Special_Alarm_01: -4466760247454899302
+      Special_Alarm_02: 4215613197200811214
+      Special_Alarm_03: -4572905736202150904
+      Special_Alarm_04: 495683977096695254
+      Special_Alarm_05: 6576455026682765372
+      Special_Alarm_06: -3611393890200363996
+      Special_Alarm_07: -7893576880601634494
+      Special_Alarm_08: 5071251175287017225
+      Special_Alarm_09: -638857679047750270
+      Special_Alarm_10: -6149338978301480702
+      Special_Alarm_11: 860339522132744858
+      Special_Alarm_12: 3808527779725660472
+      Special_Alarm_13: -3412763636893396536
+      Special_Alarm_14: 2744450048240859930
+      Stun_Alarm_00: -4440672535920035522
+      Stun_Alarm_01: -2502543095298946265
+      Stun_Alarm_02: 8160977698871729112
+      Stun_Alarm_03: 8874518647137049817
+      Stun_Alarm_04: -487188258740037446
+      Stun_Alarm_05: -7465740679526245937
+      Stun_Alarm_06: -1483652417331457333
+      Stun_Alarm_07: 916304917542773081
+      Stun_Alarm_08: 5888506324982720217
+      Stun_Alarm_09: 7617080319019483719
+      Stun_Alarm_10: -9168840658599804920
+      Stun_Alarm_11: -2115262904904794585
+      Stun_Alarm_12: -1451543966618381932
+      Stun_Alarm_13: 8009629003317169938
+      Walk_Alarm_00: 7150732154371708173
+      Walk_Alarm_01: 4098992477991291263
+      Walk_Alarm_02: 1553097270065224978
+      Walk_Alarm_03: -1494601254974009908
+      Walk_Alarm_04: -2222668278359056364
+      Walk_Alarm_05: 8538321199270758023
+      Walk_Alarm_06: -6665116516453777144
+      Walk_Alarm_07: 1278192536406993671
+      Walk_Alarm_08: 9015699876646456041
+      Walk_Alarm_09: -1506717558977988220
+      Walk_Alarm_10: 7704952601052534769
+      Walk_Alarm_11: -974982136981699142
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

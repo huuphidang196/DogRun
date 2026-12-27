@@ -1,0 +1,241 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_06_moon_feast
+  m_EditorClassIdentifier: 
+  Id: moon_feast
+  Group: 5
+  Order: 6
+  TitleKey: q.moon_feast.title
+  NoteKey: q.moon_feast.note
+  Icon: {fileID: 4269328189484799168, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  GiverKey: npc.nam
+  GiverPortrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: ram_trung_thu
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.moon_feast.2
+    Position: {x: 0.8, y: -9.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.moon_feast.1
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.moon_feast.4
+    Position: {x: 17.9, y: 70.6}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.me
+      Portrait: {fileID: 7966628495509025040, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.moon_feast.3
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.moon_feast.6
+    Position: {x: 0.8, y: -9.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 4269328189484799168, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 0.9
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 1
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.moon_feast.5
+    RetryFrom: 2
+  - Type: 18
+    TextKey: q.moon_feast.7
+    Position: {x: -9.5, y: -7.5}
+    Radius: 2.6
+    Points:
+    - {x: -19.500008, y: -3.5000038}
+    - {x: -14, y: -6.5}
+    - {x: -6.5, y: -7.5}
+    - {x: 1.5, y: -7.5}
+    - {x: 3.4999924, y: 1.4999962}
+    Sprite: {fileID: -6215513782236552480, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 1.35
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 19.2
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 20
+    TextKey: q.moon_feast.10
+    Position: {x: -9.6, y: -1.9}
+    Radius: 2.8
+    Points: []
+    Sprite: {fileID: -3008421549442939897, guid: 377ffced9a973f849b96056b12712014,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 4
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props:
+    - Actor: 
+      Sprite: {fileID: -3008421549442939897, guid: 377ffced9a973f849b96056b12712014,
+        type: 3}
+      Height: 1.4
+      Foot: {x: -9.6, y: -4.4}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    - Actor: na
+      Sprite: {fileID: 0}
+      Height: 1
+      Foot: {x: -11.200001, y: -4.9}
+      IsFlip: 0
+      IsStay: 0
+      Pose: 1
+    - Actor: teo
+      Sprite: {fileID: 0}
+      Height: 1
+      Foot: {x: -7.9000006, y: -4.2}
+      IsFlip: 1
+      IsStay: 0
+      Pose: 1
+    - Actor: bom
+      Sprite: {fileID: 0}
+      Height: 1
+      Foot: {x: -8.25, y: -5.6}
+      IsFlip: 1
+      IsStay: 0
+      Pose: 1
+    Lines:
+    - SpeakerKey: npc.teo
+      Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.moon_feast.8
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.moon_feast.9
+    RetryFrom: -1
+  StarTime: 80
+  RewardMoney: 300
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: 
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

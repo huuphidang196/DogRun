@@ -7,6 +7,9 @@ using UnityEngine;
 /// </summary>
 public class PlayerPlantActionManager : PlayerActionManagerAbstract, IPlayerAction
 {
+    [Tooltip("Bật: mỗi lần tưới tốn 1 Bình tưới nước (mua ở cửa hàng). Tắt: tưới miễn phí như cũ")]
+    [SerializeField] protected bool _NeedWater = false;
+
     public PlayerActionType PlayerActionType => PlayerActionType.Plant;
 
     public bool CanExecute()
@@ -87,6 +90,13 @@ public class PlayerPlantActionManager : PlayerActionManagerAbstract, IPlayerActi
         if (plot.CropSO == null)
         {
             this.ResetPlot(farm, plot);
+            return;
+        }
+
+        // Hết nước → giữ nguyên ô đã gieo, nhắc người chơi đi mua
+        if (this._NeedWater && !this._PlayerActionManager.PlayerCtrl.PlayerInventory.RemoveItem(ItemType.WaterBottle))
+        {
+            UIToast.ShowKey("farm.nowater");
             return;
         }
 

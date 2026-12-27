@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b8294cc64558c94b849f67cfcddcfb0, type: 3}
+  m_Name: Fishing_01_fish_pack
+  m_EditorClassIdentifier: 
+  Id: fish_pack
+  Tab: 5
+  Order: 1
+  Icon: {fileID: -8375420843425053386, guid: cf6349a5a3e3b664c88d7278f7e72d9f, type: 3}
+  TitleKey: item.fish_pack
+  NoteKey: item.fish_pack.note
+  CoinPrice: 0
+  ProductId: fish_pack
+  VndPrice: 12000
+  RequireId: 
+  Season: 
+  Includes:
+  - super_rod
+  - fish_set

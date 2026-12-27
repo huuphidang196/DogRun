@@ -14,6 +14,13 @@ public class DogSmellAbility : DogAbilityBase
 
         if (this.DogObjCtrl == null) return;
 
+        // Tí đang nấp, hoặc con này không thèm món Tí đang ôm
+        if (HideSpot.IsHidden || DogHunger.IsActive && !DogHunger.IsHungry(this.DogObjCtrl))
+        {
+            this.DogObjCtrl.DogInputData.ClearSmellResult();
+            return;
+        }
+
         if (this.DogObjCtrl.DogInputMovement.CheckInsidePatrolArea())
         {
             this.DogObjCtrl.DogInputData.ClearSmellResult();

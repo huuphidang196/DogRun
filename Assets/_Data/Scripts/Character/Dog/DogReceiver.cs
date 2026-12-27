@@ -10,6 +10,16 @@ public class DogReceiver : ObjReceiver
 
     public bool IsStun => this.isStun;
 
+    /// <summary>Đang gặm xương: đứng yên như lúc choáng nhưng vẻ mặt vui vẻ, lâu ChewTime giây.</summary>
+    public bool IsChewing { get; private set; }
+    public float ChewTime { get; private set; }
+
+    public virtual void StartChew(float time)
+    {
+        this.IsChewing = true;
+        this.ChewTime = time;
+    }
+
     protected override void OnReceive(ObjInteraction sender)
     {
         if (this.isStun) return;
@@ -42,5 +52,6 @@ public class DogReceiver : ObjReceiver
     public virtual void ExitStunState()
     {
         this.isStun = false;
+        this.IsChewing = false;
     }
 }

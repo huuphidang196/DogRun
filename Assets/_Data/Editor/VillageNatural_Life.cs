@@ -20,7 +20,10 @@ public static partial class VillageNatural
         var a = go.AddComponent<Animator>(); a.runtimeAnimatorController = c; a.cullingMode = AnimatorCullingMode.CullCompletely; a.applyRootMotion = false; return a;
     }
 
-    // (x, y) = chân nhân vật. Cỡ đã chốt lúc nhập ảnh nên scale = 1.
+    // Các hình vẽ kèm diều, trâu, thuyền có người to hơn hẳn dân làng: thu lại cho người cao đều khoảng 2,2 - 2,4 unit
+    private static readonly Dictionary<string, float> NPC_SIZE = new Dictionary<string, float> { { "NPC_Kite_Girl", .76f }, { "NPC_Buffalo_Boy", .76f }, { "NPC_Buffalo_Plow", .64f }, { "NPC_Rower_Boat", .7f } };
+
+    // (x, y) = chân nhân vật. Cỡ đã chốt lúc nhập ảnh nên scale = 1 (trừ các hình trong NPC_SIZE).
     private static GameObject Npc(string key, float x, float y, string job, bool flip = false, bool still = false, string group = "Characters_Sub")
     {
         var sp = SheetSprites(A4 + "Characters/" + key + ".png"); if (sp.Length == 0) { Debug.LogWarning("[Village Natural] Thiếu nhân vật " + key); return null; }
@@ -36,6 +39,7 @@ public static partial class VillageNatural
         _foot.Add(new Rect(x - w * .5f - .3f, y - 1f, w + .6f, h + .6f));
         var v = new GameObject("Sprite"); v.transform.SetParent(go.transform, false); v.transform.localPosition = new Vector3(0, -FOOT, 0); if (flip) v.transform.localScale = new Vector3(-1, 1, 1);
         Render(v, sp[0], UPRIGHT_LAYER, 0); if (!still) Anim(v, Controller(key));
+        if (NPC_SIZE.TryGetValue(key, out float size)) { go.transform.localScale = Vector3.one * size; go.transform.localPosition -= new Vector3(0, FOOT * (1 - size), 0); }
         return go;
     }
 

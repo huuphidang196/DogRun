@@ -63,9 +63,8 @@ public class DogSpawner : Spawner<DogSpawner>
             if (dogObjCtrl == null)
                 return;
 
-            // 6. Thiết lập Sorting Order
-            dogObjCtrl.DogModel.SpriteRenderer.sortingOrder =
-                dog.GetSiblingIndex() + 1;
+            // Sorting Order giữ như trong prefab: chó phải cùng order với cây, nhà, người
+            // thì đi ra sau mới bị che. Mỗi con một order riêng là nó đè lên mọi thứ.
 
             return;
         }

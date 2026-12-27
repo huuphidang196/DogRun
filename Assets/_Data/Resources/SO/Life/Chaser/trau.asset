@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 314f7829bfd490345ae07893282f9506, type: 3}
+  m_Name: trau
+  m_EditorClassIdentifier: 
+  Id: trau
+  Kind: 2
+  Actor: {fileID: 11400000, guid: 2b555e78c9dc61b4fac9c5252a2b7287, type: 2}
+  WalkSpeed: 0.9
+  RunSpeed: 4.2
+  SightRange: 7.5
+  CatchRange: 1.35
+  GiveUpRange: 28
+  BurstTime: 2.4
+  RestTime: 1.7
+  ChargeWindup: 0.85
+  ChargeSpeed: 12.5
+  ChargeDistance: 15
+  DizzyTime: 2.8
+  IsSlipperWorks: 0
+  StunTime: 2.5
+  CatchKey: quest.fail.trau
+  LoseMoney: 15
+  SlowFactor: 0.5
+  SlowTime: 1.6
+  Voice: buffalo

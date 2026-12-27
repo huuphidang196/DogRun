@@ -1,0 +1,245 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 785f197a546fa7f489a80fb4b47baa8d, type: 3}
+  m_Name: QuestPlaces
+  m_EditorClassIdentifier: 
+  People:
+  - NameKey: npc.teo
+    Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: 11, y: -20.4}
+    TalkRadius: 4.2
+  - NameKey: npc.na
+    Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: 11.6, y: -15.4}
+    TalkRadius: 3.4
+  - NameKey: npc.bom
+    Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: 27.6, y: -1.6}
+    TalkRadius: 3.4
+  - NameKey: npc.tu
+    Portrait: {fileID: 1758358549192469226, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: 74.7, y: -27.9}
+    TalkRadius: 3.4
+  - NameKey: npc.ga
+    Portrait: {fileID: -791612031128088813, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: -111.2, y: 5.6}
+    TalkRadius: 6.4
+  - NameKey: npc.nam
+    Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: 0.8, y: -9.8}
+    TalkRadius: 3.4
+  - NameKey: npc.tam
+    Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: -0.6, y: 36.1}
+    TalkRadius: 3.4
+  - NameKey: npc.yta
+    Portrait: {fileID: -7587890327650776131, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    Position: {x: 17.3, y: -2.4}
+    TalkRadius: 3.4
+  - NameKey: npc.co_giao
+    Portrait: {fileID: -2320573175653399961, guid: 5f302ee7ead4c834b974700d06b56847,
+      type: 3}
+    Position: {x: -51, y: 69.2}
+    TalkRadius: 3.4
+  Things:
+  - NameKey: thing.gio
+    Icon: {fileID: -125861249820414884, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1.1
+  - NameKey: thing.cap
+    Icon: {fileID: -554264600639012046, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1.1
+  - NameKey: thing.dai
+    Icon: {fileID: -305366793982560537, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1
+  - NameKey: thing.sach
+    Icon: {fileID: 8004007960856043746, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1
+  - NameKey: thing.trong
+    Icon: {fileID: -5881286130572502696, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1
+  - NameKey: thing.den
+    Icon: {fileID: 2517882898246258967, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1.1
+  - NameKey: thing.banh
+    Icon: {fileID: -6164778236532711157, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 0.9
+  - NameKey: thing.thu
+    Icon: {fileID: -7368230083241419619, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 0.85
+  - NameKey: thing.ghe
+    Icon: {fileID: 6337514539336028727, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1
+  - NameKey: thing.choi
+    Icon: {fileID: 6263734605965663972, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+    Height: 1.15
+  - NameKey: thing.xo
+    Icon: {fileID: -949284148135759072, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1.1
+  GuardPlaces:
+  - Chaser: ngong
+    Count: 3
+    Position: {x: -28.5, y: -8.5}
+    GuardPosition: {x: -25.5, y: -8.5}
+    Radius: 3
+  - Chaser: ngong
+    Count: 4
+    Position: {x: -17.5, y: 65.5}
+    GuardPosition: {x: -14.5, y: 65.5}
+    Radius: 3
+  - Chaser: ngong
+    Count: 3
+    Position: {x: -10.5, y: 19.5}
+    GuardPosition: {x: -7.5, y: 19.5}
+    Radius: 3
+  - Chaser: ga_choi
+    Count: 1
+    Position: {x: -57.5, y: -1.5}
+    GuardPosition: {x: -55.5, y: -1.5}
+    Radius: 2.5
+  - Chaser: ga_choi
+    Count: 1
+    Position: {x: 39.5, y: -30.5}
+    GuardPosition: {x: 37.5, y: -30.5}
+    Radius: 2.5
+  - Chaser: ga_choi
+    Count: 2
+    Position: {x: -41.5, y: 36.5}
+    GuardPosition: {x: -39.5, y: 36.5}
+    Radius: 2.5
+  - Chaser: trau
+    Count: 1
+    Position: {x: 37.5, y: -48.5}
+    GuardPosition: {x: 33.5, y: -48.5}
+    Radius: 3
+  - Chaser: trau
+    Count: 1
+    Position: {x: -36.5, y: -47.5}
+    GuardPosition: {x: -40.5, y: -47.5}
+    Radius: 3
+  - Chaser: ong
+    Count: 1
+    Position: {x: -5.5, y: 24.5}
+    GuardPosition: {x: -4.5000076, y: 27.499996}
+    Radius: 1.2
+  - Chaser: ong
+    Count: 1
+    Position: {x: 15, y: 65}
+    GuardPosition: {x: 17.6, y: 64}
+    Radius: 1.2
+  Trails:
+  - Points:
+    - {x: -10.500008, y: -8.500004}
+    - {x: -21.500008, y: -1.5000038}
+    - {x: -27.500008, y: 14.499996}
+    - {x: -46.500008, y: 12.499996}
+  - Points:
+    - {x: -1.5000076, y: 34.499996}
+    - {x: -14.500008, y: 19.499996}
+    - {x: -25.500008, y: 14.499996}
+    - {x: -26.500008, y: 9.499996}
+  - Points:
+    - {x: 12.499992, y: -23.500004}
+    - {x: 27.499992, y: -31.500004}
+    - {x: 33.499992, y: -33.500004}
+    - {x: 37.499992, y: -47.500004}
+  - Points:
+    - {x: -49.500008, y: 65.5}
+    - {x: -45.500008, y: 56.499996}
+    - {x: -46.500008, y: 37.499996}
+    - {x: -29.500008, y: 39.499996}
+    - {x: -27.500008, y: 42.499996}
+  - Points:
+    - {x: -54.500008, y: -1.5000038}
+    - {x: -63.500008, y: -18.500004}
+    - {x: -57.500008, y: -24.500004}
+    - {x: -56.500008, y: -24.500004}
+  - Points:
+    - {x: 8.499992, y: 63.499996}
+    - {x: 15.499992, y: 46.499996}
+    - {x: 33.499992, y: 48.499996}
+  Yards:
+  - Position: {x: -6.5, y: 32.5}
+    Radius: 7
+  - Position: {x: 11.5, y: -21.5}
+    Radius: 7
+  - Position: {x: -2.5, y: 65.5}
+    Radius: 6
+  - Position: {x: -37.5, y: -47.5}
+    Radius: 6.5
+  - Position: {x: 25.5, y: -46.5}
+    Radius: 6.5
+  - Position: {x: -27.5, y: 42.5}
+    Radius: 5.5
+  - Position: {x: -105.5, y: 11.5}
+    Radius: 4.5
+  HidePoints:
+  - {x: -70.50001, y: -0.5000038}
+  - {x: 30.499992, y: -45.500004}
+  - {x: 21.499992, y: -45.500004}
+  - {x: 39.499992, y: 23.499996}
+  - {x: -66.50001, y: 69.5}
+  - {x: -45.500008, y: 46.499996}
+  - {x: -56.5, y: -24.5}
+  - {x: 33.5, y: 48.5}
+  - {x: -29.5, y: 69.5}
+  - {x: 47.5, y: -2.5}
+  - {x: -35, y: 18.5}
+  - {x: 6, y: -43.5}
+  - {x: -13.500008, y: -0.5000038}
+  - {x: 21.5, y: 47.5}
+  HideKids:
+  - {fileID: 6523798894598935576, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 4235662339152018782, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 9030211855508680877, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 3805703626266936571, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: -8976047827602857992, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  CropIcons:
+  - {fileID: 5016762256717878046, guid: 7951e9bbffbb2b248a813eceac0a652a, type: 3}
+  - {fileID: -1794787979354789743, guid: 7951e9bbffbb2b248a813eceac0a652a, type: 3}
+  - {fileID: -7798094042919006226, guid: 7951e9bbffbb2b248a813eceac0a652a, type: 3}
+  FarmPoint: {x: -84, y: 50}
+  FruitTrees:
+  - Position: {x: -7.5000076, y: -35.500004}
+    Fruits:
+    - {x: -8.460079, y: -30.594278}
+    - {x: -5.335989, y: -30.342813}
+    - {x: -6.8023987, y: -29.462683}
+  HerdStarts:
+  - {x: -15.5, y: 18.5}
+  - {x: -41.500008, y: 16.499996}
+  - {x: -28.5, y: -8.5}
+  HerdPen: {x: -25.500008, y: 9.499996}
+  Games:
+  - Id: tat_lon
+    Position: {x: -9.500008, y: 35.499996}
+    Icon: {fileID: -6939157379405498545, guid: 420ecbf1699310e4fb441e44bf3ecb1c, type: 3}
+  - Id: tha_dieu
+    Position: {x: 15.6, y: -16.2}
+    Icon: {fileID: 4108957597280848382, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  - Id: o_an_quan
+    Position: {x: 4.7, y: -8.2}
+    Icon: {fileID: 1502769233833574704, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  - Id: nhay_day
+    Position: {x: -23.6, y: -4.6}
+    Icon: {fileID: -8739079830732647404, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  - Id: da_bong
+    Position: {x: 2.6, y: -20}
+    Icon: {fileID: -8218742677117208008, guid: cf6349a5a3e3b664c88d7278f7e72d9f, type: 3}
+  FishPoint: {x: 75.35, y: -31.2}

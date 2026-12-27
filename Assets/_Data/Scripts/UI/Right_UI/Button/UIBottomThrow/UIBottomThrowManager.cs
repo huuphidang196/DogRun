@@ -13,6 +13,9 @@ public class UIBottomThrowManager : StandMonoBehaviour
 
     [SerializeField] protected ButtonSwapManager _ButtonSwapManager;
 
+    [Tooltip("Bật cho màn ngang: đứng ở chỗ câu cá thì nút Câu cá thế chỗ nút ném")]
+    [SerializeField] protected bool _HideInFishingArea = false;
+
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -42,10 +45,17 @@ public class UIBottomThrowManager : StandMonoBehaviour
     {
         if (FarmingPlantManager.Instance == null || PlayerCtrl.Instance == null) return;
 
-        bool isShow = !FarmingPlantManager.Instance.CheckPlayerInPlot();
+        bool isShow = !FarmingPlantManager.Instance.CheckPlayerInPlot() && !this.IsHiddenByFishing();
 
         this.SetActiveUI(this._ThrowButtonUIActiveParent, isShow);
         this.SetActiveUI(this._ButtonSwapManager, isShow);
+    }
+
+    protected virtual bool IsHiddenByFishing()
+    {
+        return this._HideInFishingArea &&
+               AreaManager.Instance != null &&
+               AreaManager.Instance.LakeFishingManager.CheckPlayerInPlotFishingArea();
     }
 
     protected virtual void SetActiveUI(Component ui, bool isShow)

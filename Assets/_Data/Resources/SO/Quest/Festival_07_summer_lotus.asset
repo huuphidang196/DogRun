@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_07_summer_lotus
+  m_EditorClassIdentifier: 
+  Id: summer_lotus
+  Group: 5
+  Order: 7
+  TitleKey: q.summer_lotus.title
+  NoteKey: q.summer_lotus.note
+  Icon: {fileID: -884400064406532432, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  GiverKey: npc.nam
+  GiverPortrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: he
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.summer_lotus.2
+    Position: {x: 0.8, y: -9.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.summer_lotus.1
+    RetryFrom: -1
+  - Type: 4
+    TextKey: q.summer_lotus.3
+    Position: {x: 68, y: -30}
+    Radius: 2.6
+    Points:
+    - {x: 65.3, y: -29.2}
+    - {x: 65.4, y: -30}
+    - {x: 68.1, y: -30.9}
+    - {x: 74.6, y: -30.9}
+    - {x: 75.6, y: -30.1}
+    Sprite: {fileID: -5293410308756641435, guid: 1e012313fb9910b40bafee7c5f956560,
+      type: 3}
+    Sprites: []
+    Height: 0.85
+    Actor: 
+    Item: 0
+    Count: 5
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet:
+    - {x: 65.3, y: -28.1}
+    - {x: 65.5, y: -32.8}
+    - {x: 68.1, y: -33.8}
+    - {x: 74.6, y: -33.9}
+    - {x: 77.5, y: -31.2}
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.summer_lotus.6
+    Position: {x: 0.8, y: -9.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: -5293410308756641435, guid: 1e012313fb9910b40bafee7c5f956560,
+      type: 3}
+    Sprites: []
+    Height: 0.85
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.summer_lotus.4
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.summer_lotus.5
+    RetryFrom: 2
+  StarTime: 75
+  RewardMoney: 260
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_summer_lotus
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

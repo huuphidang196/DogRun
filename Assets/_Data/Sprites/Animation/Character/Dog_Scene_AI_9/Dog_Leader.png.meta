@@ -1,0 +1,1583 @@
+fileFormatVersion: 2
+guid: 0ee218bba87cc0f44bc57355804a4a1c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 634
+        width: 216
+        height: 183
+      alignment: 9
+      pivot: {x: 0.46336, y: 0.43228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d61ba4ecb67f8b30800000000000000
+      internalID: 4291779523569718995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 824
+        width: 218
+        height: 193
+      alignment: 9
+      pivot: {x: 0.45911, y: 0.4123}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902f8d369cc681e00800000000000000
+      internalID: 1015681328191435273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1049
+        width: 215
+        height: 201
+      alignment: 9
+      pivot: {x: 0.45997, y: 0.3942}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c0073a628ae3a30800000000000000
+      internalID: 4196976786660133984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 1050
+        width: 212
+        height: 200
+      alignment: 9
+      pivot: {x: 0.4735, y: 0.39713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bb21edc865d8d00800000000000000
+      internalID: 976531857230445467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 1050
+        width: 214
+        height: 200
+      alignment: 9
+      pivot: {x: 0.4649, y: 0.39713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d334af8d67dc7d0800000000000000
+      internalID: -2896528311045636828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 828
+        width: 216
+        height: 189
+      alignment: 9
+      pivot: {x: 0.46612, y: 0.42508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9ee7d58e53f1810800000000000000
+      internalID: 1738167253305584043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 830
+        width: 216
+        height: 187
+      alignment: 9
+      pivot: {x: 0.46612, y: 0.4253}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6daa96778a5cf00800000000000000
+      internalID: 1136499711808296669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 823
+        width: 214
+        height: 194
+      alignment: 9
+      pivot: {x: 0.47326, y: 0.41226}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b63df4b6d12b6e0800000000000000
+      internalID: -1823362552393667720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 465
+        width: 206
+        height: 165
+      alignment: 9
+      pivot: {x: 0.52019, y: 0.48139}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612cf6fcd1981ca70800000000000000
+      internalID: 8845501904259629590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 306
+        width: 189
+        height: 157
+      alignment: 9
+      pivot: {x: 0.49983, y: 0.50955}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10b6308589ce9bb0800000000000000
+      internalID: -4927279367077842915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 468
+        width: 188
+        height: 162
+      alignment: 9
+      pivot: {x: 0.50552, y: 0.49295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9902baa55f1f9a90800000000000000
+      internalID: -7305085617775179365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 646
+        width: 190
+        height: 171
+      alignment: 9
+      pivot: {x: 0.4958, y: 0.46617}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69014902b4d635af0800000000000000
+      internalID: -408862971724033898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 466
+        width: 199
+        height: 164
+      alignment: 9
+      pivot: {x: 0.51961, y: 0.48519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139e17a41bfcc8c20800000000000000
+      internalID: 3210168994773461297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 465
+        width: 190
+        height: 165
+      alignment: 9
+      pivot: {x: 0.48572, y: 0.48485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36f317584caa7ac0800000000000000
+      internalID: -3856580704190859715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 465
+        width: 190
+        height: 165
+      alignment: 9
+      pivot: {x: 0.49577, y: 0.48831}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a605d5feff28576a0800000000000000
+      internalID: -6452106855394226070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 649
+        width: 190
+        height: 168
+      alignment: 9
+      pivot: {x: 0.50146, y: 0.47364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8e8b28634a56900800000000000000
+      internalID: 677127873017473198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 21
+        width: 247
+        height: 128
+      alignment: 9
+      pivot: {x: 0.53456, y: 0.44906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be338167d55b850e0800000000000000
+      internalID: -2280873798245272597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 228
+        height: 147
+      alignment: 9
+      pivot: {x: 0.53282, y: 0.54313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9066aec019d14170800000000000000
+      internalID: 8161042665981763743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 470
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.48007, y: 0.49975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee9f16d71d9945d0800000000000000
+      internalID: -3077756144628818198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 151
+        width: 196
+        height: 153
+      alignment: 9
+      pivot: {x: 0.47642, y: 0.4549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0108037f726c28690800000000000000
+      internalID: -7601295346094800880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 4
+        width: 191
+        height: 145
+      alignment: 9
+      pivot: {x: 0.4823, y: 0.45572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1e125fd84765d90800000000000000
+      internalID: -7109366808705900064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 467
+        width: 204
+        height: 163
+      alignment: 9
+      pivot: {x: 0.47358, y: 0.48834}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4db91485bed97c0800000000000000
+      internalID: -4062832524527938376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 652
+        width: 215
+        height: 165
+      alignment: 9
+      pivot: {x: 0.50396, y: 0.48436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f670d583dc2a200800000000000000
+      internalID: 189939776265613144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 308
+        width: 233
+        height: 155
+      alignment: 9
+      pivot: {x: 0.51934, y: 0.44026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49e34e3c9b029d80800000000000000
+      internalID: -8245515202074515125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 154
+        width: 212
+        height: 150
+      alignment: 9
+      pivot: {x: 0.48779, y: 0.53111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a83b1174f4e710d0800000000000000
+      internalID: -3452038850835433310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 6
+        width: 202
+        height: 143
+      alignment: 9
+      pivot: {x: 0.46957, y: 0.55303}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaa8ed5d110b2730800000000000000
+      internalID: 3975272321725803213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 306
+        width: 220
+        height: 157
+      alignment: 9
+      pivot: {x: 0.49245, y: 0.50743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b80cf1f58e6e8800800000000000000
+      internalID: 616551720565868726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 157
+        width: 241
+        height: 147
+      alignment: 9
+      pivot: {x: 0.50995, y: 0.34297}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e59403d1e37f1c0800000000000000
+      internalID: -4470035810056839575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 4
+        width: 248
+        height: 145
+      alignment: 9
+      pivot: {x: 0.46829, y: 0.43448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d6aab7374113940800000000000000
+      internalID: 5274019124856122742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 154
+        width: 223
+        height: 150
+      alignment: 9
+      pivot: {x: 0.51052, y: 0.465}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af83f4e8c08085a0800000000000000
+      internalID: -6521070660109496414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 3
+        width: 209
+        height: 146
+      alignment: 9
+      pivot: {x: 0.47111, y: 0.54623}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef873991cb53ff10800000000000000
+      internalID: 2302284721573826537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 310
+        width: 209
+        height: 153
+      alignment: 9
+      pivot: {x: 0.46306, y: 0.51743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbee2513b8b38860800000000000000
+      internalID: 7531066081187654586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1037
+        width: 219
+        height: 213
+      alignment: 9
+      pivot: {x: 0.49253, y: 0.37513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773b1cf4abc484c10800000000000000
+      internalID: 2037963194470871927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1048
+        width: 233
+        height: 202
+      alignment: 9
+      pivot: {x: 0.48614, y: 0.39536}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57fa908fd075e970800000000000000
+      internalID: 8783550753493677914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 647
+        width: 237
+        height: 170
+      alignment: 9
+      pivot: {x: 0.43854, y: 0.47495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69740bd7b2a5aa380800000000000000
+      internalID: -8959249365861382250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1037
+        width: 217
+        height: 213
+      alignment: 9
+      pivot: {x: 0.48337, y: 0.37211}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9af0fc03ad0f4da0800000000000000
+      internalID: -5958528788039927140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1019
+        width: 183
+        height: 231
+      alignment: 9
+      pivot: {x: 0.55256, y: 0.34289}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72555897e816ba50800000000000000
+      internalID: 6536439292147094140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1035
+        width: 222
+        height: 215
+      alignment: 9
+      pivot: {x: 0.47981, y: 0.37195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27233a0b4693c29d0800000000000000
+      internalID: -2797798163880922510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 829
+        width: 240
+        height: 188
+      alignment: 9
+      pivot: {x: 0.47113, y: 0.42235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f366222cdbcc8830800000000000000
+      internalID: 4074855909189641203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1037
+        width: 222
+        height: 213
+      alignment: 9
+      pivot: {x: 0.49164, y: 0.37211}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f061151ad0c3dd750800000000000000
+      internalID: 6331282680391472655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 154
+        width: 214
+        height: 150
+      alignment: 9
+      pivot: {x: 0.49014, y: 0.53376}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54f4872b45e0e090800000000000000
+      internalID: -8007148026516409254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 156
+        width: 206
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46557, y: 0.53551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3887998c32b168c10800000000000000
+      internalID: 2055360120444516483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 308
+        width: 200
+        height: 155
+      alignment: 9
+      pivot: {x: 0.46947, y: 0.51036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd50ea6d4d37e5770800000000000000
+      internalID: 8601439696296216029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 468
+        width: 204
+        height: 162
+      alignment: 9
+      pivot: {x: 0.46113, y: 0.49475}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63021fb887c858850800000000000000
+      internalID: 6378658896611975222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 156
+        width: 213
+        height: 148
+      alignment: 9
+      pivot: {x: 0.48423, y: 0.53551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb36684bab932650800000000000000
+      internalID: 6206975871403047885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 310
+        width: 204
+        height: 153
+      alignment: 9
+      pivot: {x: 0.46378, y: 0.52343}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094655a784388a930800000000000000
+      internalID: 4154715003562583184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 310
+        width: 202
+        height: 153
+      alignment: 9
+      pivot: {x: 0.4731, y: 0.52343}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed4b8c6c0450a170800000000000000
+      internalID: 8187636534896971240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 307
+        width: 206
+        height: 156
+      alignment: 9
+      pivot: {x: 0.4715, y: 0.5135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957b9b5be8d71d190800000000000000
+      internalID: -7939426616189798567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 828
+        width: 190
+        height: 189
+      alignment: 9
+      pivot: {x: 0.48032, y: 0.42066}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a568b575b667410800000000000000
+      internalID: 1474483950952274461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 823
+        width: 186
+        height: 194
+      alignment: 9
+      pivot: {x: 0.49718, y: 0.41204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be755650054fa52e0800000000000000
+      internalID: -2136126448708790293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 650
+        width: 211
+        height: 167
+      alignment: 9
+      pivot: {x: 0.51038, y: 0.47432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f14f9ef643e3be0800000000000000
+      internalID: -1495700370969321713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 634
+        width: 194
+        height: 183
+      alignment: 9
+      pivot: {x: 0.4784, y: 0.43288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61655144d4cc57630800000000000000
+      internalID: 3924267282550052374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 821
+        width: 190
+        height: 196
+      alignment: 9
+      pivot: {x: 0.50037, y: 0.40638}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb398981f31056200800000000000000
+      internalID: 172545531230852027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 819
+        width: 195
+        height: 198
+      alignment: 9
+      pivot: {x: 0.50528, y: 0.40084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1705d95a3428ecfa0800000000000000
+      internalID: -5778538044816797583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 632
+        width: 202
+        height: 185
+      alignment: 9
+      pivot: {x: 0.49222, y: 0.42975}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614df16c8f6f7ce50800000000000000
+      internalID: 6829698908266943510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 468
+        width: 212
+        height: 162
+      alignment: 9
+      pivot: {x: 0.47117, y: 0.49688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb349e75328985d0800000000000000
+      internalID: -3059771305553019909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_00
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 8
+        width: 196
+        height: 141
+      alignment: 9
+      pivot: {x: 0.46742, y: 0.56537}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2841d29f8cd8ccef0800000000000000
+      internalID: -86538398513425278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_01
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 470
+        width: 200
+        height: 160
+      alignment: 9
+      pivot: {x: 0.47595, y: 0.50032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4529f7545eb13f0800000000000000
+      internalID: -928896811466074973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_02
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 646
+        width: 198
+        height: 171
+      alignment: 9
+      pivot: {x: 0.47325, y: 0.4233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819358e55c01be1c0800000000000000
+      internalID: -4473463364982064872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_03
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 5
+        width: 230
+        height: 144
+      alignment: 9
+      pivot: {x: 0.53329, y: 0.35052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2598da3ad8f8f5040800000000000000
+      internalID: 4638583979714120018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_04
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 2
+        width: 196
+        height: 147
+      alignment: 9
+      pivot: {x: 0.50661, y: 0.38301}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487952a09bb9d1e30800000000000000
+      internalID: 4475904823717631876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_05
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 306
+        width: 197
+        height: 157
+      alignment: 9
+      pivot: {x: 0.50399, y: 0.51238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcd1a83e91c06b70800000000000000
+      internalID: 8890318549728484542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_06
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 154
+        width: 197
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47568, y: 0.53111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c520abeb293297660800000000000000
+      internalID: 7383972177222697564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Leader_07
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 156
+        width: 199
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46765, y: 0.54006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185de1393aad74eb0800000000000000
+      internalID: -4735576087073991295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Leader_00: -3452038850835433310
+      Attack_Leader_01: 3975272321725803213
+      Attack_Leader_02: 616551720565868726
+      Attack_Leader_03: -4470035810056839575
+      Attack_Leader_04: 5274019124856122742
+      Attack_Leader_05: -6521070660109496414
+      Attack_Leader_06: 2302284721573826537
+      Attack_Leader_07: 7531066081187654586
+      Attack_Leader_08: -908045898472599513
+      Attack_Leader_09: 8704583413119581291
+      Attack_Leader_10: 9168146679208442672
+      Attack_Leader_11: -3797551356011517612
+      Attack_Leader_12: -7065328733526210237
+      Attack_Leader_13: 5631792099907508370
+      Attack_Leader_14: -4208973362499109321
+      Attack_Leader_15: 7212764676725909872
+      Idle_Leader_00: 4291779523569718995
+      Idle_Leader_01: 1015681328191435273
+      Idle_Leader_02: 4196976786660133984
+      Idle_Leader_03: 976531857230445467
+      Idle_Leader_04: -2896528311045636828
+      Idle_Leader_05: 1738167253305584043
+      Idle_Leader_06: 1136499711808296669
+      Idle_Leader_07: -1823362552393667720
+      Idle_Leader_08: 5620036395194986563
+      Idle_Leader_09: 2672396446000965022
+      Idle_Leader_10: -9193830865883538767
+      Idle_Leader_11: -231502486189682006
+      Idle_Leader_12: 3085723175781497592
+      Idle_Leader_13: -5934960628932076225
+      Idle_Leader_14: 250128523440863685
+      Idle_Leader_15: -1307322404252741448
+      Idle_Leader_16: 5399199514357109414
+      Idle_Leader_17: -7469845208970985728
+      Idle_Leader_18: -4814603773506590425
+      Idle_Leader_19: 3825313797768956221
+      Idle_Leader_20: 2514639519444038873
+      Idle_Leader_21: -1273072602816888757
+      Idle_Leader_22: 215548972625741011
+      Idle_Leader_23: 9217726888822512141
+      Jump_Leader_00: -86538398513425278
+      Jump_Leader_01: -928896811466074973
+      Jump_Leader_02: -4473463364982064872
+      Jump_Leader_03: 4638583979714120018
+      Jump_Leader_04: 4475904823717631876
+      Jump_Leader_05: 8890318549728484542
+      Jump_Leader_06: 7383972177222697564
+      Jump_Leader_07: -4735576087073991295
+      Jump_Leader_08: -8142444318728286081
+      Jump_Leader_09: -2905935161825280924
+      Run_Leader_00: -2280873798245272597
+      Run_Leader_01: 8161042665981763743
+      Run_Leader_02: -3077756144628818198
+      Run_Leader_03: -7601295346094800880
+      Run_Leader_04: -7109366808705900064
+      Run_Leader_05: -4062832524527938376
+      Run_Leader_06: 189939776265613144
+      Run_Leader_07: -8245515202074515125
+      Run_Leader_08: -9009012496102622131
+      Run_Leader_09: 533616670479736821
+      Run_Leader_10: 2176328766818974681
+      Run_Leader_11: -2306447067528816401
+      Search_Leader_00: -8007148026516409254
+      Search_Leader_01: 2055360120444516483
+      Search_Leader_02: 8601439696296216029
+      Search_Leader_03: 6378658896611975222
+      Search_Leader_04: 6206975871403047885
+      Search_Leader_05: 4154715003562583184
+      Search_Leader_06: 8187636534896971240
+      Search_Leader_07: -7939426616189798567
+      Search_Leader_08: -3095131721454833891
+      Search_Leader_09: 2075394493763030900
+      Search_Leader_10: 5289404818078271658
+      Search_Leader_11: 7561267593689693124
+      Special_Leader_00: 1474483950952274461
+      Special_Leader_01: -2136126448708790293
+      Special_Leader_02: -1495700370969321713
+      Special_Leader_03: 3924267282550052374
+      Special_Leader_04: 172545531230852027
+      Special_Leader_05: -5778538044816797583
+      Special_Leader_06: 6829698908266943510
+      Special_Leader_07: -3059771305553019909
+      Special_Leader_08: 4250978375327147623
+      Special_Leader_09: -4033001370937663787
+      Special_Leader_10: 3543603655921312008
+      Special_Leader_11: 30216289092380490
+      Stun_Leader_00: 2037963194470871927
+      Stun_Leader_01: 8783550753493677914
+      Stun_Leader_02: -8959249365861382250
+      Stun_Leader_03: -5958528788039927140
+      Stun_Leader_04: 6536439292147094140
+      Stun_Leader_05: -2797798163880922510
+      Stun_Leader_06: 4074855909189641203
+      Stun_Leader_07: 6331282680391472655
+      Stun_Leader_08: 1574582886458664754
+      Stun_Leader_09: -4570667548053810947
+      Stun_Leader_10: -2296494783299199127
+      Stun_Leader_11: 2329010017313205943
+      Stun_Leader_12: 1153417109013405981
+      Stun_Leader_13: -2818028087620032822
+      Walk_Leader_00: 8845501904259629590
+      Walk_Leader_01: -4927279367077842915
+      Walk_Leader_02: -7305085617775179365
+      Walk_Leader_03: -408862971724033898
+      Walk_Leader_04: 3210168994773461297
+      Walk_Leader_05: -3856580704190859715
+      Walk_Leader_06: -6452106855394226070
+      Walk_Leader_07: 677127873017473198
+      Walk_Leader_08: 385930412555481734
+      Walk_Leader_09: 6398296564716651187
+      Walk_Leader_10: -3942459663818078046
+      Walk_Leader_11: 7213813996044441721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 081fe4ffe06a2ad4698032f7cb1bbce4, type: 3}
+  m_Name: canh_bi
+  m_EditorClassIdentifier: 
+  Id: canh_bi
+  Order: 3
+  NameKey: dish.canh_bi
+  Icon: {fileID: -2960872901082826257, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  Ingredient: 9
+  IngredientCount: 1
+  Price: 26
+  RequireId: eat_pot

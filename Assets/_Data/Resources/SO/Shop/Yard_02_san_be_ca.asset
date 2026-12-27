@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b8294cc64558c94b849f67cfcddcfb0, type: 3}
+  m_Name: Yard_02_san_be_ca
+  m_EditorClassIdentifier: 
+  Id: san_be_ca
+  Tab: 2
+  Order: 2
+  Icon: {fileID: -8620142146710011033, guid: 6c0d3525b708e724092a91390461664b, type: 3}
+  TitleKey: item.san_be_ca
+  NoteKey: item.san_be_ca.note
+  CoinPrice: 18000
+  ProductId: san_be_ca
+  VndPrice: 29000
+  RequireId: 
+  Season: 
+  Includes: []

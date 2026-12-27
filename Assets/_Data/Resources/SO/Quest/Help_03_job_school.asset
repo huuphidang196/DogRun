@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Help_03_job_school
+  m_EditorClassIdentifier: 
+  Id: job_school
+  Group: 3
+  Order: 3
+  TitleKey: q.job_school.title
+  NoteKey: q.job_school.note
+  Icon: {fileID: 8004007960856043746, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  GiverKey: npc.na
+  GiverPortrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.job_school.3
+    Position: {x: 11.6, y: -15.4}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.na
+      Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_school.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.job_school.2
+    RetryFrom: -1
+  - Type: 7
+    TextKey: q.job_school.4
+    Position: {x: -49.5, y: 67.5}
+    Radius: 3.2
+    Points:
+    - {x: 11.6, y: -15.4}
+    Sprite: {fileID: 8004007960856043746, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: na
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards:
+    - Chaser: ngong
+      Count: 2
+      Position: {x: -10.500008, y: 34.499996}
+      Radius: 1.4
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.job_school.7
+    Position: {x: -51, y: 69.2}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.co_giao
+      Portrait: {fileID: -2320573175653399961, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_school.5
+    - SpeakerKey: npc.co_giao
+      Portrait: {fileID: -9069880379420934761, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_school.6
+    RetryFrom: -1
+  StarTime: 60
+  RewardMoney: 240
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_job_school
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

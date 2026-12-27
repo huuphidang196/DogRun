@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b8294cc64558c94b849f67cfcddcfb0, type: 3}
+  m_Name: Special_02_no_ads
+  m_EditorClassIdentifier: 
+  Id: no_ads
+  Tab: 7
+  Order: 2
+  Icon: {fileID: 7207753962508991022, guid: cf6349a5a3e3b664c88d7278f7e72d9f, type: 3}
+  TitleKey: item.no_ads
+  NoteKey: item.no_ads.note
+  CoinPrice: 0
+  ProductId: no_ads
+  VndPrice: 49000
+  RequireId: 
+  Season: 
+  Includes: []

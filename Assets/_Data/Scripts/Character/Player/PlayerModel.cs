@@ -12,7 +12,12 @@ public class PlayerModel : ObjMovementModel
     [SerializeField] protected bool _isThrowing = false;
     public bool IsThrowing => this._isThrowing;
 
+    [Tooltip("Vật rời tay ở đoạn nào của animation ném (0..1), lúc tay vung tới trước")]
+    [SerializeField, Range(0f, 1f)] protected float _ThrowReleaseTime = .5f;
+    private bool _isThrowReleased = false;
+
     public event Action OnThrowStart;
+    public event Action OnThrowRelease;
     public event Action OnThrowAnimationEnd;
     protected override void LoadCharaterAnimator()
     {
@@ -36,6 +41,7 @@ public class PlayerModel : ObjMovementModel
         if (!_isThrowing && GameDataManager.Instance.IsPlayerThrow())
         {
             _isThrowing = true;
+            _isThrowReleased = false;
             this.OnThrowStart?.Invoke(); // 👉 nơi này sẽ trigger việc quay mặt về chó gần n
         }
 
@@ -44,9 +50,16 @@ public class PlayerModel : ObjMovementModel
             AnimatorStateInfo state = this._Char_Animator.GetCurrentAnimatorStateInfo(0);
 
             // 👉 CHỈ check khi đang ở animation Throw
-            if (!this._Char_Animator.IsInTransition(0) &&
-                state.IsTag("Throw") &&
-                state.normalizedTime >= 1f)
+            bool isThrowState = !this._Char_Animator.IsInTransition(0) && state.IsTag("Throw");
+
+            // 👉 Tay vung tới trước thì vật mới rời tay
+            if (isThrowState && !_isThrowReleased && state.normalizedTime >= this._ThrowReleaseTime)
+            {
+                _isThrowReleased = true;
+                this.OnThrowRelease?.Invoke();
+            }
+
+            if (isThrowState && state.normalizedTime >= 1f)
             {
                 _isThrowing = false;
                 GameDataManager.Instance.SetPlayerThrowInput(false);

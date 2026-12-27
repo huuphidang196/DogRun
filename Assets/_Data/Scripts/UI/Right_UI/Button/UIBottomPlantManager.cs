@@ -17,6 +17,9 @@ public class UIBottomPlantManager : StandMonoBehaviour
     [SerializeField] protected Sprite _Sprite_WateringCan; // Plowed
     [SerializeField] protected Sprite _Sprite_Sickle;      // Harvestable
 
+    [Header("Landscape (để trống nếu không dùng)")]
+    [SerializeField] protected Transform _Water_Button;    // nút bình tưới, chỉ hiện trong khu ruộng
+
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -46,6 +49,18 @@ public class UIBottomPlantManager : StandMonoBehaviour
     {
         this.UpdateScrollUIPlant();
         this.UpdatePlantActionButton();
+        this.UpdateWaterButton();
+    }
+
+    protected virtual void UpdateWaterButton()
+    {
+        if (this._Water_Button == null) return;
+
+        bool isShow = FarmingPlantManager.Instance.CheckPlayerInPlot();
+
+        if (this._Water_Button.gameObject.activeSelf == isShow) return;
+
+        this._Water_Button.gameObject.SetActive(isShow);
     }
 
     protected virtual void UpdateScrollUIPlant()

@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_09_rain_boat
+  m_EditorClassIdentifier: 
+  Id: rain_boat
+  Group: 5
+  Order: 9
+  TitleKey: q.rain_boat.title
+  NoteKey: q.rain_boat.note
+  Icon: {fileID: 2007528818910001972, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  GiverKey: npc.na
+  GiverPortrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: mua
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.rain_boat.2
+    Position: {x: 11.6, y: -15.4}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.na
+      Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.rain_boat.1
+    RetryFrom: -1
+  - Type: 18
+    TextKey: q.rain_boat.3
+    Position: {x: -94.6, y: 14.1}
+    Radius: 2.6
+    Points:
+    - {x: -93.3, y: 13.9}
+    - {x: -94.6, y: 13.9}
+    - {x: -95.9, y: 13.9}
+    Sprite: {fileID: 2007528818910001972, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 0.66
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet:
+    - {x: -93.4, y: 10.7}
+    - {x: -94.6, y: 10.4}
+    - {x: -95.7, y: 10.8}
+    Drift: {x: 0.03, y: -1.1}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 1
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props:
+    - Actor: na
+      Sprite: {fileID: 0}
+      Height: 1
+      Foot: {x: -91, y: 13.2}
+      IsFlip: 1
+      IsStay: 1
+      Pose: -1
+    Lines: []
+    RetryFrom: -1
+  - Type: 20
+    TextKey: q.rain_boat.6
+    Position: {x: -94.6, y: 14.1}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: 2007528818910001972, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 4.5
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.na
+      Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.rain_boat.4
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.rain_boat.5
+    RetryFrom: -1
+  StarTime: 65
+  RewardMoney: 260
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_rain_boat
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

@@ -29,6 +29,11 @@ public class CameraFollower : StandMonoBehaviour
     [SerializeField] private float minY = -24f;
     [SerializeField] private float maxY = 18f;
 
+    [Header("Landscape")]
+    [Tooltip("Bật: khung hình không bao giờ lộ ra ngoài _MapRect, tự tính theo tỉ lệ màn hình (thay cho minX, maxX, minY, maxY)")]
+    [SerializeField] private bool _ClampByMap = false;
+    [SerializeField] private Rect _MapRect = new Rect(-127.5f, -71f, 217f, 166f);
+
     [Header("Camera Zones")]
     [SerializeField] private List<CameraZone> _Zones = new List<CameraZone>();
 
@@ -55,10 +60,42 @@ public class CameraFollower : StandMonoBehaviour
             smoothTime
         );
 
-        smoothPosition.x = Mathf.Clamp(smoothPosition.x, minX, maxX);
-        smoothPosition.y = Mathf.Clamp(smoothPosition.y, minY, maxY);
+        if (this._ClampByMap && Camera.main != null)
+        {
+            smoothPosition = this.ClampByMap(smoothPosition);
+        }
+        else
+        {
+            smoothPosition.x = Mathf.Clamp(smoothPosition.x, minX, maxX);
+            smoothPosition.y = Mathf.Clamp(smoothPosition.y, minY, maxY);
+        }
 
         transform.position = smoothPosition;
+    }
+
+    /// <summary>
+    /// Player vừa được đưa tới chỗ khác (tỉnh dậy ở Trạm xá, vào lại game): khung hình tới ngay, không trượt qua cả làng.
+    /// </summary>
+    public void Snap()
+    {
+        if (PlayerCtrl.Instance == null) return;
+
+        this.velocity = Vector3.zero;
+        this.transform.position = PlayerCtrl.Instance.transform.position + this.offset;
+    }
+
+    /// <summary>
+    /// Giữ cả khung hình nằm trong bản đồ, dù màn hình rộng hay hẹp.
+    /// </summary>
+    private Vector3 ClampByMap(Vector3 position)
+    {
+        float halfHeight = Camera.main.orthographicSize;
+        float halfWidth = halfHeight * Camera.main.aspect;
+
+        position.x = Mathf.Clamp(position.x, this._MapRect.xMin + halfWidth, this._MapRect.xMax - halfWidth);
+        position.y = Mathf.Clamp(position.y, this._MapRect.yMin + halfHeight, this._MapRect.yMax - halfHeight);
+
+        return position;
     }
 
     /// <summary>

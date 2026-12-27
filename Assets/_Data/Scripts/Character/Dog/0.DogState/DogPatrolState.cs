@@ -84,7 +84,7 @@ public class DogPatrolState : DogStateAbstract, IDogState, IDogStuckHandler
 
         for (int i = 0; i < this._MaxAttempts; i++)
         {
-            if (!patrolArea.TryGetRandomPointInPatrolArea(out Vector2 candidate))
+            if (!this.TryGetCandidate(patrolArea, out Vector2 candidate))
                 return false;
 
             if (!validator.TryGetValidDestination(candidate, out Vector2 point))
@@ -99,6 +99,30 @@ public class DogPatrolState : DogStateAbstract, IDogState, IDogStuckHandler
         }
 
         return false;
+    }
+
+    // Điểm sát ngay chân thì bước một hai bước đã dừng, nhìn như giật mình: mỗi lần đi phải đi hẳn một đoạn
+    private const float MIN_WALK = 1.5f;
+    private const int MIN_WALK_ATTEMPTS = 8;
+
+    // Con có chỗ canh riêng thì đi quanh chỗ đó, không thì đi khắp sân
+    protected virtual bool TryGetCandidate(InputManagerInstance patrolArea, out Vector2 candidate)
+    {
+        float radius = this.DogObjCtrl.PatrolRadius;
+
+        if (radius <= 0f) return patrolArea.TryGetRandomPointInPatrolArea(out candidate);
+
+        Vector2 here = this.DogObjCtrl.transform.position;
+        float min = Mathf.Min(MIN_WALK, radius * 0.8f);
+        candidate = here;
+
+        for (int i = 0; i < MIN_WALK_ATTEMPTS; i++)
+        {
+            candidate = this.DogObjCtrl.PatrolCenter + Random.insideUnitCircle * radius;
+            if ((candidate - here).sqrMagnitude >= min * min) break;
+        }
+
+        return true;
     }
 
     /// <summary>

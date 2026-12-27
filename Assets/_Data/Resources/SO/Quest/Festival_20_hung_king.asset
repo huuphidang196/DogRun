@@ -1,0 +1,207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_20_hung_king
+  m_EditorClassIdentifier: 
+  Id: hung_king
+  Group: 5
+  Order: 20
+  TitleKey: q.hung_king.title
+  NoteKey: q.hung_king.note
+  Icon: {fileID: 1586056484786944657, guid: 7bf713133b370a748a070cb5bf75d2da, type: 3}
+  GiverKey: npc.nam
+  GiverPortrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: gio_to
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.hung_king.3
+    Position: {x: 0.8, y: -9.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.hung_king.1
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.hung_king.2
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.hung_king.5
+    Position: {x: 17.9, y: 70.6}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.me
+      Portrait: {fileID: 7966628495509025040, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.hung_king.4
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.hung_king.6
+    Position: {x: -5.5, y: 42.5}
+    Radius: 2.4
+    Points: []
+    Sprite: {fileID: 1243953964725828762, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 1
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: 2
+  - Type: 2
+    TextKey: q.hung_king.7
+    Position: {x: 18.499992, y: 65.5}
+    Radius: 1.3
+    Points: []
+    Sprite: {fileID: 1586056484786944657, guid: 7bf713133b370a748a070cb5bf75d2da,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.hung_king.10
+    Position: {x: -5.5, y: 42.5}
+    Radius: 2.4
+    Points: []
+    Sprite: {fileID: 1586056484786944657, guid: 7bf713133b370a748a070cb5bf75d2da,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 1
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.hung_king.8
+    - SpeakerKey: npc.tam
+      Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.hung_king.9
+    RetryFrom: 4
+  StarTime: 110
+  RewardMoney: 320
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: 
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

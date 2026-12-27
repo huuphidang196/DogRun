@@ -10,6 +10,23 @@ public class FarmingPlantManager : Singleton<FarmingPlantManager>
     public CropDefinitionSO CropSO_Needed(CropType cropType) => this._List_CropSO.Find(x => x.CropType == cropType);
 
     [SerializeField] protected List<PlotData> _Plots;
+    public List<PlotData> Plots => this._Plots;
+
+    /// <summary>Trồng lại đúng cây, đúng độ lớn khi nạp game đã lưu.</summary>
+    public virtual void RestorePlot(Vector3Int origin, PlotState state, CropType cropType, GrowthStage stage, float timer)
+    {
+        PlotData plot = this._Plots.Find(x => x.Origin == origin);
+        CropDefinitionSO crop = this.CropSO_Needed(cropType);
+
+        if (plot == null || crop == null) return;
+
+        plot.State = state;
+        plot.CropSO = crop;
+        plot.GrowthStage = stage;
+        plot.GrowTimer = timer;
+
+        this.GroundPlant.Plant(plot.Origin, plot.CropSO, plot.GrowthStage);
+    }
     private const int Count_Plot = 2;
 
     [SerializeField] protected GroundPlant _GroundPlant;
@@ -165,12 +182,38 @@ public class FarmingPlantManager : Singleton<FarmingPlantManager>
         }
     }
 
+    /// <summary>Có ô nào đang lớn không.</summary>
+    public virtual bool HasGrowingPlot() => this._Plots.Exists(x => x.State == PlotState.Growing && x.CropSO != null);
+
+    /// <summary>Mọi cây đang lớn chín ngay (xem quảng cáo ở ruộng).</summary>
+    public virtual void RipenAll()
+    {
+        foreach (PlotData plot in this._Plots)
+        {
+            if (plot.State != PlotState.Growing || plot.CropSO == null) continue;
+
+            plot.GrowTimer = 0f;
+            plot.GrowthStage = GrowthStage.Mature;
+            plot.State = PlotState.Harvestable;
+            this.GroundPlant.Plant(plot.Origin, plot.CropSO, plot.GrowthStage);
+        }
+    }
+
     /// <summary>
     /// Một điểm bất kỳ có nằm trong khu ruộng không (dùng cho Player và điểm đến của chó).
     /// </summary>
     public virtual bool CheckInsideFarmArea(Vector2 position)
     {
         return this.m_FarmArea != null && this.m_FarmArea.OverlapPoint(position);
+    }
+
+    /// <summary>
+    /// Ở trong khu ruộng, hoặc cách mép ruộng không quá distance.
+    /// </summary>
+    public virtual bool CheckNearFarmArea(Vector2 position, float distance)
+    {
+        return this.m_FarmArea != null &&
+               (this.m_FarmArea.ClosestPoint(position) - position).sqrMagnitude <= distance * distance;
     }
 
     public virtual bool CheckPlayerInPlot() => this.CheckInsideFarmArea(PlayerCtrl.Instance.transform.position);

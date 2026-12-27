@@ -1,0 +1,1589 @@
+fileFormatVersion: 2
+guid: cecba63443ed2e445b4d270251fcda0a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 749
+        width: 196
+        height: 173
+      alignment: 9
+      pivot: {x: 0.49786, y: 0.45718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cbadf9ddedde500800000000000000
+      internalID: 427242583121116211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 742
+        width: 195
+        height: 180
+      alignment: 9
+      pivot: {x: 0.49603, y: 0.44025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56afdaa065556f0b0800000000000000
+      internalID: -5695270850728691099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 950
+        width: 193
+        height: 188
+      alignment: 9
+      pivot: {x: 0.5056, y: 0.42461}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca495d48d00e3e70800000000000000
+      internalID: 9096709226345614021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 951
+        width: 196
+        height: 187
+      alignment: 9
+      pivot: {x: 0.50369, y: 0.42458}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aca246a28a952e80800000000000000
+      internalID: -8203981260259677021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 958
+        width: 198
+        height: 180
+      alignment: 9
+      pivot: {x: 0.50436, y: 0.44342}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6cdef46d1aa6cd0800000000000000
+      internalID: -2564059095998019850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 751
+        width: 200
+        height: 171
+      alignment: 9
+      pivot: {x: 0.50645, y: 0.47086}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309e39b1a9c2ced40800000000000000
+      internalID: 5614911875823429891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 571
+        width: 200
+        height: 169
+      alignment: 9
+      pivot: {x: 0.50788, y: 0.47472}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eb69ff4543e7b00800000000000000
+      internalID: 828156921152716415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 745
+        width: 197
+        height: 177
+      alignment: 9
+      pivot: {x: 0.50403, y: 0.45333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3d84c5bccde9c50800000000000000
+      internalID: 6674014463794402219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 419
+        width: 188
+        height: 149
+      alignment: 9
+      pivot: {x: 0.51573, y: 0.53246}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a2861a9b7dd71b0800000000000000
+      internalID: -5657128364630595023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 420
+        width: 177
+        height: 148
+      alignment: 9
+      pivot: {x: 0.48565, y: 0.54335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2ccc5cbffd68e00800000000000000
+      internalID: 1046770235858535114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 419
+        width: 177
+        height: 149
+      alignment: 9
+      pivot: {x: 0.48764, y: 0.53246}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335188d148c087d10800000000000000
+      internalID: 2123460985875862835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 416
+        width: 176
+        height: 152
+      alignment: 9
+      pivot: {x: 0.47071, y: 0.52459}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357bee9d8b4f03680800000000000000
+      internalID: -8777246598977636525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 418
+        width: 190
+        height: 150
+      alignment: 9
+      pivot: {x: 0.50589, y: 0.49399}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa92f628e8dcacfa0800000000000000
+      internalID: -5779581159819236945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 414
+        width: 179
+        height: 154
+      alignment: 9
+      pivot: {x: 0.46613, y: 0.51389}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f472f46df92cb3060800000000000000
+      internalID: 6934350043018110799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 585
+        width: 179
+        height: 155
+      alignment: 9
+      pivot: {x: 0.47675, y: 0.51032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e124aae0daf520e10800000000000000
+      internalID: 2162395967971279390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 413
+        width: 179
+        height: 155
+      alignment: 9
+      pivot: {x: 0.48121, y: 0.51702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e1240e8e83f0cc0800000000000000
+      internalID: -3742710192475595264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 138
+        width: 211
+        height: 125
+      alignment: 9
+      pivot: {x: 0.505, y: 0.4728}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c96070778f464c10800000000000000
+      internalID: 2037403324557322690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 420
+        width: 193
+        height: 148
+      alignment: 9
+      pivot: {x: 0.51497, y: 0.54054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4686ccf45c7e951f0800000000000000
+      internalID: -1055557803008300956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 414
+        width: 183
+        height: 154
+      alignment: 9
+      pivot: {x: 0.493, y: 0.51753}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec1d97f7854e1ef0800000000000000
+      internalID: -135594488497365778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 585
+        width: 181
+        height: 155
+      alignment: 9
+      pivot: {x: 0.47539, y: 0.51387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6218496645664e0800000000000000
+      internalID: -1988809385882605913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 273
+        width: 180
+        height: 138
+      alignment: 9
+      pivot: {x: 0.4902, y: 0.4654}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65776b05e10d93d90800000000000000
+      internalID: -7117428907460626602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 581
+        width: 184
+        height: 159
+      alignment: 9
+      pivot: {x: 0.47687, y: 0.50629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b333e754eaca4390800000000000000
+      internalID: -7833225519781694539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 414
+        width: 187
+        height: 154
+      alignment: 9
+      pivot: {x: 0.46757, y: 0.51412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c4b233e417a4340800000000000000
+      internalID: 4848812529497623706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 279
+        width: 201
+        height: 132
+      alignment: 9
+      pivot: {x: 0.49715, y: 0.40928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f443a29e48a459a0800000000000000
+      internalID: -6245181727834946314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 132
+        width: 178
+        height: 131
+      alignment: 9
+      pivot: {x: 0.48153, y: 0.609}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838eac47ddd9949b0800000000000000
+      internalID: -5095367928920217544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 5
+        width: 182
+        height: 125
+      alignment: 9
+      pivot: {x: 0.47378, y: 0.63965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5158b9324f96a00800000000000000
+      internalID: 750399246704121281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 265
+        width: 179
+        height: 146
+      alignment: 9
+      pivot: {x: 0.4731, y: 0.51521}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b919ebf7ab2eb8b0800000000000000
+      internalID: -5134618524669896264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 5
+        width: 200
+        height: 125
+      alignment: 9
+      pivot: {x: 0.52004, y: 0.372}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c43f72685b387580800000000000000
+      internalID: -8829241818664192823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 273
+        width: 209
+        height: 138
+      alignment: 9
+      pivot: {x: 0.46782, y: 0.48338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d698a48a757620560800000000000000
+      internalID: 7278493573967415661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 269
+        width: 193
+        height: 142
+      alignment: 9
+      pivot: {x: 0.52419, y: 0.55955}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88061b3cad0eff40800000000000000
+      internalID: 5764059606457649291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 132
+        width: 179
+        height: 131
+      alignment: 9
+      pivot: {x: 0.46756, y: 0.61293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf67f0f6ba5d43da0800000000000000
+      internalID: -5965908674079656197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 275
+        width: 182
+        height: 136
+      alignment: 9
+      pivot: {x: 0.47757, y: 0.58175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb81293595a8f610800000000000000
+      internalID: 1655254923385867228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 929
+        width: 200
+        height: 209
+      alignment: 9
+      pivot: {x: 0.4847, y: 0.38241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea3e9d6dec699fc0800000000000000
+      internalID: -3487636669419603225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 747
+        width: 218
+        height: 175
+      alignment: 9
+      pivot: {x: 0.4401, y: 0.45598}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e3a36c5e00e44d0800000000000000
+      internalID: -3148578102612181494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 574
+        width: 217
+        height: 166
+      alignment: 9
+      pivot: {x: 0.43827, y: 0.4775}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08b8000dac491700800000000000000
+      internalID: 511524338596886543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 938
+        width: 211
+        height: 200
+      alignment: 9
+      pivot: {x: 0.48848, y: 0.39998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3e9a658d6e4f510800000000000000
+      internalID: 1582143185955185615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 924
+        width: 198
+        height: 214
+      alignment: 9
+      pivot: {x: 0.50652, y: 0.37423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2ba7a8080b3d410800000000000000
+      internalID: 1500737166970106577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 945
+        width: 210
+        height: 193
+      alignment: 9
+      pivot: {x: 0.48644, y: 0.41583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3960a76f20ceafee0800000000000000
+      internalID: -1226408451035756909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 570
+        width: 206
+        height: 170
+      alignment: 9
+      pivot: {x: 0.46236, y: 0.46844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe54792684aefba20800000000000000
+      internalID: 3080438266757334511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 928
+        width: 201
+        height: 210
+      alignment: 9
+      pivot: {x: 0.49497, y: 0.37959}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccc0f4f8e5d5b920800000000000000
+      internalID: 3005543522858224843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 136
+        width: 207
+        height: 127
+      alignment: 9
+      pivot: {x: 0.49593, y: 0.62671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540a46eed0933e350800000000000000
+      internalID: 6044737856858267717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 136
+        width: 192
+        height: 127
+      alignment: 9
+      pivot: {x: 0.4716, y: 0.6227}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc91bab1da16a96b0800000000000000
+      internalID: -5288807416271791668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 278
+        width: 190
+        height: 133
+      alignment: 9
+      pivot: {x: 0.46739, y: 0.60139}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbbdbc4f98c15d10800000000000000
+      internalID: 2112690286726331326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 278
+        width: 197
+        height: 133
+      alignment: 9
+      pivot: {x: 0.47019, y: 0.60139}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0e52f8a420d61b0800000000000000
+      internalID: -5661866637282385713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 133
+        width: 196
+        height: 130
+      alignment: 9
+      pivot: {x: 0.47506, y: 0.61572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98d5d890e76faab0800000000000000
+      internalID: -4994659247396104038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 136
+        width: 192
+        height: 127
+      alignment: 9
+      pivot: {x: 0.47264, y: 0.6227}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c733e813f588458e0800000000000000
+      internalID: -1705588416431901828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 133
+        width: 191
+        height: 130
+      alignment: 9
+      pivot: {x: 0.46813, y: 0.6118}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72d0d5548afdb230800000000000000
+      internalID: 3656353918777086589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 133
+        width: 201
+        height: 130
+      alignment: 9
+      pivot: {x: 0.47631, y: 0.60788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f78e34cecdd656f0800000000000000
+      internalID: -696125212256729100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 749
+        width: 185
+        height: 173
+      alignment: 9
+      pivot: {x: 0.49803, y: 0.46048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487dc70af5b0b7a90800000000000000
+      internalID: -7315240664390903932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 743
+        width: 183
+        height: 179
+      alignment: 9
+      pivot: {x: 0.50785, y: 0.44567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fcd685720f5ff80800000000000000
+      internalID: -8073282705213763730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 751
+        width: 172
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5253, y: 0.46669}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3881757b686e54910800000000000000
+      internalID: 1821115090617178243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 750
+        width: 165
+        height: 172
+      alignment: 9
+      pivot: {x: 0.53401, y: 0.46357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac5fae069cc2a5e0800000000000000
+      internalID: -1899731147933393752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 748
+        width: 163
+        height: 174
+      alignment: 9
+      pivot: {x: 0.54126, y: 0.45743}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590ceec4d006fb770800000000000000
+      internalID: 8628721021306716309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 955
+        width: 181
+        height: 183
+      alignment: 9
+      pivot: {x: 0.51589, y: 0.43732}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcbbd3df7a6d2660800000000000000
+      internalID: 7362658063068413136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 951
+        width: 184
+        height: 187
+      alignment: 9
+      pivot: {x: 0.51355, y: 0.4236}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57983a53c8513f890800000000000000
+      internalID: -7425567668664301195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 570
+        width: 200
+        height: 170
+      alignment: 9
+      pivot: {x: 0.49825, y: 0.46985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a7fde99c4f72ca0800000000000000
+      internalID: -6041591228303181308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_00
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 134
+        width: 181
+        height: 129
+      alignment: 9
+      pivot: {x: 0.48738, y: 0.61938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2a496d7bda763c0800000000000000
+      internalID: -4366330308621720912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_01
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 582
+        width: 177
+        height: 158
+      alignment: 9
+      pivot: {x: 0.47904, y: 0.50316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891b88f48b37d0810800000000000000
+      internalID: 1733168667053044120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_02
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 582
+        width: 179
+        height: 158
+      alignment: 9
+      pivot: {x: 0.48016, y: 0.43671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9da4b743902c8690800000000000000
+      internalID: -7598662654345564770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_03
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 5
+        width: 193
+        height: 125
+      alignment: 9
+      pivot: {x: 0.50692, y: 0.3468}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f389092aebf6e2110800000000000000
+      internalID: 1238049812135319615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_04
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 277
+        width: 176
+        height: 134
+      alignment: 9
+      pivot: {x: 0.50974, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542912ab37a18b4d0800000000000000
+      internalID: -3118713657607744955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_05
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 578
+        width: 175
+        height: 162
+      alignment: 9
+      pivot: {x: 0.49635, y: 0.49275}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0199a2c53a594d0800000000000000
+      internalID: -3128414749891948324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_06
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 420
+        width: 178
+        height: 148
+      alignment: 9
+      pivot: {x: 0.47019, y: 0.54054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d505c664e997b50800000000000000
+      internalID: 6591473554935536989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump_Clever_07
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 267
+        width: 183
+        height: 144
+      alignment: 9
+      pivot: {x: 0.47564, y: 0.5533}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5825f51f720538530800000000000000
+      internalID: 3856013838442779269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Clever_00: -5095367928920217544
+      Attack_Clever_01: 750399246704121281
+      Attack_Clever_02: -5134618524669896264
+      Attack_Clever_03: -8829241818664192823
+      Attack_Clever_04: 7278493573967415661
+      Attack_Clever_05: 5764059606457649291
+      Attack_Clever_06: -5965908674079656197
+      Attack_Clever_07: 1655254923385867228
+      Attack_Clever_08: 6460841497938642582
+      Attack_Clever_09: -7411090944394939547
+      Attack_Clever_10: -1966305898075679764
+      Attack_Clever_11: 6401905016514748460
+      Attack_Clever_12: 9073831235013597548
+      Attack_Clever_13: -5283797513138013107
+      Attack_Clever_14: -2021850058404035275
+      Attack_Clever_15: -5818513732165046558
+      Idle_Clever_00: 427242583121116211
+      Idle_Clever_01: -5695270850728691099
+      Idle_Clever_02: 9096709226345614021
+      Idle_Clever_03: -8203981260259677021
+      Idle_Clever_04: -2564059095998019850
+      Idle_Clever_05: 5614911875823429891
+      Idle_Clever_06: 828156921152716415
+      Idle_Clever_07: 6674014463794402219
+      Idle_Clever_08: -5481015847755163715
+      Idle_Clever_09: -1041169408648247668
+      Idle_Clever_10: 8294814262081644738
+      Idle_Clever_11: 2420040825988087251
+      Idle_Clever_12: -211057999637112404
+      Idle_Clever_13: 8659037380447780560
+      Idle_Clever_14: 2588394322840768267
+      Idle_Clever_15: -847452944017101951
+      Idle_Clever_16: -8594009819951544116
+      Idle_Clever_17: -5121310729988730640
+      Idle_Clever_18: 6044851559755014848
+      Idle_Clever_19: 1425375559193159341
+      Idle_Clever_20: 3804059161435618330
+      Idle_Clever_21: -2497962702649139039
+      Idle_Clever_22: -616553886444515308
+      Idle_Clever_23: 1764684979030167345
+      Jump_Clever_00: -4366330308621720912
+      Jump_Clever_01: 1733168667053044120
+      Jump_Clever_02: -7598662654345564770
+      Jump_Clever_03: 1238049812135319615
+      Jump_Clever_04: -3118713657607744955
+      Jump_Clever_05: -3128414749891948324
+      Jump_Clever_06: 6591473554935536989
+      Jump_Clever_07: 3856013838442779269
+      Jump_Clever_08: -193212414656799677
+      Jump_Clever_09: 8466692741356046307
+      Run_Clever_00: 2037403324557322690
+      Run_Clever_01: -1055557803008300956
+      Run_Clever_02: -135594488497365778
+      Run_Clever_03: -1988809385882605913
+      Run_Clever_04: -7117428907460626602
+      Run_Clever_05: -7833225519781694539
+      Run_Clever_06: 4848812529497623706
+      Run_Clever_07: -6245181727834946314
+      Run_Clever_08: 6531929203376361925
+      Run_Clever_09: -6758921789094892987
+      Run_Clever_10: -7119686272969295286
+      Run_Clever_11: 235560450259674988
+      Search_Clever_00: 6044737856858267717
+      Search_Clever_01: -5288807416271791668
+      Search_Clever_02: 2112690286726331326
+      Search_Clever_03: -5661866637282385713
+      Search_Clever_04: -4994659247396104038
+      Search_Clever_05: -1705588416431901828
+      Search_Clever_06: 3656353918777086589
+      Search_Clever_07: -696125212256729100
+      Search_Clever_08: -8762344139880715307
+      Search_Clever_09: 390171729974597370
+      Search_Clever_10: -869951075974098508
+      Search_Clever_11: 1035466567787648835
+      Special_Clever_00: -7315240664390903932
+      Special_Clever_01: -8073282705213763730
+      Special_Clever_02: 1821115090617178243
+      Special_Clever_03: -1899731147933393752
+      Special_Clever_04: 8628721021306716309
+      Special_Clever_05: 7362658063068413136
+      Special_Clever_06: -7425567668664301195
+      Special_Clever_07: -6041591228303181308
+      Special_Clever_08: -5489667912106728314
+      Special_Clever_09: 4552337960609294512
+      Special_Clever_10: -6270290456687248430
+      Special_Clever_11: -1824444984984045636
+      Special_Clever_12: -435973108014840463
+      Special_Clever_13: 1696203488330631261
+      Special_Clever_14: 4820662699074605385
+      Special_Clever_15: -6449248733731838671
+      Special_Clever_16: -4659987003870332793
+      Special_Clever_17: 5011104482791208844
+      Stun_Clever_00: -3487636669419603225
+      Stun_Clever_01: -3148578102612181494
+      Stun_Clever_02: 511524338596886543
+      Stun_Clever_03: 1582143185955185615
+      Stun_Clever_04: 1500737166970106577
+      Stun_Clever_05: -1226408451035756909
+      Stun_Clever_06: 3080438266757334511
+      Stun_Clever_07: 3005543522858224843
+      Stun_Clever_08: 7283766382369515665
+      Stun_Clever_09: -4070868429609471907
+      Stun_Clever_10: -8365522318778955529
+      Stun_Clever_11: 4878830313708097749
+      Stun_Clever_12: -1983148627186130102
+      Stun_Clever_13: -6156392079350619973
+      Walk_Clever_00: -5657128364630595023
+      Walk_Clever_01: 1046770235858535114
+      Walk_Clever_02: 2123460985875862835
+      Walk_Clever_03: -8777246598977636525
+      Walk_Clever_04: -5779581159819236945
+      Walk_Clever_05: 6934350043018110799
+      Walk_Clever_06: 2162395967971279390
+      Walk_Clever_07: -3742710192475595264
+      Walk_Clever_08: -7957795431855661254
+      Walk_Clever_09: -6087413223963101763
+      Walk_Clever_10: -7913248055297424737
+      Walk_Clever_11: -3833806187008139327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

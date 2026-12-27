@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_17_lion_dance
+  m_EditorClassIdentifier: 
+  Id: lion_dance
+  Group: 5
+  Order: 17
+  TitleKey: q.lion_dance.title
+  NoteKey: q.lion_dance.note
+  Icon: {fileID: -8907292915357147268, guid: 377ffced9a973f849b96056b12712014, type: 3}
+  GiverKey: npc.teo
+  GiverPortrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: hoi_lang
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.lion_dance.3
+    Position: {x: 11, y: -20.4}
+    Radius: 4.2
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.teo
+      Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.lion_dance.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.lion_dance.2
+    RetryFrom: -1
+  - Type: 26
+    TextKey: q.lion_dance.6
+    Position: {x: -6.5, y: 31.5}
+    Radius: 2.6
+    Points:
+    - {x: 30.499992, y: -1.5000038}
+    - {x: 15.5, y: -4.2}
+    - {x: -1.5, y: -8}
+    - {x: -22.500008, y: -8.500004}
+    - {x: -34.5, y: 18.5}
+    - {x: -6.5, y: 31.5}
+    Sprite: {fileID: 8833372075147587234, guid: 7bf713133b370a748a070cb5bf75d2da,
+      type: 3}
+    Sprites:
+    - {fileID: -5881286130572502696, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+    Height: 1.45
+    Actor: lan,na,bom
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: lion_drum
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.tam
+      Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.lion_dance.4
+    - SpeakerKey: npc.teo
+      Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.lion_dance.5
+    RetryFrom: -1
+  StarTime: 65
+  RewardMoney: 340
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: 
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

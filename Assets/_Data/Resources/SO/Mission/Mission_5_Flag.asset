@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891fff5c448e77645ab57322d531937a, type: 3}
+  m_Name: Mission_5_Flag
+  m_EditorClassIdentifier: 
+  Id: flag
+  ItemNameKey: item.flag
+  ItemSprite: {fileID: 2808360833485120730, guid: a115108119f0bdc448a0e8f2ad6853dd,
+    type: 3}
+  ItemHeight: 1.25
+  ItemPosition: {x: 27.6, y: 36.6}
+  OwnerNameKey: npc.ga
+  OwnerPortrait: {fileID: -791612031128088813, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  OwnerPosition: {x: -111.2, y: 5.6}
+  TalkRadius: 6.4
+  IsAutoIntro: 0
+  Intro:
+  - SpeakerKey: npc.ga
+    Portrait: {fileID: -791612031128088813, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m5.in1
+  - SpeakerKey: npc.ga
+    Portrait: {fileID: -791612031128088813, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m5.in2
+  Outro:
+  - SpeakerKey: npc.ga
+    Portrait: {fileID: -791612031128088813, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m5.out1
+  - SpeakerKey: npc.ga
+    Portrait: {fileID: -791612031128088813, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m5.out2
+  - SpeakerKey: npc.ti
+    Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 1
+    TextKey: m5.out3
+  Guards:
+  - Type: 0
+    Center: {x: 31.4, y: 35}
+    Radius: 2.6
+  - Type: 3
+    Center: {x: 33, y: 30.4}
+    Radius: 2.6
+  - Type: 5
+    Center: {x: 24.6, y: 27.6}
+    Radius: 3.6
+  - Type: 2
+    Center: {x: 38, y: 28.4}
+    Radius: 3
+  - Type: 1
+    Center: {x: 30.6, y: 26.6}
+    Radius: 2.8
+  DogSpeedScale: 0.77
+  LeashScale: 0.7
+  TheftAlertRange: 10
+  MaxAttackers: 2
+  AttackInterval: 1.4
+  RewardMoney: 350
+  RewardSlipper: 3
+  RewardBanana: 2

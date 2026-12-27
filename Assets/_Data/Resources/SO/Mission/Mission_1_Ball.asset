@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891fff5c448e77645ab57322d531937a, type: 3}
+  m_Name: Mission_1_Ball
+  m_EditorClassIdentifier: 
+  Id: ball
+  ItemNameKey: item.ball
+  ItemSprite: {fileID: 4324737397356993961, guid: a115108119f0bdc448a0e8f2ad6853dd,
+    type: 3}
+  ItemHeight: 1
+  ItemPosition: {x: 31, y: 29.4}
+  OwnerNameKey: npc.teo
+  OwnerPortrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  OwnerPosition: {x: 11, y: -20.4}
+  TalkRadius: 4.2
+  IsAutoIntro: 1
+  Intro:
+  - SpeakerKey: npc.teo
+    Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m1.in1
+  - SpeakerKey: npc.ti
+    Portrait: {fileID: -2934581642863407853, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 1
+    TextKey: m1.in2
+  - SpeakerKey: npc.teo
+    Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m1.in3
+  Outro:
+  - SpeakerKey: npc.teo
+    Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m1.out1
+  - SpeakerKey: npc.ti
+    Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 1
+    TextKey: m1.out2
+  - SpeakerKey: npc.teo
+    Portrait: {fileID: -6382099730917503110, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m1.out3
+  Guards:
+  - Type: 4
+    Center: {x: 33.1, y: 30.8}
+    Radius: 1.6
+  - Type: 5
+    Center: {x: 20, y: 27.6}
+    Radius: 3
+  - Type: 1
+    Center: {x: 40.6, y: 27.6}
+    Radius: 2.4
+  DogSpeedScale: 0.77
+  LeashScale: 0.5
+  TheftAlertRange: 8
+  MaxAttackers: 1
+  AttackInterval: 1.3
+  RewardMoney: 150
+  RewardSlipper: 2
+  RewardBanana: 1

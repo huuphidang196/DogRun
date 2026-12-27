@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b8294cc64558c94b849f67cfcddcfb0, type: 3}
+  m_Name: Special_01_season_pass
+  m_EditorClassIdentifier: 
+  Id: season_pass
+  Tab: 7
+  Order: 1
+  Icon: {fileID: -6735775281637196496, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  TitleKey: item.season_pass
+  NoteKey: item.season_pass.note
+  CoinPrice: 0
+  ProductId: season_pass
+  VndPrice: 59000
+  RequireId: 
+  Season: 
+  Includes: []

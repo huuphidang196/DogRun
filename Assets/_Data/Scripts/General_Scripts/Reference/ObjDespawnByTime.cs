@@ -8,6 +8,13 @@ public class ObjDespawnByTime : ObjDespawnAbstract
     [SerializeField] protected float _Time_LifeTime = 3f;
 
     protected Coroutine _DespawnCoroutine;
+
+    private float _ActivatedTime;
+
+    /// <summary>
+    /// Còn bao nhiêu giây nữa thì tự tắt.
+    /// </summary>
+    public float TimeLeft => this._ActivatedTime + this._Time_LifeTime - Time.time;
     //protected override void ResetValue()
     //{
     //    base.ResetValue();
@@ -17,6 +24,7 @@ public class ObjDespawnByTime : ObjDespawnAbstract
 
     protected override void OnActivateDespawn()
     {
+        this._ActivatedTime = Time.time;
         this.StartDespawnTimer(); // dùng _LifeTime kế thừa từ ObjDespawnAbstract, đếm giai đoạn "sống"
     }
     protected virtual void StartDespawnTimer()

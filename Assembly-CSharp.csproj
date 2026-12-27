@@ -60,64 +60,133 @@
     <Analyzer Include="C:\Program Files\Unity\Editor\2022.3.62f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\_Data\Scripts\Life\World\PathWalker.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\FollowerNpc.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\Action\PlayerPlantActionManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestStepsSkill.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\TopDownCharacterController.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\ObjMovementModel.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Language\LanguageManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIQuestDonePanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UILetterPanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIShopCard.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogStunState.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerActionManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UISafeArea.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\DayLight.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIObjectiveHud.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\Action\PlayerThrowItemAction.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\Setting_UI\UISettingManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\FloatingProp.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\JoyStick\CanvasCameraBehaviour.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Camera\CameraFollower.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Elevator.cs" />
     <Compile Include="Assets\_Data\Scripts\Area\LakeFishingManager.cs" />
-    <Compile Include="Assets\_Data\Scripts\Character\Npc\NpcGreeting.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\PlotHighLightCountFly.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Npc\NpcGreeting.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjModel.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\ActiveUIButton.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\MandarinBoard.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\LostKiteEvent.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Begin\UISpriteLoop.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Board\QuestGenerator.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\TitleHeaderAttribute.cs" />
     <Compile Include="Assets\Cainos\Common\Script\Utils\SecondOrderDynamics.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Chaser\Chaser.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Story\CompanionManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\SeasonParticles.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HelpBoxAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIAdNotice.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIHudVisibility.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerCtrl.cs" />
+    <Compile Include="Assets\_Data\Resources\SO\Audio\AudioLibrarySO.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIDialogPanel.cs" />
     <Compile Include="Assets\_Data\Scripts\Area\AreaManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Eatery\EateryServe.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogReturnHomeState.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\OfferManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Chaser\ChaserSO.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonPlantParent.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerInventory.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UITargetArrow.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIBookPanel.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HideIfAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Board\QuestPlacesSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Mission\MissionManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Villager\VillagerTalk.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\Setting_UI\UIToggleSwitch.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIWaterButton.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Eatery\DishSO.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\JoyStick\FixedJoystick.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\1.Spawner\PlayerWeaponSpawner.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\PlotHightLightPlant.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\UICalendarPanel.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ContentPurchasingManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIActionButton.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\DogBiteInteraction.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\LifeData.cs" />
+    <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableModel.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIPanelBase.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\EnableIfAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Save\GameSaver.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\ButtonUIStandard.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIToast.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\Action\PlayerActionManagerAbstract.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\PropsAltar.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\ButtonSelectItemManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameClock.cs" />
     <Compile Include="Assets\_Data\Resources\SO\Market\ItemExchange\ItemExchangeDataSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\GameSettings.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerReceiver.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\FadeWhenPlayerBehind.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogPatrolState.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\ThrowTarget.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\DisableLucidEditorAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\Objective.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\InputManagerInstance.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Fishing\LakeFishingGame.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\DisableInPlayModeAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogChaseState.cs" />
     <Compile Include="Assets\_Data\Resources\SO\Character\1.Dog\DogConfigSO.cs" />
     <Compile Include="Assets\_Data\Scripts\Area\MarketAreaManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\ExitReport.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\Setting_UI\UISegmentGroup.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UILifeHud.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HelpBoxIfAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\RainEvent.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestStepsSeason.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\1.Spawner\Spawner.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\ShopItemSO.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogModel.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogHearingAbility.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerNoise.cs" />
+    <Compile Include="Assets\_Data\Scripts\Audio\DogVoice.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButton.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\SpriteColorAnimation.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\DogPack.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ShowIfAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjCtrlAbstract.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\OutfitManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogBrain.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Audio\TrainSound.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ItemExchangeTransaction.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\MiniGameHub.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HideLabelAttribute.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\RequiredAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogSmellAbility.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjInputMovement.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogSleepState.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\SurpriseManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Board\JobBoard.cs" />
+    <Compile Include="Assets\_Data\Scripts\Audio\SoundId.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\SpeechBubble.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIMandarinGame.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjCtrl.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\RollingTyre.cs" />
     <Compile Include="Assets\_Data\Resources\SO\Tilemap\CropDefinitionSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIEateryPanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\LifeArtSO.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjDespawnAbstract.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\ButtonUIActiveParent.cs" />
     <Compile Include="Assets\_Data\Resources\SO\Area\FishingConfigSO.cs" />
@@ -125,41 +194,87 @@
     <Compile Include="Assets\_Data\Resources\SO\System\SystemConfigSO.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Fishing_Button\BtnFishingMode.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\btnSwapItemThrow.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIMissionCompletePanel.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjInteraction.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameDataManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\TrainEvent.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableDespawn.cs" />
     <Compile Include="Assets\_Data\Scripts\Environment\Railway\TrainController.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\AdsConfigSO.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\IndentAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UISideMirror.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\PhotoSaver.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ItemExchangeManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Story\ChapterManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogCtrlAbstract.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ButtonAttribute.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Chest.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\UIBottomThrowManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIBoardPanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\WorldProp.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogMovementNavigation.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogInputMovement.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Fishing\FishSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UITextClock.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIEndingPanel.cs" />
     <Compile Include="Assets\_Data\Resources\SO\Item\ItemDefinition.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\HolidayCalendar.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\btnSelectItemThrow.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIRopeGame.cs" />
+    <Compile Include="Assets\_Data\Scripts\Area\DogYard.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\GUIColorAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogStuckDetector.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\SeasonPassSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\ActorView.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogAbilityBase.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ButtonExitPurchasing.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogStateAbstract.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerCarry.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\ToySeller.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogCollisionController.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\DayEffects.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Enum.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\ShopService.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Chaser\BeeSwarm.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\HenEvent.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\SeasonPass.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\RainView.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIPrivacyButtons.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\FarmingPlantAbstract.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UISeasonPanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\UICalendarLeaf.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButtonUIActive.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIKiteGame.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIFishingGame.cs" />
     <Compile Include="Assets\_Data\Resources\SO\System\Language\LanguageConfigSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Chaser\DogHunger.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Book\MemorySO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\SlipperSkin.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Throw_Button\ThrowButtonUIActiveParent.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ItemButtonExchangeManager.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Reference\BaseText.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIShopPanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\PlayerBuff.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\FenceHole.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogSleepingAbility.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ShowInInspectorAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\HeldItem.cs" />
+    <Compile Include="Assets\_Data\Scripts\Area\FishingSpotMarker.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogInspectState.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Center_UI\UI_Fishing_Achivements\TextShowCountFishAchivement.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UICanGame.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\StandIn.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\SectionHeaderAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogVision.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\FarmingPlantManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIGameOverPanel.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerInputMovement.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIRope.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\DogMark.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIStoryPicture.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Eatery\Eatery.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\DogSmoothView.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\GooglePlayStoreService.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerModel.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\OnValueChangedAttribute.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ReadOnlyAttribute.cs" />
@@ -168,61 +283,136 @@
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\PropertyGroupAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\GroundPlant.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableCtrl.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Chaser\PlayerHurt.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Language\LocalizedImage.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HorizontalGroupAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\ButtonSwapManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Area\AreaGuideManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Environment\Railway\RailCrossing.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerCtrlAbstract.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\ViewCone.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerMovement.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\BoxGroupAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\YardManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Audio\PlayerSound.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ItemButtonExchangeSpawner.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\LabelTextAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogReceiver.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\PuffFx.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\TextShowCountItem.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIHoldArea.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIAreaCard.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Begin\UICover.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\1.Spawner\DogSpawner.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\DayPeriods.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Player\PlayerWallet.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Chaser\ChaserSpawner.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIMemoryPopup.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Begin\BeginSceneManager.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Center_UI\UI_Fishing_Achivements\UIFishingAchievementFx.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogAttackState.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIFootballGame.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\TeaTv.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\HolidaySO.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjMovement.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\AdMobService.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\DisableIfAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIFishingStatus.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogIdleState.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ContentPurchasingManagerAbstract.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIPopIn.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\FakeStoreService.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonParent.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\AdsManager.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\AssetsOnlyAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogAlertAbility.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogObjCtrl.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\MissionMarker.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomPlantManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIPhotoButton.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableInteraction.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Story\DogFriend.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\RunawayAnimal.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\LunarDate.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\PurchaseStore.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\DogInputData.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\UICenterMarketPurchasingManager.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\0.DogState\DogSearchState.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameController.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIGlowPulse.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GamePause.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Holiday\FireworkView.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\BlockquoteAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Type_ItemButton_Parent\UITypeItemButtonThrowParent.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Language\LocalizedText.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\BoundingPlatform.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\IapManager.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HideMonoScript.cs" />
     <Compile Include="Assets\_Data\Scripts\Character\Dog\1.DogAbility\DogJumpingAbility.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\TabGroupAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\JoyStick\ActiveJoyStick.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Service\IapConfigSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\ChaseFeel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestStepsMove.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestRun.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\InteractManager.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjReceiver.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\Interactable.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\RattleDrumLure.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\MiniGameSpot.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\ActorSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIQuestStatus.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Fishing\BaitGlow.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\StairsLayerTrigger.cs" />
+    <Compile Include="Assets\_Data\Scripts\Audio\AreaSoundManager.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Fishing_Button\ButtonSelectFishingManager.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\DisableInEditModeAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Save\SaveData.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Begin\UILoadingScreen.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Book\MemoryBook.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestStepsBasic.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UIThrowCount.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Story\UIGuidePanel.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\Life.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\ValidateInputAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Core\PhoneScreen.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\HideSpot.cs" />
+    <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\PlotFrameFx.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\ItemIconSetSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\CameraShake.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\Reference\ObjDespawnByTime.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\LabelWidthAttribute.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\PlantActionButton.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Begin\UIFloat.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestStepsExtra.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Right_UI\Button\UIBottomThrow\Market\1.Content_Purchasing\ExchangePanelManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Save\SaveManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Fishing\FishingGameSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Mission\MissionActor.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\MovingPlatform.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Shop\SeasonCalendar.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Top Down - Basic\Script\CameraFollow.cs" />
+    <Compile Include="Assets\_Data\Scripts\Character\Dog\LowCover.cs" />
+    <Compile Include="Assets\_Data\Resources\SO\Mission\MissionSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UIPressEffect.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\HorizontalLineAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestSO.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\MiniGame\UIMiniGame.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\PropertyOrderAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\World\WorldItem.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\UI\UITestBuyPanel.cs" />
     <Compile Include="Assets\_Data\Scripts\UI\Center_UI\UI_Fishing_Achivements\UICenterFishingAchivement.cs" />
+    <Compile Include="Assets\_Data\Scripts\Mission\MissionItem.cs" />
     <Compile Include="Assets\_Data\Scripts\Tilemap_SC\0.Ground_Plant\PlotData.cs" />
+    <Compile Include="Assets\_Data\Scripts\UI\Landscape\UITextMoney.cs" />
     <Compile Include="Assets\_Data\Scripts\StandMonoBehaviour.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Event\IceCreamEvent.cs" />
     <Compile Include="Assets\_Data\Scripts\General_Scripts\System\DogAlertSystem.cs" />
+    <Compile Include="Assets\_Data\Scripts\General_Scripts\Instance\GameFlowManager.cs" />
+    <Compile Include="Assets\_Data\Scripts\Life\Quest\QuestStepFactory.cs" />
     <Compile Include="Assets\_Data\Scripts\Item\Item_Throwable\ItemThrowableInputMovement.cs" />
     <Compile Include="Assets\Cainos\Third Party\Lucid Editor\Runtime\Attributes\FoldoutGroupAttribute.cs" />
+    <Compile Include="Assets\_Data\Scripts\Audio\AudioManager.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Cainos\Third Party\Lucid Editor\License.txt" />
@@ -232,6 +422,7 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
     <None Include="Assets\Cainos\Pixel Art Top Down - Basic\Changelog.txt" />
+    <None Include="Assets\GoogleMobileAds\link.xml" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
     <None Include="Assets\Cainos\Pixel Art Platformer - Village Props\Changelog.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
@@ -242,8 +433,10 @@
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\StreamingAssets\GoogleMobileAds\GoogleAdsRuntimeSettings.xml" />
     <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_FlagWave.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
+    <None Include="Assets\_Data\Sprites\9.Life\Shaders\Outfit.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
     <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_EdgeStrip.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
@@ -253,11 +446,14 @@
     <None Include="Assets\_Data\Sprites\4.Village_Asset_04\Shaders\Village_Water.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
+    <None Include="Assets\_Data\Sprites\9.Life\Shaders\Additive.shader" />
     <None Include="Assets\Cainos\Pixel Art Top Down - Basic\Shader\SH Sprite Shadow Mask.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
+    <None Include="Assets\_Data\Sprites\9.Life\Shaders\Multiply.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
+    <None Include="Assets\_Data\Sprites\9.Life\Shaders\LampLight.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -580,16 +776,40 @@
       <HintPath>C:\Program Files\Unity\Editor\2022.3.62f1\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="GoogleMobileAds.Common">
+      <HintPath>Library\PackageCache\com.google.ads.mobile@11.8.0\GoogleMobileAds\GoogleMobileAds.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
       <HintPath>Library\PackageCache\com.unity.collections@1.2.4\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GoogleMobileAds">
+      <HintPath>Library\PackageCache\com.google.ads.mobile@11.8.0\GoogleMobileAds\GoogleMobileAds.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GoogleMobileAds.Core">
+      <HintPath>Library\PackageCache\com.google.ads.mobile@11.8.0\GoogleMobileAds\GoogleMobileAds.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GoogleMobileAds.Ump.Unity">
+      <HintPath>Library\PackageCache\com.google.ads.mobile@11.8.0\GoogleMobileAds\GoogleMobileAds.Ump.Unity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GoogleMobileAds.Ump">
+      <HintPath>Library\PackageCache\com.google.ads.mobile@11.8.0\GoogleMobileAds\GoogleMobileAds.Ump.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.4\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="GoogleMobileAds.Unity">
+      <HintPath>Library\PackageCache\com.google.ads.mobile@11.8.0\GoogleMobileAds\GoogleMobileAds.Unity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.2\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Pathfinding.Ionic.Zip.Reduced">
@@ -1096,6 +1316,10 @@
       <HintPath>C:\Program Files\Unity\Editor\2022.3.62f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Serialization.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="GoogleMobileAds.Editor">
+      <HintPath>Library\ScriptAssemblies\GoogleMobileAds.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.2D.IK.Runtime">
       <HintPath>Library\ScriptAssemblies\Unity.2D.IK.Runtime.dll</HintPath>
       <Private>False</Private>
@@ -1110,6 +1334,14 @@
     </Reference>
     <Reference Include="Unity.2D.Common.Path.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Path.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Purchasing.Stores">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.Stores.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.2D.PixelPerfect.Editor">
@@ -1128,16 +1360,16 @@
       <HintPath>Library\ScriptAssemblies\Unity.2D.Sprite.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.RenderPipelines.Universal.Config.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Config.Runtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.RenderPipelines.Core.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
+    <Reference Include="Unity.Purchasing.Stores.XboxCloudServices">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.Stores.XboxCloudServices.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.Flow">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Config.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Config.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Mathematics.Editor">
@@ -1146,6 +1378,14 @@
     </Reference>
     <Reference Include="Unity.2D.Tilemap.Extras.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Extras.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Core.Environments">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Environments.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
@@ -1164,6 +1404,10 @@
       <HintPath>Library\ScriptAssemblies\Unity.2D.SpriteShape.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Purchasing.PaymentProviderService">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.PaymentProviderService.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.2D.PixelPerfect">
       <HintPath>Library\ScriptAssemblies\Unity.2D.PixelPerfect.dll</HintPath>
       <Private>False</Private>
@@ -1176,12 +1420,28 @@
       <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="UnityEditor.Purchasing">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.Purchasing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Core.Analytics">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Analytics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.2D.Aseprite.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.2D.Aseprite.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="MCPForUnity.Editor">
       <HintPath>Library\ScriptAssemblies\MCPForUnity.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Purchasing">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Purchasing.Utilities">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.Utilities.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Editor">
@@ -1196,6 +1456,10 @@
       <HintPath>Library\ScriptAssemblies\MCPForUnity.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Purchasing.Codeless">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.Codeless.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="PsdPlugin">
       <HintPath>Library\ScriptAssemblies\PsdPlugin.dll</HintPath>
       <Private>False</Private>
@@ -1206,6 +1470,10 @@
     </Reference>
     <Reference Include="Unity.Burst">
       <HintPath>Library\ScriptAssemblies\Unity.Burst.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Purchasing.SecurityStub">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.SecurityStub.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Timeline.Editor">
@@ -1252,6 +1520,10 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.2D.Internal.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Purchasing.LiveContentAdapterService">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.LiveContentAdapterService.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.Flow.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
       <Private>False</Private>
@@ -1268,8 +1540,16 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.ExternalDependencyManager.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ExternalDependencyManager.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Timeline">
       <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Core.Components">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Components.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
@@ -1306,6 +1586,14 @@
     </Reference>
     <Reference Include="Unity.Searcher.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Searcher.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Purchasing.WebshopService">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.WebshopService.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Purchasing.SecurityCore">
+      <HintPath>Library\ScriptAssemblies\Unity.Purchasing.SecurityCore.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.State">

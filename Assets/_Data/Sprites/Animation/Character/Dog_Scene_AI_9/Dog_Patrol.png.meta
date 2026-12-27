@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: ae289cdbe1112fe4a82c950e9cc8ad1a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 636
+        width: 191
+        height: 175
+      alignment: 9
+      pivot: {x: 0.46234, y: 0.45451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c27c06aa24c0600800000000000000
+      internalID: 435796563483634689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 629
+        width: 188
+        height: 182
+      alignment: 9
+      pivot: {x: 0.46829, y: 0.43702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33adeb8bba52fda90800000000000000
+      internalID: -7287064252593022413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 831
+        width: 187
+        height: 191
+      alignment: 9
+      pivot: {x: 0.45208, y: 0.41845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf37e625b394f80e0800000000000000
+      internalID: -2265511568409201669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 829
+        width: 192
+        height: 193
+      alignment: 9
+      pivot: {x: 0.45713, y: 0.41331}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51acc8f547575a8a0800000000000000
+      internalID: -6294495761500681707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 836
+        width: 191
+        height: 186
+      alignment: 9
+      pivot: {x: 0.46234, y: 0.42887}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1fb57e111719d60800000000000000
+      internalID: 7895215943467135453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 635
+        width: 191
+        height: 176
+      alignment: 9
+      pivot: {x: 0.47644, y: 0.45455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6085454a9fd09d0800000000000000
+      internalID: -2806312508596943116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 454
+        width: 191
+        height: 173
+      alignment: 9
+      pivot: {x: 0.47362, y: 0.46065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1893107e25a54d0800000000000000
+      internalID: -3145110237653401128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 632
+        width: 191
+        height: 179
+      alignment: 9
+      pivot: {x: 0.4708, y: 0.44564}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb21c58f99c37620800000000000000
+      internalID: 2770779882743999474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 294
+        width: 220
+        height: 157
+      alignment: 9
+      pivot: {x: 0.51237, y: 0.50803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a1e6271b6d26690800000000000000
+      internalID: -7610284362685343079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 303
+        width: 208
+        height: 148
+      alignment: 9
+      pivot: {x: 0.50313, y: 0.53865}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bb7a745580b3fe0800000000000000
+      internalID: -1208362912651429031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 462
+        width: 193
+        height: 165
+      alignment: 9
+      pivot: {x: 0.49698, y: 0.48097}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aab393bbaa80830800000000000000
+      internalID: 4037664787033467423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 466
+        width: 193
+        height: 161
+      alignment: 9
+      pivot: {x: 0.48724, y: 0.4959}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee281ed5b8a1b0f60800000000000000
+      internalID: 8001518348831654638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 463
+        width: 213
+        height: 164
+      alignment: 9
+      pivot: {x: 0.51573, y: 0.48463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90ca66fcb4601560800000000000000
+      internalID: 7282431360208912540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 468
+        width: 196
+        height: 159
+      alignment: 9
+      pivot: {x: 0.49447, y: 0.50013}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d503bee9cf03a4800800000000000000
+      internalID: 597343762136117341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 457
+        width: 199
+        height: 170
+      alignment: 9
+      pivot: {x: 0.50064, y: 0.46659}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c682126bd47d54320800000000000000
+      internalID: 2541674293488593004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 462
+        width: 209
+        height: 165
+      alignment: 9
+      pivot: {x: 0.51247, y: 0.45382}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824781e872b102500800000000000000
+      internalID: 369325026146022440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 21
+        width: 230
+        height: 123
+      alignment: 9
+      pivot: {x: 0.54447, y: 0.44033}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbbb4b71dccdcf10800000000000000
+      internalID: 2291712985490242513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 146
+        width: 211
+        height: 145
+      alignment: 9
+      pivot: {x: 0.53611, y: 0.55228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f80fdd15c25b700800000000000000
+      internalID: 555398859177627451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 298
+        width: 184
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49328, y: 0.52078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a382315e0ca648120800000000000000
+      internalID: 2415172676886931514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 302
+        width: 186
+        height: 149
+      alignment: 9
+      pivot: {x: 0.48523, y: 0.45906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352ac528e47f24210800000000000000
+      internalID: 1315885957712224851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 7
+        width: 183
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49601, y: 0.4362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78365acafdd846510800000000000000
+      internalID: 1541512964281295751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 293
+        width: 194
+        height: 158
+      alignment: 9
+      pivot: {x: 0.48538, y: 0.50405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a321ce7c09ef8ce30800000000000000
+      internalID: 4524145723476546106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 465
+        width: 203
+        height: 162
+      alignment: 9
+      pivot: {x: 0.50815, y: 0.4921}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29af0f6bdc6cfcf40800000000000000
+      internalID: 5751033836015254162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 301
+        width: 222
+        height: 150
+      alignment: 9
+      pivot: {x: 0.52998, y: 0.44027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673781815e11d14e0800000000000000
+      internalID: -2009430183087934602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 21
+        width: 192
+        height: 123
+      alignment: 9
+      pivot: {x: 0.48889, y: 0.64976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44fb721a96856300800000000000000
+      internalID: 244749751054758986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 150
+        width: 189
+        height: 141
+      alignment: 9
+      pivot: {x: 0.47293, y: 0.56738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7931a3a288ce870800000000000000
+      internalID: 8713489093999433692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 296
+        width: 202
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49685, y: 0.51974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9de04b2501f25350800000000000000
+      internalID: 6004126257741098395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 150
+        width: 231
+        height: 141
+      alignment: 9
+      pivot: {x: 0.52863, y: 0.41248}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48711707130d9fe0800000000000000
+      internalID: -1180784129863485365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 147
+        width: 238
+        height: 144
+      alignment: 9
+      pivot: {x: 0.46621, y: 0.38972}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db4415713a19600800000000000000
+      internalID: 473338756393647519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 296
+        width: 193
+        height: 155
+      alignment: 9
+      pivot: {x: 0.51313, y: 0.51613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69874dcf544d4880800000000000000
+      internalID: -8625162533088032401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 151
+        width: 197
+        height: 140
+      alignment: 9
+      pivot: {x: 0.49011, y: 0.57229}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06241aec50386bd10800000000000000
+      internalID: 2141042733825999456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 304
+        width: 208
+        height: 147
+      alignment: 9
+      pivot: {x: 0.48378, y: 0.54313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8d921cb9a37d250800000000000000
+      internalID: 5969304271737968819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 819
+        width: 183
+        height: 203
+      alignment: 9
+      pivot: {x: 0.51004, y: 0.3922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9dacb8def2c0a40800000000000000
+      internalID: 5335692355826276844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 630
+        width: 183
+        height: 181
+      alignment: 9
+      pivot: {x: 0.49951, y: 0.4392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f56981dea514350800000000000000
+      internalID: 5999176153000468326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 467
+        width: 186
+        height: 160
+      alignment: 9
+      pivot: {x: 0.44066, y: 0.4955}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bebcb036905bbad0800000000000000
+      internalID: -2685464146803376459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 824
+        width: 194
+        height: 198
+      alignment: 9
+      pivot: {x: 0.50959, y: 0.40171}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23199ea297ce52a30800000000000000
+      internalID: 4190015033493262642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 813
+        width: 194
+        height: 209
+      alignment: 9
+      pivot: {x: 0.50765, y: 0.38086}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f421541e1a2366630800000000000000
+      internalID: 3919876196523119183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 828
+        width: 191
+        height: 194
+      alignment: 9
+      pivot: {x: 0.49584, y: 0.40911}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412913702f5080cf0800000000000000
+      internalID: -285972039277112812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 630
+        width: 183
+        height: 181
+      alignment: 9
+      pivot: {x: 0.49173, y: 0.41502}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e75630a97098e50800000000000000
+      internalID: 6811984269437927010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 819
+        width: 185
+        height: 203
+      alignment: 9
+      pivot: {x: 0.51141, y: 0.3922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ac0b0f87d24c690800000000000000
+      internalID: -7582885875127629292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 7
+        width: 211
+        height: 137
+      alignment: 9
+      pivot: {x: 0.48998, y: 0.5828}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a57629a63cd7560800000000000000
+      internalID: 7313216232409750105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 6
+        width: 200
+        height: 138
+      alignment: 9
+      pivot: {x: 0.49349, y: 0.58184}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fd75401d898ef10800000000000000
+      internalID: 2299255633261092756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 303
+        width: 198
+        height: 148
+      alignment: 9
+      pivot: {x: 0.50772, y: 0.53961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112ebae6e4dc18090800000000000000
+      internalID: -8033914523504352751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 146
+        width: 206
+        height: 145
+      alignment: 9
+      pivot: {x: 0.49028, y: 0.54523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523a983e0599cea50800000000000000
+      internalID: 6551780130611110693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 147
+        width: 205
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5015, y: 0.5497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90880f3d7d552350800000000000000
+      internalID: 5991297671796129951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 147
+        width: 205
+        height: 144
+      alignment: 9
+      pivot: {x: 0.49245, y: 0.55351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213e21536f571a300800000000000000
+      internalID: 261619953677034258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 146
+        width: 199
+        height: 145
+      alignment: 9
+      pivot: {x: 0.49105, y: 0.54902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ae9e7e110ebc680800000000000000
+      internalID: -8733640684845012405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 5
+        width: 213
+        height: 139
+      alignment: 9
+      pivot: {x: 0.48931, y: 0.56905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fafabcc5b76eaef0800000000000000
+      internalID: -95024511606654223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 453
+        width: 186
+        height: 174
+      alignment: 9
+      pivot: {x: 0.49054, y: 0.45447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49d395714d4df340800000000000000
+      internalID: 4899156913189804365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_01
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 633
+        width: 176
+        height: 178
+      alignment: 9
+      pivot: {x: 0.51241, y: 0.44407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b71493c0d6605f0800000000000000
+      internalID: -790824785289315491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_02
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 632
+        width: 170
+        height: 179
+      alignment: 9
+      pivot: {x: 0.52371, y: 0.44436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ae53af3c7c1de00800000000000000
+      internalID: 1067854231193905778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_03
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 630
+        width: 175
+        height: 181
+      alignment: 9
+      pivot: {x: 0.51171, y: 0.43936}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513f7060abffa36b0800000000000000
+      internalID: -5315655235727265003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_04
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 836
+        width: 185
+        height: 186
+      alignment: 9
+      pivot: {x: 0.49543, y: 0.43003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb19bf2ee30ee5740800000000000000
+      internalID: 5142794385204416959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_05
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 835
+        width: 179
+        height: 187
+      alignment: 9
+      pivot: {x: 0.50342, y: 0.42769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80aa4673d50a15d20800000000000000
+      internalID: 3265567527042066952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_06
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 630
+        width: 179
+        height: 181
+      alignment: 9
+      pivot: {x: 0.50121, y: 0.43936}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de636845ddca3bf0800000000000000
+      internalID: -343736105614217515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Patrol_07
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 636
+        width: 186
+        height: 175
+      alignment: 9
+      pivot: {x: 0.48962, y: 0.4547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00bfcc3793138e10800000000000000
+      internalID: 2198622583368167437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Patrol_00: 244749751054758986
+      Attack_Patrol_01: 8713489093999433692
+      Attack_Patrol_02: 6004126257741098395
+      Attack_Patrol_03: -1180784129863485365
+      Attack_Patrol_04: 473338756393647519
+      Attack_Patrol_05: -8625162533088032401
+      Attack_Patrol_06: 2141042733825999456
+      Attack_Patrol_07: 5969304271737968819
+      Attack_Patrol_08: 2268346245161396209
+      Attack_Patrol_09: -6268117496527134910
+      Attack_Patrol_10: -9165535605535842087
+      Attack_Patrol_11: -8187008367306627460
+      Attack_Patrol_12: 4144809407901042498
+      Attack_Patrol_13: 8528532098009531529
+      Attack_Patrol_14: -5304336109729213226
+      Attack_Patrol_15: -5800277129782493498
+      Idle_Patrol_00: 435796563483634689
+      Idle_Patrol_01: -7287064252593022413
+      Idle_Patrol_02: -2265511568409201669
+      Idle_Patrol_03: -6294495761500681707
+      Idle_Patrol_04: 7895215943467135453
+      Idle_Patrol_05: -2806312508596943116
+      Idle_Patrol_06: -3145110237653401128
+      Idle_Patrol_07: 2770779882743999474
+      Idle_Patrol_08: -200601081344584363
+      Idle_Patrol_09: 1127271667357360391
+      Idle_Patrol_10: 2358809925582040954
+      Idle_Patrol_11: 1905915518806201889
+      Idle_Patrol_12: 3704316887782681110
+      Idle_Patrol_13: 6378679406531633446
+      Idle_Patrol_14: 3644645717849329406
+      Idle_Patrol_15: -1561711235148598466
+      Idle_Patrol_16: -8555402755810349154
+      Idle_Patrol_17: -5434591327868063262
+      Idle_Patrol_18: 3480743631273437028
+      Idle_Patrol_19: 3377831680986731585
+      Idle_Patrol_20: 4171601184903589833
+      Idle_Patrol_21: 2337993193033724921
+      Idle_Patrol_22: -2748300119461216345
+      Idle_Patrol_23: 6992496373317507369
+      Run_Patrol_00: 2291712985490242513
+      Run_Patrol_01: 555398859177627451
+      Run_Patrol_02: 2415172676886931514
+      Run_Patrol_03: 1315885957712224851
+      Run_Patrol_04: 1541512964281295751
+      Run_Patrol_05: 4524145723476546106
+      Run_Patrol_06: 5751033836015254162
+      Run_Patrol_07: -2009430183087934602
+      Run_Patrol_08: -3042049873056154409
+      Run_Patrol_09: 7289479923940175646
+      Run_Patrol_10: 5891590171914467790
+      Run_Patrol_11: -5167106377611936384
+      Search_Patrol_00: 7313216232409750105
+      Search_Patrol_01: 2299255633261092756
+      Search_Patrol_02: -8033914523504352751
+      Search_Patrol_03: 6551780130611110693
+      Search_Patrol_04: 5991297671796129951
+      Search_Patrol_05: 261619953677034258
+      Search_Patrol_06: -8733640684845012405
+      Search_Patrol_07: -95024511606654223
+      Search_Patrol_08: -291747737615312437
+      Search_Patrol_09: -228437401505585243
+      Search_Patrol_10: -3617105262340345508
+      Search_Patrol_11: -2321748050247529424
+      Special_Patrol_00: 4899156913189804365
+      Special_Patrol_01: -790824785289315491
+      Special_Patrol_02: 1067854231193905778
+      Special_Patrol_03: -5315655235727265003
+      Special_Patrol_04: 5142794385204416959
+      Special_Patrol_05: 3265567527042066952
+      Special_Patrol_06: -343736105614217515
+      Special_Patrol_07: 2198622583368167437
+      Special_Patrol_08: -2463683062986627100
+      Special_Patrol_09: -7627380551992390347
+      Special_Patrol_10: -5742279273112034682
+      Special_Patrol_11: -103226414260654466
+      Special_Patrol_12: 30409281431408081
+      Special_Patrol_13: -6768862674640176257
+      Special_Patrol_14: -804309341369484217
+      Special_Patrol_15: -2849589934992393944
+      Special_Patrol_16: 7634400376355630747
+      Special_Patrol_17: -4610011651163561249
+      Special_Patrol_18: 7264560400011476844
+      Special_Patrol_19: 7202657455918830083
+      Special_Patrol_20: -2650793051136377591
+      Special_Patrol_21: -1415901405467522570
+      Special_Patrol_22: -6588286749161231087
+      Special_Patrol_23: 389402571887582508
+      Stun_Patrol_00: 5335692355826276844
+      Stun_Patrol_01: 5999176153000468326
+      Stun_Patrol_02: -2685464146803376459
+      Stun_Patrol_03: 4190015033493262642
+      Stun_Patrol_04: 3919876196523119183
+      Stun_Patrol_05: -285972039277112812
+      Stun_Patrol_06: 6811984269437927010
+      Stun_Patrol_07: -7582885875127629292
+      Stun_Patrol_08: -8938764855200147711
+      Stun_Patrol_09: 1826394952579092411
+      Stun_Patrol_10: 3022322932401941256
+      Stun_Patrol_11: -8182108528920867305
+      Stun_Patrol_12: 2411346171584082711
+      Stun_Patrol_13: 370752580024888345
+      Walk_Patrol_00: -7610284362685343079
+      Walk_Patrol_01: -1208362912651429031
+      Walk_Patrol_02: 4037664787033467423
+      Walk_Patrol_03: 8001518348831654638
+      Walk_Patrol_04: 7282431360208912540
+      Walk_Patrol_05: 597343762136117341
+      Walk_Patrol_06: 2541674293488593004
+      Walk_Patrol_07: 369325026146022440
+      Walk_Patrol_08: 3547302872604746647
+      Walk_Patrol_09: -2385692476375370808
+      Walk_Patrol_10: 3177076843954017297
+      Walk_Patrol_11: 3533014026879784973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

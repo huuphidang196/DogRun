@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b8294cc64558c94b849f67cfcddcfb0, type: 3}
+  m_Name: Eatery_01_eat_bundle
+  m_EditorClassIdentifier: 
+  Id: eat_bundle
+  Tab: 1
+  Order: 1
+  Icon: {fileID: 5324895495096773853, guid: 6c0d3525b708e724092a91390461664b, type: 3}
+  TitleKey: item.eat_bundle
+  NoteKey: item.eat_bundle.note
+  CoinPrice: 0
+  ProductId: eat_bundle
+  VndPrice: 29000
+  RequireId: 
+  Season: 
+  Includes:
+  - eat_table3
+  - eat_table4
+  - eat_pot
+  - eat_fan
+  - eat_cabinet
+  - eat_tv

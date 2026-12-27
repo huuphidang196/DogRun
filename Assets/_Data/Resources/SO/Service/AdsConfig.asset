@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb6cfa9c1137b6945a01a940969e25bf, type: 3}
+  m_Name: AdsConfig
+  m_EditorClassIdentifier: 
+  IsEnabled: 1
+  IsTestMode: 1
+  RealAppId: 
+  RealRewardedId: 
+  RealInterstitialId: 
+  MaxRating: 1
+  PrivacyUrl: https://sites.google.com/view/private-policy-kairoxstudio/trang-ch%E1%BB%A7
+  Limits:
+  - Place: 0
+    PerDay: 8
+  - Place: 1
+    PerDay: 10
+  - Place: 2
+    PerDay: 2
+  - Place: 3
+    PerDay: 5
+  - Place: 4
+    PerDay: 4
+  - Place: 5
+    PerDay: 3
+  FirstAfterMinutes: 15
+  GapSeconds: 300
+  EveryQuests: 3
+  PerDay: 6
+  WarmUpMinutes: 3
+  NoticeSeconds: 1.8

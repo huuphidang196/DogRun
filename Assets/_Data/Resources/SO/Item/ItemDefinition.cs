@@ -17,5 +17,7 @@ public enum ThrowableItemType
 {
     None,
     Banana,
-    Slipper
+    Slipper,
+    Bone,           // khúc xương: chó dừng lại gặm
+    RattleDrum      // trống bỏi: dụ chó sang hướng khác
 }

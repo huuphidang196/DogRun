@@ -24,8 +24,13 @@ public class ItemExchangeTransaction : ContentPurchasingManagerAbstract
         if (PlayerCtrl.Instance.PlayerInventory.GetItemDateByType(itemData.ItemType) == null)
             return false;
 
+        // Món chỉ cần có một cái (cần câu siêu cấp): đã có rồi thì không bán thêm
+        if (mode == ExchangeMode.Buy && itemData.MaxOwn > 0 &&
+            PlayerCtrl.Instance.PlayerInventory.GetAmount(itemData.ItemType) + amount > itemData.MaxOwn)
+            return false;
+
         int unitPrice = mode == ExchangeMode.Buy
-            ? itemData.BuyPrice
+            ? DayEffects.GetBuyPrice(itemData)
             : itemData.SellPrice;
 
         if (unitPrice <= 0 || amount > int.MaxValue / unitPrice)

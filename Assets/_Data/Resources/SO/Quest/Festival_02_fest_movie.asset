@@ -1,0 +1,198 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_02_fest_movie
+  m_EditorClassIdentifier: 
+  Id: fest_movie
+  Group: 5
+  Order: 2
+  TitleKey: q.fest_movie.title
+  NoteKey: q.fest_movie.note
+  Icon: {fileID: -2415341589245182911, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  GiverKey: npc.nam
+  GiverPortrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.fest_movie.3
+    Position: {x: 0.8, y: -9.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.fest_movie.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.fest_movie.2
+    RetryFrom: -1
+  - Type: 18
+    TextKey: q.fest_movie.4
+    Position: {x: -6.5, y: 31}
+    Radius: 2.6
+    Points:
+    - {x: -9.5, y: 31.5}
+    - {x: -6.5, y: 31.5}
+    - {x: -3.5, y: 31.5}
+    - {x: -8, y: 28.5}
+    - {x: -5, y: 28.5}
+    Sprite: {fileID: -6937998404877039434, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 0.5
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 21
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 18.5
+    Sound: 
+    Guards: []
+    Props:
+    - Actor: 
+      Sprite: {fileID: 331501114638894462, guid: 377ffced9a973f849b96056b12712014,
+        type: 3}
+      Height: 3.8
+      Foot: {x: -6.5, y: 34.6}
+      IsFlip: 0
+      IsStay: 1
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -3509830290681912527, guid: 6d6b4e2a5e3afc74892975864e7d9bda,
+        type: 3}
+      Height: 0.85
+      Foot: {x: -9.5, y: 30.55}
+      IsFlip: 0
+      IsStay: 1
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -3509830290681912527, guid: 6d6b4e2a5e3afc74892975864e7d9bda,
+        type: 3}
+      Height: 0.85
+      Foot: {x: -6.5, y: 30.55}
+      IsFlip: 0
+      IsStay: 1
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -3509830290681912527, guid: 6d6b4e2a5e3afc74892975864e7d9bda,
+        type: 3}
+      Height: 0.85
+      Foot: {x: -3.5, y: 30.55}
+      IsFlip: 0
+      IsStay: 1
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -3509830290681912527, guid: 6d6b4e2a5e3afc74892975864e7d9bda,
+        type: 3}
+      Height: 0.85
+      Foot: {x: -8, y: 27.55}
+      IsFlip: 0
+      IsStay: 1
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -3509830290681912527, guid: 6d6b4e2a5e3afc74892975864e7d9bda,
+        type: 3}
+      Height: 0.85
+      Foot: {x: -5, y: 27.55}
+      IsFlip: 0
+      IsStay: 1
+      Pose: -1
+    Lines: []
+    RetryFrom: -1
+  - Type: 20
+    TextKey: q.fest_movie.7
+    Position: {x: -6.5, y: 30}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: -2415341589245182911, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 3
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.nam
+      Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.fest_movie.5
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.fest_movie.6
+    RetryFrom: -1
+  StarTime: 45
+  RewardMoney: 240
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_fest_movie
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_25_teacher_day
+  m_EditorClassIdentifier: 
+  Id: teacher_day
+  Group: 5
+  Order: 25
+  TitleKey: q.teacher_day.title
+  NoteKey: q.teacher_day.note
+  Icon: {fileID: 86328822592756750, guid: 7bf713133b370a748a070cb5bf75d2da, type: 3}
+  GiverKey: npc.na
+  GiverPortrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: nha_giao
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.teacher_day.3
+    Position: {x: 11.6, y: -15.4}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.na
+      Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.teacher_day.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.teacher_day.2
+    RetryFrom: -1
+  - Type: 4
+    TextKey: q.teacher_day.4
+    Position: {x: -6.5000076, y: -15.500004}
+    Radius: 2.6
+    Points:
+    - {x: 7, y: -7.5}
+    - {x: -18.500008, y: -7.500004}
+    - {x: -25.500008, y: -9.500004}
+    - {x: -6.5000076, y: -17.500004}
+    - {x: 30, y: -8.5}
+    - {x: -12.500008, y: -9.500004}
+    - {x: 14, y: -8.5}
+    Sprite: {fileID: -2665238169150724548, guid: 7bf713133b370a748a070cb5bf75d2da,
+      type: 3}
+    Sprites:
+    - {fileID: -2665238169150724548, guid: 7bf713133b370a748a070cb5bf75d2da, type: 3}
+    - {fileID: -2618278397286963588, guid: 7bf713133b370a748a070cb5bf75d2da, type: 3}
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 5
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.teacher_day.7
+    Position: {x: -51, y: 69.2}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 86328822592756750, guid: 7bf713133b370a748a070cb5bf75d2da, type: 3}
+    Sprites: []
+    Height: 1.15
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.teacher_day.5
+    - SpeakerKey: npc.co_giao
+      Portrait: {fileID: -2320573175653399961, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.teacher_day.6
+    RetryFrom: 2
+  StarTime: 95
+  RewardMoney: 300
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: 
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

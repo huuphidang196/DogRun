@@ -6,6 +6,14 @@ using System;
 public class PlayerInventory : PlayerCtrlAbstract
 {
     [SerializeField] protected List<ItemData> items;
+    public List<ItemData> Items => this.items;
+
+    /// <summary>Đặt thẳng số lượng khi nạp game đã lưu, không báo sự kiện (không hiện bảng Câu được...).</summary>
+    public virtual void SetAmount(ItemType type, int amount)
+    {
+        ItemData item = this.GetItemDateByType(type);
+        if (item != null) item.Amount = Mathf.Max(0, amount);
+    }
     public ItemData GetItemDateByType(ItemType type) => items.Find(x => x.ItemDefinitionSO.ItemType == type);
 
     public event System.Action<ItemType, int> OnItemAmountChanged;
@@ -208,5 +216,10 @@ public enum ItemType
 
     SuperFishingBait, ///Mồi câu siêu đỉnh
     AdvancedFishingRod, //Cần câu siêu cấp
-    WaterBottle  //Bình nước
+    WaterBottle,  //Bình tưới nước
+
+    // Bản mới: thêm ở cuối để số thứ tự của các món cũ không đổi
+    BigFish,        // cá to
+    Bone,           // khúc xương: chó dừng lại gặm
+    RattleDrum      // trống bỏi: dụ chó sang hướng khác
 }

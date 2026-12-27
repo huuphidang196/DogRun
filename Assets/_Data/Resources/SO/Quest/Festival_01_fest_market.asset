@@ -1,0 +1,218 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Festival_01_fest_market
+  m_EditorClassIdentifier: 
+  Id: fest_market
+  Group: 5
+  Order: 1
+  TitleKey: q.fest_market.title
+  NoteKey: q.fest_market.note
+  Icon: {fileID: 1243953964725828762, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  GiverKey: npc.me
+  GiverPortrait: {fileID: 7966628495509025040, guid: 5f302ee7ead4c834b974700d06b56847,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: tet_truoc
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.fest_market.2
+    Position: {x: 17.9, y: 70.6}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.me
+      Portrait: {fileID: 7966628495509025040, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.fest_market.1
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.fest_market.3
+    Position: {x: -59.5, y: -33.5}
+    Radius: 2.6
+    Points: []
+    Sprite: {fileID: -125861249820414884, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 1.15
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 1
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: 1
+  - Type: 21
+    TextKey: q.fest_market.4
+    Position: {x: -59.5, y: -33.5}
+    Radius: 2
+    Points:
+    - {x: -59.5, y: -33.5}
+    - {x: -54.500008, y: -30.500004}
+    - {x: -55.500008, y: -38.500004}
+    - {x: -62.5, y: -29.5}
+    - {x: -63.5, y: -39}
+    - {x: -54, y: -36.5}
+    - {x: -58.5, y: -27.5}
+    Sprite: {fileID: 7949967063789560096, guid: 6d6b4e2a5e3afc74892975864e7d9bda,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 6
+    Time: 62
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props:
+    - Actor: 
+      Sprite: {fileID: 7177176651374181002, guid: b6376241b6da00c4c9bbb93f9224e9a1,
+        type: 3}
+      Height: 1.85
+      Foot: {x: -55.600006, y: -31.200005}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: 7769409092517491686, guid: b6376241b6da00c4c9bbb93f9224e9a1,
+        type: 3}
+      Height: 1.85
+      Foot: {x: -54.40001, y: -39.200005}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: 6803135739537726298, guid: b6376241b6da00c4c9bbb93f9224e9a1,
+        type: 3}
+      Height: 1.85
+      Foot: {x: -63.6, y: -30.2}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: 2743927907351219118, guid: b6376241b6da00c4c9bbb93f9224e9a1,
+        type: 3}
+      Height: 1.85
+      Foot: {x: -62.4, y: -39.7}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -4293056984934832611, guid: b6376241b6da00c4c9bbb93f9224e9a1,
+        type: 3}
+      Height: 1.85
+      Foot: {x: -55.1, y: -37.2}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    - Actor: 
+      Sprite: {fileID: -6108250620151660203, guid: b6376241b6da00c4c9bbb93f9224e9a1,
+        type: 3}
+      Height: 1.85
+      Foot: {x: -57.4, y: -28.2}
+      IsFlip: 0
+      IsStay: 0
+      Pose: -1
+    Lines: []
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.fest_market.6
+    Position: {x: 17.9, y: 70.6}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.me
+      Portrait: {fileID: 7966628495509025040, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.fest_market.5
+    RetryFrom: -1
+  StarTime: 110
+  RewardMoney: 300
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_fest_market
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

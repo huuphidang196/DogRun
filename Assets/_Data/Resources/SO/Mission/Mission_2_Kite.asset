@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891fff5c448e77645ab57322d531937a, type: 3}
+  m_Name: Mission_2_Kite
+  m_EditorClassIdentifier: 
+  Id: kite
+  ItemNameKey: item.kite
+  ItemSprite: {fileID: -6812066862018338378, guid: a115108119f0bdc448a0e8f2ad6853dd,
+    type: 3}
+  ItemHeight: 1.35
+  ItemPosition: {x: 39.2, y: 28}
+  OwnerNameKey: npc.na
+  OwnerPortrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  OwnerPosition: {x: 11.6, y: -15.4}
+  TalkRadius: 3.4
+  IsAutoIntro: 0
+  Intro:
+  - SpeakerKey: npc.na
+    Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m2.in1
+  - SpeakerKey: npc.ti
+    Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 1
+    TextKey: m2.in2
+  - SpeakerKey: npc.na
+    Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m2.in3
+  Outro:
+  - SpeakerKey: npc.na
+    Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m2.out1
+  - SpeakerKey: npc.na
+    Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m2.out2
+  Guards:
+  - Type: 2
+    Center: {x: 32.6, y: 35}
+    Radius: 1.8
+  - Type: 4
+    Center: {x: 41.8, y: 28.1}
+    Radius: 1.2
+  - Type: 5
+    Center: {x: 20, y: 27.6}
+    Radius: 3
+  - Type: 1
+    Center: {x: 27, y: 30.8}
+    Radius: 2
+  DogSpeedScale: 0.77
+  LeashScale: 0.6
+  TheftAlertRange: 9
+  MaxAttackers: 1
+  AttackInterval: 1.3
+  RewardMoney: 200
+  RewardSlipper: 2
+  RewardBanana: 2

@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Mischief_03_job_candy
+  m_EditorClassIdentifier: 
+  Id: job_candy
+  Group: 2
+  Order: 3
+  TitleKey: q.job_candy.title
+  NoteKey: q.job_candy.note
+  Icon: {fileID: -4543562552107466695, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  GiverKey: npc.na
+  GiverPortrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.job_candy.3
+    Position: {x: 11.6, y: -15.4}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.na
+      Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_candy.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.job_candy.2
+    RetryFrom: -1
+  - Type: 4
+    TextKey: q.job_candy.4
+    Position: {x: -10.5, y: -8.5}
+    Radius: 2.6
+    Points:
+    - {x: 3.4999924, y: -15.500004}
+    - {x: -6.5000076, y: -16.500004}
+    - {x: -10.5, y: -11.5}
+    - {x: -11.500008, y: -14.500004}
+    - {x: -25.500008, y: -9.500004}
+    - {x: -28.5, y: -8.5}
+    - {x: -13.500008, y: -0.5000038}
+    - {x: 7.4999924, y: -7.500004}
+    - {x: 16.5, y: -11}
+    - {x: 1, y: 1.5}
+    - {x: -21, y: -26}
+    - {x: 12.499992, y: -1.5000038}
+    Sprite: {fileID: -3356483911273955087, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 0.85
+    Actor: 
+    Item: 0
+    Count: 8
+    Time: 75
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.job_candy.6
+    Position: {x: 1.2, y: -5}
+    Radius: 3.2
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.do_choi
+      Portrait: {fileID: 7371491301647923075, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_candy.5
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.job_candy.8
+    Position: {x: 11.6, y: -15.4}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: -4543562552107466695, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 0.9
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.na
+      Portrait: {fileID: -4618988895394059442, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_candy.7
+    RetryFrom: 3
+  StarTime: 60
+  RewardMoney: 190
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_job_candy
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

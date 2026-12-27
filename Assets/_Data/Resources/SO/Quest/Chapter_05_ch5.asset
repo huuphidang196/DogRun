@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Chapter_05_ch5
+  m_EditorClassIdentifier: 
+  Id: ch5
+  Group: 0
+  Order: 5
+  TitleKey: q.ch5.title
+  NoteKey: q.ch5.note
+  Icon: {fileID: 4169366524922099018, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  GiverKey: npc.co_giao
+  GiverPortrait: {fileID: -2320573175653399961, guid: 5f302ee7ead4c834b974700d06b56847,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 0
+  Steps:
+  - Type: 0
+    TextKey: q.ch5.3
+    Position: {x: -51, y: 69.2}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.co_giao
+      Portrait: {fileID: -9069880379420934761, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.ch5.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -2934581642863407853, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.ch5.2
+    RetryFrom: -1
+  - Type: 15
+    TextKey: q.ch5.6
+    Position: {x: -67.50001, y: 69.5}
+    Radius: 2.1
+    Points:
+    - {x: -54.500008, y: 65.5}
+    - {x: -63.500008, y: 64.5}
+    - {x: -64.50001, y: 63.499996}
+    - {x: -57.5, y: 62.5}
+    Sprite: {fileID: 4169366524922099018, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: co_giao
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -2934581642863407853, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.ch5.4
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.ch5.5
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.ch5.9
+    Position: {x: 17.9, y: 70.6}
+    Radius: 3
+    Points: []
+    Sprite: {fileID: 4169366524922099018, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -2934581642863407853, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.ch5.7
+    - SpeakerKey: npc.me
+      Portrait: {fileID: 7966628495509025040, guid: 5f302ee7ead4c834b974700d06b56847,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.ch5.8
+    RetryFrom: 1
+  StarTime: 60
+  RewardMoney: 260
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_ch5
+  LetterKey: letter.ch5
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

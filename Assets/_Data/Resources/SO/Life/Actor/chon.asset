@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4983225c769f54c48b3e4d3ce69eb5b3, type: 3}
+  m_Name: chon
+  m_EditorClassIdentifier: 
+  Id: chon
+  Idle:
+  - {fileID: 3877548236124499820, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  IdleRate: 1
+  Move:
+  - {fileID: 2390815727839783613, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  - {fileID: -405939241458617999, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  - {fileID: -8966327365516189270, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  MoveRate: 11
+  MoveSpeed: 5
+  Special:
+  - {fileID: 3877548236124499820, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  SpecialRate: 3
+  Height: 1.1777778
+  Shadow: {x: 1.2, y: 0.36}
+  Animator: {fileID: 0}

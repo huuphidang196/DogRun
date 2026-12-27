@@ -39,6 +39,9 @@ public class DogJumpingAbility : DogAbilityBase
     {
         if (item == null) return false;
 
+        // Chuối còn đang bay thì chưa có gì để nhảy qua
+        if (item.IsTrap && !item.IsArmed) return false;
+
         DogConfigSO config = this.DogObjCtrl.DogConfig;
 
         if (config == null) return false;

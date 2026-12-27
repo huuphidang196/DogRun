@@ -1,0 +1,1371 @@
+fileFormatVersion: 2
+guid: 3f2538b54526eac42b0ce1e5ccab9968
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 292
+        width: 212
+        height: 144
+      alignment: 9
+      pivot: {x: 0.42239, y: 0.55438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7edade9ef4a0f20800000000000000
+      internalID: 3389609535683291084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 439
+        width: 211
+        height: 150
+      alignment: 9
+      pivot: {x: 0.41688, y: 0.53698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e22877d8642c9ef0800000000000000
+      internalID: -100165058998820122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 595
+        width: 211
+        height: 151
+      alignment: 9
+      pivot: {x: 0.41313, y: 0.53305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8050fdca027583c60800000000000000
+      internalID: 7798078552642880776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 595
+        width: 212
+        height: 151
+      alignment: 9
+      pivot: {x: 0.42364, y: 0.52955}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f19a2ba71be165f0800000000000000
+      internalID: -765071974787804683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 440
+        width: 212
+        height: 149
+      alignment: 9
+      pivot: {x: 0.42239, y: 0.53742}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a471acce4b501130800000000000000
+      internalID: 3535426101484549285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 288
+        width: 212
+        height: 148
+      alignment: 9
+      pivot: {x: 0.42239, y: 0.53786}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a836547b7734900f0800000000000000
+      internalID: -1150314048361503862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 291
+        width: 215
+        height: 145
+      alignment: 9
+      pivot: {x: 0.46109, y: 0.54652}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63fe86208e3915e0800000000000000
+      internalID: -1938449444482649234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 144
+        width: 212
+        height: 141
+      alignment: 9
+      pivot: {x: 0.47035, y: 0.56363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04739a0a5d52ee660800000000000000
+      internalID: 7416907235779491648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 440
+        width: 210
+        height: 149
+      alignment: 9
+      pivot: {x: 0.46098, y: 0.53387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253816ceec74e13a0800000000000000
+      internalID: -6692833042171329710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_03
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 287
+        width: 210
+        height: 149
+      alignment: 9
+      pivot: {x: 0.4573, y: 0.53387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee2aa3f8c3520ac0800000000000000
+      internalID: -3890455005548106012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 595
+        width: 212
+        height: 151
+      alignment: 9
+      pivot: {x: 0.46203, y: 0.53305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ecf19cf2b445100800000000000000
+      internalID: 95784160691474046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 288
+        width: 212
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46769, y: 0.53429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d284c7fc485b5d40800000000000000
+      internalID: 5574146051398730457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 438
+        width: 211
+        height: 151
+      alignment: 9
+      pivot: {x: 0.46145, y: 0.52605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b32e08679813c060800000000000000
+      internalID: 6972443686664545209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Tracker_07
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 595
+        width: 214
+        height: 151
+      alignment: 9
+      pivot: {x: 0.47059, y: 0.52605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d57ead34a041d9f0800000000000000
+      internalID: -445503813979310636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 15
+        width: 228
+        height: 125
+      alignment: 9
+      pivot: {x: 0.48799, y: 0.44032}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99d7dcc1e23d7e40800000000000000
+      internalID: 5655732652432939423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 439
+        width: 222
+        height: 150
+      alignment: 9
+      pivot: {x: 0.48557, y: 0.5336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c366e38fca34b60800000000000000
+      internalID: 7729211567696657415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 783
+        width: 216
+        height: 159
+      alignment: 9
+      pivot: {x: 0.47737, y: 0.50365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178b8fcb100729470800000000000000
+      internalID: 8399899407767091313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_03
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 439
+        width: 220
+        height: 150
+      alignment: 9
+      pivot: {x: 0.48363, y: 0.45893}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4e8cc229654daa0800000000000000
+      internalID: -6137185206382566150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 142
+        width: 214
+        height: 143
+      alignment: 9
+      pivot: {x: 0.47503, y: 0.46378}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1658a07b0951ac630800000000000000
+      internalID: 3947991734634055009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 593
+        width: 218
+        height: 153
+      alignment: 9
+      pivot: {x: 0.46283, y: 0.52078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04a86b251eb8ef60800000000000000
+      internalID: 8063904130938741775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 439
+        width: 227
+        height: 150
+      alignment: 9
+      pivot: {x: 0.4593, y: 0.52987}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abc2746cb0ab7160800000000000000
+      internalID: 7024384774813961120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Tracker_07
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 6
+        width: 234
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49436, y: 0.46537}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130a681fc2fede680800000000000000
+      internalID: -8724053926837051343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 145
+        width: 204
+        height: 140
+      alignment: 9
+      pivot: {x: 0.44767, y: 0.56813}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207cb07bc9ed8ce00800000000000000
+      internalID: 1065346076540389122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 9
+        width: 193
+        height: 131
+      alignment: 9
+      pivot: {x: 0.46537, y: 0.60834}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54cb2910dcfb2340800000000000000
+      internalID: 4840240195245425754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 290
+        width: 204
+        height: 146
+      alignment: 9
+      pivot: {x: 0.45087, y: 0.54162}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59186e00f59ac050800000000000000
+      internalID: 5821630326596180314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_03
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 13
+        width: 216
+        height: 127
+      alignment: 9
+      pivot: {x: 0.49656, y: 0.42217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efd807e96672be50800000000000000
+      internalID: 6823646582639484897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 231
+        height: 137
+      alignment: 9
+      pivot: {x: 0.44763, y: 0.53902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e639efa2604e1030800000000000000
+      internalID: 3467279555724130020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 143
+        width: 205
+        height: 142
+      alignment: 9
+      pivot: {x: 0.49926, y: 0.56284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d90ceb57e082ba50800000000000000
+      internalID: 6535427740436007382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 7
+        width: 198
+        height: 133
+      alignment: 9
+      pivot: {x: 0.46748, y: 0.59803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6606ee8a79f1a9cd0800000000000000
+      internalID: -2550691502717247386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Tracker_07
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 146
+        width: 201
+        height: 139
+      alignment: 9
+      pivot: {x: 0.46728, y: 0.57277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26f5a48be20ac3e0800000000000000
+      internalID: -2032809071238318546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 769
+        width: 192
+        height: 173
+      alignment: 9
+      pivot: {x: 0.47556, y: 0.46217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a2b16337287b1e0800000000000000
+      internalID: -2182132063097116101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 777
+        width: 198
+        height: 165
+      alignment: 9
+      pivot: {x: 0.48232, y: 0.48143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e2ef099a674ccc0800000000000000
+      internalID: -3691695323882836359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 438
+        width: 206
+        height: 151
+      alignment: 9
+      pivot: {x: 0.45146, y: 0.52481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8d9e6ac3a6338a0800000000000000
+      internalID: -6326596242794489615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_03
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 767
+        width: 194
+        height: 175
+      alignment: 9
+      pivot: {x: 0.48616, y: 0.45517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15e3976063a92670800000000000000
+      internalID: 8514516204970566943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 748
+        width: 180
+        height: 194
+      alignment: 9
+      pivot: {x: 0.48772, y: 0.41065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73c2be26bb6a0eb0800000000000000
+      internalID: -4752868026524449925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 764
+        width: 189
+        height: 178
+      alignment: 9
+      pivot: {x: 0.48474, y: 0.45142}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a01b3db24cd5ddf0800000000000000
+      internalID: -155976432873697114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 775
+        width: 203
+        height: 167
+      alignment: 9
+      pivot: {x: 0.47304, y: 0.48075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8aa4bf03b1140690800000000000000
+      internalID: -7636959607353202033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Tracker_07
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 769
+        width: 194
+        height: 173
+      alignment: 9
+      pivot: {x: 0.47356, y: 0.45885}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36675c596f578a090800000000000000
+      internalID: -8023033034225387933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 440
+        width: 220
+        height: 149
+      alignment: 9
+      pivot: {x: 0.45781, y: 0.5364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7144cac1f148970a0800000000000000
+      internalID: -6883325286299188201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 288
+        width: 217
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46742, y: 0.5369}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4928cc9e9053a16f0800000000000000
+      internalID: -713199274291330412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 594
+        width: 202
+        height: 152
+      alignment: 9
+      pivot: {x: 0.48255, y: 0.52429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32df98732aff34870800000000000000
+      internalID: 8666051180172541219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_03
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 592
+        width: 216
+        height: 154
+      alignment: 9
+      pivot: {x: 0.45457, y: 0.51648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14cb77bef84d2e70800000000000000
+      internalID: 9092003481568134175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 591
+        width: 217
+        height: 155
+      alignment: 9
+      pivot: {x: 0.45155, y: 0.51266}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7daa839cf114d8b0800000000000000
+      internalID: -5128454299163382401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 591
+        width: 216
+        height: 155
+      alignment: 9
+      pivot: {x: 0.47094, y: 0.51613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f61327cc903069c0800000000000000
+      internalID: -3936092624407816461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 786
+        width: 213
+        height: 156
+      alignment: 9
+      pivot: {x: 0.46711, y: 0.51233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e627d237b8ac560800000000000000
+      internalID: 7334828269926247949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Tracker_07
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 787
+        width: 222
+        height: 155
+      alignment: 9
+      pivot: {x: 0.469, y: 0.51266}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa6d7a15fce76ca0800000000000000
+      internalID: -6023585439129179404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_00
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 143
+        width: 189
+        height: 142
+      alignment: 9
+      pivot: {x: 0.44711, y: 0.55926}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13703db39dd77530800000000000000
+      internalID: 3852791632842748703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_01
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 143
+        width: 181
+        height: 142
+      alignment: 9
+      pivot: {x: 0.4593, y: 0.55926}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d9b510f2f209900800000000000000
+      internalID: 689102621920435592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_02
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 291
+        width: 201
+        height: 145
+      alignment: 9
+      pivot: {x: 0.44889, y: 0.54797}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4574e74d757d6c2b0800000000000000
+      internalID: -5564523517342496940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_03
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 142
+        width: 197
+        height: 143
+      alignment: 9
+      pivot: {x: 0.4455, y: 0.55544}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b01d218328592170800000000000000
+      internalID: 8154145509845307568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_04
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 142
+        width: 197
+        height: 143
+      alignment: 9
+      pivot: {x: 0.45711, y: 0.55889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16926aee1887d0ff0800000000000000
+      internalID: -68265919890708127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_05
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 289
+        width: 188
+        height: 147
+      alignment: 9
+      pivot: {x: 0.47601, y: 0.54069}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc00a6d5996111f0800000000000000
+      internalID: -1075962743692981045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_06
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 14
+        width: 211
+        height: 126
+      alignment: 9
+      pivot: {x: 0.49512, y: 0.62858}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3552a7c4888eaccc0800000000000000
+      internalID: -3689881272580430509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Tracker_07
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 147
+        width: 196
+        height: 138
+      alignment: 9
+      pivot: {x: 0.4602, y: 0.57866}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4354aa9742c95110800000000000000
+      internalID: 1250243984364950346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Tracker_00: 1065346076540389122
+      Attack_Tracker_01: 4840240195245425754
+      Attack_Tracker_02: 5821630326596180314
+      Attack_Tracker_03: 6823646582639484897
+      Attack_Tracker_04: 3467279555724130020
+      Attack_Tracker_05: 6535427740436007382
+      Attack_Tracker_06: -2550691502717247386
+      Attack_Tracker_07: -2032809071238318546
+      Attack_Tracker_08: 3581784187689605262
+      Attack_Tracker_09: 1304190200197715632
+      Attack_Tracker_10: -8551766813850269837
+      Attack_Tracker_11: -5943647533142904953
+      Attack_Tracker_12: -4724430733120786950
+      Attack_Tracker_13: -2995999029193152938
+      Attack_Tracker_14: -8070750423773794605
+      Attack_Tracker_15: -8592531957002837232
+      Idle_Tracker_00: 3389609535683291084
+      Idle_Tracker_01: -100165058998820122
+      Idle_Tracker_02: 7798078552642880776
+      Idle_Tracker_03: -7163535227112596166
+      Idle_Tracker_04: -765071974787804683
+      Idle_Tracker_05: 3535426101484549285
+      Idle_Tracker_06: -1150314048361503862
+      Idle_Tracker_07: -7357227129886480910
+      Idle_Tracker_08: -5957443371279195311
+      Idle_Tracker_09: -6879773649700921999
+      Idle_Tracker_10: 1701532864578991886
+      Idle_Tracker_11: 3490058536571834350
+      Idle_Tracker_12: -103689352886223592
+      Idle_Tracker_13: 5549946371463757221
+      Idle_Tracker_14: -1474631775606670914
+      Idle_Tracker_15: 4425106115580920733
+      Idle_Tracker_16: 3741839125903439497
+      Idle_Tracker_17: -7444272060218517166
+      Idle_Tracker_18: -8534326153012628709
+      Idle_Tracker_19: 2622795626428396753
+      Idle_Tracker_20: -7840894926976451356
+      Idle_Tracker_21: 5889158198166002432
+      Idle_Tracker_22: -3151895583906443571
+      Idle_Tracker_23: -3827297634274786246
+      Run_Tracker_00: 5655732652432939423
+      Run_Tracker_01: 7729211567696657415
+      Run_Tracker_02: 8399899407767091313
+      Run_Tracker_03: -6137185206382566150
+      Run_Tracker_04: 3947991734634055009
+      Run_Tracker_05: 8063904130938741775
+      Run_Tracker_06: 7024384774813961120
+      Run_Tracker_07: -8724053926837051343
+      Run_Tracker_08: 218634906141011280
+      Run_Tracker_09: 3766072064759787013
+      Run_Tracker_10: 6267980369544911970
+      Run_Tracker_11: -7440864174013723821
+      Search_Tracker_00: -6883325286299188201
+      Search_Tracker_01: -713199274291330412
+      Search_Tracker_02: 8666051180172541219
+      Search_Tracker_03: 9092003481568134175
+      Search_Tracker_04: -5128454299163382401
+      Search_Tracker_05: -3936092624407816461
+      Search_Tracker_06: 7334828269926247949
+      Search_Tracker_07: -6023585439129179404
+      Search_Tracker_08: -1572281749408495952
+      Search_Tracker_09: 4379786850853707679
+      Search_Tracker_10: 1376853855367737250
+      Search_Tracker_11: 4527173566739371066
+      Special_Tracker_00: 3852791632842748703
+      Special_Tracker_01: 689102621920435592
+      Special_Tracker_02: -5564523517342496940
+      Special_Tracker_03: 8154145509845307568
+      Special_Tracker_04: -68265919890708127
+      Special_Tracker_05: -1075962743692981045
+      Special_Tracker_06: -3689881272580430509
+      Special_Tracker_07: 1250243984364950346
+      Special_Tracker_08: -481355628943993420
+      Special_Tracker_09: 7217879590668873356
+      Special_Tracker_10: -6352759568292323771
+      Special_Tracker_11: 5685181383269893119
+      Special_Tracker_12: 7468120306319182084
+      Special_Tracker_13: 4167883314063303595
+      Special_Tracker_14: 478209557902974910
+      Special_Tracker_15: 1234477573901602609
+      Special_Tracker_16: 3981970534623600501
+      Special_Tracker_17: 1560185917503821693
+      Special_Tracker_18: -1152070832218478743
+      Special_Tracker_19: 2939450293879165884
+      Stun_Tracker_00: -2182132063097116101
+      Stun_Tracker_01: -3691695323882836359
+      Stun_Tracker_02: -6326596242794489615
+      Stun_Tracker_03: 8514516204970566943
+      Stun_Tracker_04: -4752868026524449925
+      Stun_Tracker_05: -155976432873697114
+      Stun_Tracker_06: -7636959607353202033
+      Stun_Tracker_07: -8023033034225387933
+      Stun_Tracker_08: -6611544002849565257
+      Stun_Tracker_09: 658414908855930632
+      Stun_Tracker_10: 1310220557332368551
+      Stun_Tracker_11: -9222408888378280738
+      Stun_Tracker_12: -5493772529260204220
+      Stun_Tracker_13: -7628492418251840608
+      Walk_Tracker_00: -1938449444482649234
+      Walk_Tracker_01: 7416907235779491648
+      Walk_Tracker_02: -6692833042171329710
+      Walk_Tracker_03: -3890455005548106012
+      Walk_Tracker_04: 95784160691474046
+      Walk_Tracker_05: 5574146051398730457
+      Walk_Tracker_06: 6972443686664545209
+      Walk_Tracker_07: -445503813979310636
+      Walk_Tracker_08: -5300183514116866109
+      Walk_Tracker_09: 2324438467323796778
+      Walk_Tracker_10: 8012617523821903778
+      Walk_Tracker_11: 1921361535487582833
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

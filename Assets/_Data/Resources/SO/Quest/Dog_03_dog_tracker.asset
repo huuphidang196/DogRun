@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Dog_03_dog_tracker
+  m_EditorClassIdentifier: 
+  Id: dog_tracker
+  Group: 1
+  Order: 3
+  TitleKey: q.dog_tracker.title
+  NoteKey: q.dog_tracker.note
+  Icon: {fileID: 5035807615610767135, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  GiverKey: npc.bay
+  GiverPortrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 0
+  Steps:
+  - Type: 0
+    TextKey: q.dog_tracker.3
+    Position: {x: 28.4, y: 29.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.bay
+      Portrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.dog_tracker.1
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.dog_tracker.2
+    RetryFrom: -1
+  - Type: 17
+    TextKey: q.dog_tracker.4
+    Position: {x: -43.5, y: -43.5}
+    Radius: 3
+    Points:
+    - {x: 17, y: 27.6}
+    - {x: -10.5, y: -8.5}
+    - {x: -24.5, y: -26}
+    - {x: -43.5, y: -43.5}
+    Sprite: {fileID: -1751444213502095653, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: cho_Tracker
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 2
+    TextKey: q.dog_tracker.5
+    Position: {x: -43.5, y: -43.5}
+    Radius: 1.3
+    Points: []
+    Sprite: {fileID: 5035807615610767135, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.dog_tracker.6
+    - SpeakerKey: npc.ti
+      Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 1
+      TextKey: q.dog_tracker.7
+    RetryFrom: -1
+  - Type: 3
+    TextKey: q.dog_tracker.10
+    Position: {x: 28.4, y: 29.8}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 5035807615610767135, guid: 0e15e0bfc40aa574088e4d926816903d,
+      type: 3}
+    Sprites: []
+    Height: 0.95
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.bay
+      Portrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.dog_tracker.8
+    - SpeakerKey: npc.bay
+      Portrait: {fileID: 7274496851910025974, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.dog_tracker.9
+    RetryFrom: 2
+  StarTime: 90
+  RewardMoney: 260
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_dog_tracker
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 

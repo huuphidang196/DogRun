@@ -17,6 +17,11 @@ public class FixedJoystick : CanvasCameraBehaviour
     [SerializeField] private float deadZone = 0.2f;
     [SerializeField] private float maxRadius;
 
+    [Tooltip("Cho phép đi chậm khi đẩy cần nhẹ, nếu người chơi bật trong Cài đặt")]
+    [SerializeField] private bool allowWalkSlow = false;
+    [Range(0.1f, 1f)]
+    [SerializeField] private float walkSlowSpeed = 0.45f;
+
     [SerializeField] private RectTransform background = null;
     [SerializeField] private RectTransform handle = null;
 
@@ -88,7 +93,7 @@ public class FixedJoystick : CanvasCameraBehaviour
         //this.input = clamped / radius;
         // delta tính bằng pixel màn hình nên vùng chết phải nhân scaleFactor của Canvas
         float deadRadius = this.maxRadius * this.deadZone * this._canvas.scaleFactor;
-        this.input = delta.magnitude <= deadRadius ? Vector2.zero : delta.normalized;
+        this.input = delta.magnitude <= deadRadius ? Vector2.zero : delta.normalized * this.GetPushStrength(delta.magnitude, deadRadius);
 
         // 👉 3. HANDLE (UI) → smooth tới vị trí
         this.handle.anchoredPosition = Vector2.Lerp(
@@ -97,6 +102,24 @@ public class FixedJoystick : CanvasCameraBehaviour
             Time.deltaTime * 20f
         );
 
+    }
+
+    // Mặc định luôn là 1 (chạy hết tốc độ). Bật "Đi chậm khi đẩy nhẹ" thì đẩy càng xa tâm đi càng nhanh
+    private float GetPushStrength(float distance, float deadRadius)
+    {
+        if (!this.allowWalkSlow || !GameSettings.WalkSlowOnLightPush) return 1f;
+
+        float fullRadius = this.maxRadius * 0.6f * this._canvas.scaleFactor;
+
+        return Mathf.Lerp(this.walkSlowSpeed, 1f, Mathf.InverseLerp(deadRadius, fullRadius, distance));
+    }
+
+    /// <summary>Đổi đường kính joystick (đơn vị Canvas), núm ở giữa đổi theo.</summary>
+    public void SetSize(float diameter)
+    {
+        this.background.sizeDelta = Vector2.one * diameter;
+        this.handle.sizeDelta = Vector2.one * diameter * 0.42f;
+        this.maxRadius = diameter / 2f;
     }
 
 }

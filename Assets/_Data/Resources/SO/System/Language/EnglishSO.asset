@@ -22,3 +22,3250 @@ MonoBehaviour:
     Value: Fresh fruit and veggies, come on over!
   - Key: market.greeting.3
     Value: Got anything to sell me, kid?
+  - Key: hud.fish.start
+    Value: Fish
+  - Key: hud.fish.stop
+    Value: Reel in
+  - Key: hud.water
+    Value: Water
+  - Key: farm.nowater
+    Value: No watering cans left! Buy more at the shop.
+  - Key: farm.watertip
+    Value: Plant seeds, then stand by the plot to water.
+  - Key: shop.title
+    Value: SHOP
+  - Key: shop.sell
+    Value: SELL
+  - Key: shop.buy
+    Value: BUY
+  - Key: shop.greeting
+    Value: Selling or buying today?
+  - Key: shop.unit
+    Value: Price
+  - Key: shop.amount
+    Value: Amount
+  - Key: shop.total
+    Value: Total
+  - Key: shop.have
+    Value: 'You have: {0}'
+  - Key: shop.ok
+    Value: Deal done!
+  - Key: shop.nomoney
+    Value: Not enough money!
+  - Key: shop.nogoods
+    Value: Not enough goods to sell!
+  - Key: shop.soon
+    Value: Out of stock, please come back later!
+  - Key: set.title
+    Value: SETTINGS
+  - Key: set.sound
+    Value: Sound
+  - Key: set.music
+    Value: Music
+  - Key: set.sfx
+    Value: Effects
+  - Key: set.vibrate
+    Value: Vibration
+  - Key: set.control
+    Value: Controls
+  - Key: set.joyside
+    Value: Joystick side
+  - Key: set.left
+    Value: Left
+  - Key: set.right
+    Value: Right
+  - Key: set.joysize
+    Value: Joystick size
+  - Key: set.small
+    Value: Small
+  - Key: set.medium
+    Value: Medium
+  - Key: set.big
+    Value: Large
+  - Key: set.slow
+    Value: Walk on light push
+  - Key: set.general
+    Value: General
+  - Key: set.language
+    Value: Language
+  - Key: set.autosave
+    Value: Auto save
+  - Key: set.tutorial
+    Value: Show tips
+  - Key: set.home
+    Value: Home
+  - Key: set.restart
+    Value: Restart
+  - Key: set.restart.sure
+    Value: Sure?
+  - Key: set.continue
+    Value: Continue
+  - Key: npc.ti
+    Value: "T\xED"
+  - Key: npc.teo
+    Value: "T\xE8o"
+  - Key: npc.na
+    Value: Na
+  - Key: npc.bom
+    Value: "B\u1EDDm"
+  - Key: npc.tu
+    Value: "Uncle T\u01B0"
+  - Key: npc.ga
+    Value: Station master
+  - Key: npc.nam
+    Value: "Old N\u0103m"
+  - Key: npc.tam
+    Value: "Granny T\xE1m"
+  - Key: npc.bay
+    Value: "Mr. B\u1EA3y"
+  - Key: npc.yta
+    Value: Nurse
+  - Key: item.ball
+    Value: the ball
+  - Key: item.kite
+    Value: the kite
+  - Key: item.flute
+    Value: the flute
+  - Key: item.rod
+    Value: the fishing rod
+  - Key: item.flag
+    Value: the signal flag
+  - Key: item.king
+    Value: the chess king
+  - Key: item.drum
+    Value: the drumsticks
+  - Key: mission.talk
+    Value: Go and see {0}
+  - Key: mission.steal
+    Value: "Get {0}\nfrom Mr. B\u1EA3y's yard"
+  - Key: mission.return
+    Value: 'Take {0}
+
+      back to {1}'
+  - Key: mission.finale
+    Value: "Visit Mr. B\u1EA3y in his yard"
+  - Key: mission.free
+    Value: Enjoy the village
+  - Key: mission.run
+    Value: Got it! Run, the dogs are coming!
+  - Key: m1.in1
+    Value: "T\xED! You kicked it so hard the ball flew right into Mr. B\u1EA3y's
+      yard!"
+  - Key: m1.in2
+    Value: Oh no... That yard is full of fierce dogs!
+  - Key: m1.in3
+    Value: Sneak in and get it. One of them is asleep right next to the ball, so
+      tread softly. If you get bitten, it's a rabies shot for you!
+  - Key: m1.out1
+    Value: You really got it? That's amazing!
+  - Key: m1.out2
+    Value: 'There''s so much stuff in there: a kite, a flute, even the temple drumsticks.
+      All the things our village lost!'
+  - Key: m1.out3
+    Value: A kite? Little Na is crying over her lost kite. You should help her!
+  - Key: m2.in1
+    Value: "T\xED, my kite's string broke and it fell into Mr. B\u1EA3y's yard. Boo
+      hoo..."
+  - Key: m2.in2
+    Value: "Don't cry, Na, I'll get it. I think Mr. B\u1EA3y let out one more dog."
+  - Key: m2.in3
+    Value: Watch out for the one with the saddlebag. It has a great nose and can
+      follow your scent even outside the yard!
+  - Key: m2.out1
+    Value: "My kite! Thank you, T\xED!"
+  - Key: m2.out2
+    Value: "B\u1EDDm lost his flute days ago and he's so sad. Go see him at the buffalo
+      stable."
+  - Key: m3.in1
+    Value: "Mr. B\u1EA3y's dogs took my flute. Without it, my buffalo won't go anywhere!"
+  - Key: m3.in2
+    Value: Which dog is guarding it?
+  - Key: m3.in3
+    Value: The one with the big ears. It hears you the moment you run. Push the stick
+      gently and tiptoe!
+  - Key: m3.out1
+    Value: My flute! Listen, toot-ti-toot...
+  - Key: m3.out2
+    Value: "Strange, it was cracked and someone mended it carefully. Could it be
+      Mr. B\u1EA3y? Oh, and Uncle T\u01B0 at the dock is looking for his rod."
+  - Key: m4.in1
+    Value: "Is that you, T\xED? The dogs dragged my rod and basket into Mr. B\u1EA3y's
+      yard."
+  - Key: m4.in2
+    Value: There's one with a bell now. When it sees you it howls and the whole pack
+      comes running.
+  - Key: m4.in3
+    Value: Let me try. With slippers and bananas I'm not afraid!
+  - Key: m4.out1
+    Value: Thank you! Hey, someone sharpened the hook like new.
+  - Key: m4.out2
+    Value: The station master lost his flag too. Without it the train can't leave!
+  - Key: m5.in1
+    Value: Without my flag I have to wave my arms until they fall off!
+  - Key: m5.in2
+    Value: Beware of the pack leader with the spiked collar. It jumps over slippers,
+      so use bananas instead.
+  - Key: m5.out1
+    Value: Thank goodness, the train will be on time!
+  - Key: m5.out2
+    Value: "Did you know? All seven dogs were abandoned at this station. Mr. B\u1EA3y
+      felt so sorry that he took them all in."
+  - Key: m5.out3
+    Value: "So Mr. B\u1EA3y isn't the mean old man everyone says he is..."
+  - Key: m6.in1
+    Value: "How can we play without the king? Old B\u1EA3y's dogs ran off with it."
+  - Key: m6.in2
+    Value: He used to play here every afternoon. Since his family moved away, he
+      keeps his gate shut and lives alone.
+  - Key: m6.out1
+    Value: "There's the king! Old B\u1EA3y even polished it."
+  - Key: m6.out2
+    Value: Now I see. The dogs bring things home, he repairs them and waits for the
+      owners. He just wishes someone would visit.
+  - Key: m7.in1
+    Value: The festival is tomorrow and the temple drumsticks are gone. No drum,
+      no festival!
+  - Key: m7.in2
+    Value: "The village head says the dogs must go after the festival if they aren't
+      vaccinated. Poor Mr. B\u1EA3y..."
+  - Key: m7.in3
+    Value: I'll get the drumsticks, then ask the nurse to vaccinate them all!
+  - Key: m7.in4
+    Value: Beware of the one with headphones, the smartest of them all. Bananas won't
+      fool it, throw slippers.
+  - Key: m7.out1
+    Value: The drumsticks! You're wonderful!
+  - Key: m7.out2
+    Value: "I've brought the vaccine. The dogs know your scent now, so lead me into
+      Mr. B\u1EA3y's yard!"
+  - Key: end.l1
+    Value: You're the one who keeps sneaking into my yard, aren't you?
+  - Key: end.l2
+    Value: Yes... I'm sorry, sir. I came to thank you for the whole village.
+  - Key: end.l3
+    Value: It's been so long since anyone walked through this gate...
+  - Key: end.l4
+    Value: "All seven are vaccinated, Mr. B\u1EA3y. No more worries about rabies!"
+  - Key: end.l5
+    Value: "Mr. B\u1EA3y, let's hold the festival right here in your yard!"
+  - Key: end.l6
+    Value: Yes, oh yes... Come here, you lot, say hello to our guests!
+  - Key: guide.next
+    Value: Next
+  - Key: guide.ok
+    Value: Got it
+  - Key: guide.start.title
+    Value: HOW TO PLAY
+  - Key: guide.start.1
+    Value: Drag the round stick in the corner to run.
+  - Key: guide.start.2
+    Value: Push it gently to tiptoe, so dogs can't hear you.
+  - Key: guide.start.3
+    Value: Follow the golden arrow to your goal.
+  - Key: guide.goal.title
+    Value: BRING IT BACK
+  - Key: guide.goal.1
+    Value: "Everything the village lost is in Mr. B\u1EA3y's yard."
+  - Key: guide.goal.2
+    Value: Sneak in, grab it and take it to its owner.
+  - Key: guide.goal.3
+    Value: Get bitten and you need a rabies shot, then try again.
+  - Key: guide.market.title
+    Value: THE MARKET
+  - Key: guide.market.1
+    Value: Step on the mat in front of the stall to open the shop.
+  - Key: guide.market.2
+    Value: Sell rice, cabbage, pumpkins and fish for money.
+  - Key: guide.market.3
+    Value: Buy slippers and bananas for the dogs, and seeds to plant.
+  - Key: guide.farm.title
+    Value: YOUR FARM
+  - Key: guide.farm.1
+    Value: Stand by a plot, pick a seed and tap the hoe.
+  - Key: guide.farm.2
+    Value: Then tap the watering can so it grows.
+  - Key: guide.farm.3
+    Value: When it is ripe, tap the sickle. Dogs stay out of the farm.
+  - Key: guide.fish.title
+    Value: FISHING DOCK
+  - Key: guide.fish.1
+    Value: Walk to the end of the dock, into the golden ring.
+  - Key: guide.fish.2
+    Value: Tap Fish and wait for a bite.
+  - Key: guide.fish.3
+    Value: Tap Reel in to leave. Sell your fish at the market.
+  - Key: guide.dog.title
+    Value: BEWARE OF DOGS
+  - Key: guide.dog.1
+    Value: Hide behind haystacks and trees and they can't see you.
+  - Key: guide.dog.2
+    Value: 'Push the stick gently to tiptoe: far harder to see and hear.'
+  - Key: guide.dog.3
+    Value: 'A growl means it will pounce: dodge sideways!'
+  - Key: guide.throw.title
+    Value: SLIPPERS, BANANAS
+  - Key: guide.throw.1
+    Value: Hit a dog with a slipper to stun it.
+  - Key: guide.throw.2
+    Value: Drop banana peels on your way and dogs will slip.
+  - Key: guide.throw.3
+    Value: You run slower while carrying, so save some for the way out!
+  - Key: card.market
+    Value: 'Market: buy and sell'
+  - Key: card.farm
+    Value: 'Your farm: grow crops'
+  - Key: card.fish
+    Value: Fish at the end of the dock
+  - Key: card.dog
+    Value: "Mr. B\u1EA3y's yard: fierce dogs!"
+  - Key: card.clinic
+    Value: Clinic
+  - Key: sign.farm
+    Value: Farm
+  - Key: sign.dog
+    Value: "Mr. B\u1EA3y"
+  - Key: sign.market
+    Value: Market
+  - Key: sign.fish
+    Value: Dock
+  - Key: over.title
+    Value: YOU GOT BITTEN!
+  - Key: over.body
+    Value: Off to the clinic for a rabies shot. The dogs took the item back.
+  - Key: over.body.empty
+    Value: Off to the clinic for a rabies shot. Then let's try again!
+  - Key: over.supply
+    Value: The nurse gave you a few supplies
+  - Key: over.fee
+    Value: 'Vaccine: {0}'
+  - Key: over.free
+    Value: Free of charge
+  - Key: over.continue
+    Value: Try again
+  - Key: over.tip1
+    Value: 'Remember: for a real dog bite, wash the wound with soap under running
+      water for 15 minutes, then see a doctor right away.'
+  - Key: over.tip2
+    Value: When a dog growls, dodge sideways instead of running straight.
+  - Key: over.tip3
+    Value: Dogs tire after a few seconds. Circle a haystack to buy time.
+  - Key: over.tip4
+    Value: Drop a banana peel by the exit before you grab the item.
+  - Key: win.title
+    Value: MISSION DONE!
+  - Key: win.item
+    Value: Returned {0}
+  - Key: win.reward
+    Value: Reward
+  - Key: win.progress
+    Value: 'Items returned: {0}/{1}'
+  - Key: win.next
+    Value: Continue
+  - Key: end.title
+    Value: THE FESTIVAL
+  - Key: end.text
+    Value: "From that day on, Mr. B\u1EA3y's gate never closed again. All seven dogs
+      are vaccinated, wear red collars and are friends with the whole village."
+  - Key: end.continue
+    Value: Keep playing
+  - Key: begin.continue
+    Value: Continue
+  - Key: begin.new
+    Value: New game
+  - Key: begin.play
+    Value: Play
+  - Key: begin.sure
+    Value: Erase save?
+  - Key: begin.sub
+    Value: "The seven dogs of Mr. B\u1EA3y"
+  - Key: load.title
+    Value: Opening the village gate...
+  - Key: load.tip1
+    Value: Push the stick gently to tiptoe. Even sharp ears will miss you.
+  - Key: load.tip2
+    Value: A growl means a dog is about to pounce. Dodge sideways!
+  - Key: load.tip3
+    Value: Dogs won't follow you into the market, the dock or the farm.
+  - Key: load.tip4
+    Value: The leader jumps over slippers, the one with headphones jumps over bananas.
+  - Key: load.tip5
+    Value: Rice pays best. One harvest buys you a new slipper.
+  - Key: load.tip6
+    Value: Dogs tire after a short sprint. Circle a haystack to buy time.
+  - Key: load.tip7
+    Value: If you have a dog, get its rabies vaccine every year!
+  - Key: fish.wait1
+    Value: Waiting for a bite
+  - Key: fish.wait2
+    Value: Shh, don't scare the fish
+  - Key: fish.wait3
+    Value: The float is bobbing
+  - Key: fish.bite
+    Value: Got a bite!
+  - Key: item.book2
+    Value: Moon festival book
+  - Key: item.book2.note
+    Value: Room for 16 more memories
+  - Key: item.book3
+    Value: New Year book
+  - Key: item.book3.note
+    Value: Room for 16 more memories
+  - Key: item.book4
+    Value: Seven dogs book
+  - Key: item.book4.note
+    Value: Room for 16 more memories
+  - Key: item.eat_bundle
+    Value: Full upgrade set
+  - Key: item.eat_bundle.note
+    Value: Two tables, big pot, fan, glass case, TV
+  - Key: item.eat_table3
+    Value: Third table
+  - Key: item.eat_table3.note
+    Value: Two more seats
+  - Key: item.eat_table4
+    Value: Fourth table
+  - Key: item.eat_table4.note
+    Value: Two more seats
+  - Key: item.eat_pot
+    Value: Big pot
+  - Key: item.eat_pot.note
+    Value: Adds pumpkin soup and sweet soup
+  - Key: item.eat_fan
+    Value: Electric fan
+  - Key: item.eat_fan.note
+    Value: Cool customers wait longer
+  - Key: item.eat_cabinet
+    Value: Glass case
+  - Key: item.eat_cabinet.note
+    Value: Customers pay 10% more
+  - Key: item.eat_tv
+    Value: Television
+  - Key: item.eat_tv.note
+    Value: Customers pay 15% more
+  - Key: item.san_xich_du
+    Value: Swing
+  - Key: item.san_xich_du.note
+    Value: Right in the corner of the yard
+  - Key: item.san_be_ca
+    Value: Fish pond
+  - Key: item.san_be_ca.note
+    Value: A home for the fish you catch
+  - Key: item.san_chuong_ga
+    Value: Hen house
+  - Key: item.san_chuong_ga.note
+    Value: Fresh eggs every morning
+  - Key: item.san_gian_bau
+    Value: Gourd trellis
+  - Key: item.san_gian_bau.note
+    Value: Cool shade all noon
+  - Key: item.san_nha_cho
+    Value: Dog house
+  - Key: item.san_nha_cho.note
+    Value: For your dog companion
+  - Key: item.san_ghe_tre
+    Value: Bamboo bench
+  - Key: item.san_ghe_tre.note
+    Value: Best spot for stargazing
+  - Key: item.san_bap_benh
+    Value: Seesaw
+  - Key: item.san_bap_benh.note
+    Value: Play with little Na
+  - Key: item.san_den_sao
+    Value: Star lantern pole
+  - Key: item.san_den_sao.note
+    Value: Glows every evening
+  - Key: item.san_chuong_gio
+    Value: Wind chimes
+  - Key: item.san_chuong_gio.note
+    Value: Tinkles in the breeze
+  - Key: item.san_cot_den
+    Value: Lantern post
+  - Key: item.san_cot_den.note
+    Value: Season book exclusive
+  - Key: item.ao_xanh
+    Value: Sky blue shirt
+  - Key: item.ao_xanh.note
+    Value: Fresh as morning
+  - Key: item.ao_tim
+    Value: Violet shirt
+  - Key: item.ao_tim.note
+    Value: The colour of summer hills
+  - Key: item.ao_ba_ba
+    Value: Brown ba ba
+  - Key: item.ao_ba_ba.note
+    Value: "Just like young Mr. B\u1EA3y"
+  - Key: item.ao_cham
+    Value: Yellow dots
+  - Key: item.ao_cham.note
+    Value: Seen from far away
+  - Key: item.ao_doi
+    Value: Village team kit
+  - Key: item.ao_doi.note
+    Value: White shirt, red shorts
+  - Key: item.ao_mua
+    Value: Golden harvest
+  - Key: item.ao_mua.note
+    Value: Season book exclusive
+  - Key: item.dep_to_ong
+    Value: Honeycomb slipper
+  - Key: item.dep_to_ong.note
+    Value: Every home has a pair
+  - Key: item.dep_lao
+    Value: Flip-flop
+  - Key: item.dep_lao.note
+    Value: Flies like the wind
+  - Key: item.dep_nhua
+    Value: Jelly sandal
+  - Key: item.dep_nhua.note
+    Value: Made for rainy school days
+  - Key: item.guoc_moc
+    Value: Wooden clog
+  - Key: item.guoc_moc.note
+    Value: Clip-clop down the lane
+  - Key: item.dep_rau
+    Value: Tyre sandal
+  - Key: item.dep_rau.note
+    Value: Never wears out
+  - Key: item.dep_ech
+    Value: Froggy slipper
+  - Key: item.dep_ech.note
+    Value: Ribbit!
+  - Key: item.dep_sao
+    Value: Star slipper
+  - Key: item.dep_sao.note
+    Value: Season book exclusive
+  - Key: item.dep_tet
+    Value: Brocade slipper
+  - Key: item.dep_tet.note
+    Value: Part of the New Year set
+  - Key: item.fish_pack
+    Value: Fishing pack
+  - Key: item.fish_pack.note
+    Value: Super rod, angler hat, fish bucket
+  - Key: item.fish_set
+    Value: Angler hat and bucket
+  - Key: item.fish_set.note
+    Value: Olive hat, bucket by the dock
+  - Key: item.tet_set
+    Value: New Year set
+  - Key: item.tet_set.note
+    Value: Brocade outfit, slippers and a yard full of blossom
+  - Key: item.trungthu_set
+    Value: Moon festival set
+  - Key: item.trungthu_set.note
+    Value: Full moon outfit and a star lantern gate
+  - Key: item.season_pass
+    Value: Season book
+  - Key: item.season_pass.note
+    Value: An extra row of gifts for three months
+  - Key: item.no_ads
+    Value: No pop-up ads
+  - Key: item.no_ads.note
+    Value: Reward ads stay, only if you want them
+  - Key: mem_ball
+    Value: "T\xE8o's ball"
+  - Key: mem_ball.text
+    Value: My first time in the yard. My heart beat louder than the barking.
+  - Key: mem_ball.hint
+    Value: Keep returning the village's things
+  - Key: mem_kite
+    Value: Na's kite
+  - Key: mem_kite.text
+    Value: Torn at the corner, glued with leftover rice.
+  - Key: mem_kite.hint
+    Value: Keep returning the village's things
+  - Key: mem_flute
+    Value: "B\u1EDDm's flute"
+  - Key: mem_flute.text
+    Value: One note and the whole herd turns around.
+  - Key: mem_flute.hint
+    Value: Keep returning the village's things
+  - Key: mem_rod
+    Value: "Uncle T\u01B0's rod"
+  - Key: mem_rod.text
+    Value: The rod bends, the hand stays steady.
+  - Key: mem_rod.hint
+    Value: Keep returning the village's things
+  - Key: mem_flag
+    Value: The signal flag
+  - Key: mem_flag.text
+    Value: One wave and the long train stops.
+  - Key: mem_flag.hint
+    Value: Keep returning the village's things
+  - Key: mem_king
+    Value: The chess king
+  - Key: mem_king.text
+    Value: Polished until you could see your face in it.
+  - Key: mem_king.hint
+    Value: Keep returning the village's things
+  - Key: mem_drum
+    Value: The drumsticks
+  - Key: mem_drum.text
+    Value: Boom! Everyone knew the festival had begun.
+  - Key: mem_drum.hint
+    Value: Keep returning the village's things
+  - Key: mem_ch1
+    Value: The first letter
+  - Key: mem_ch1.text
+    Value: One paw print on it, every word still clear.
+  - Key: mem_ch1.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch2
+    Value: The skipped nap
+  - Key: mem_ch2.text
+    Value: Three marbles in my pocket and one small fib.
+  - Key: mem_ch2.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch3
+    Value: The racing onions
+  - Key: mem_ch3.text
+    Value: The onions were fresh. I wasn't.
+  - Key: mem_ch3.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch4
+    Value: Porridge to the station
+  - Key: mem_ch4.text
+    Value: Porridge in my hands, dogs at my heels.
+  - Key: mem_ch4.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch5
+    Value: Three out of ten
+  - Key: mem_ch5.text
+    Value: Once I told Mom the truth, I felt so light.
+  - Key: mem_ch5.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch6
+    Value: The blackout
+  - Key: mem_ch6.text
+    Value: Seven oil lamps and everyone came out to tell stories.
+  - Key: mem_ch6.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch7
+    Value: Dad's radio
+  - Key: mem_ch7.text
+    Value: Two taps on the side and it talks again.
+  - Key: mem_ch7.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch8
+    Value: A fish for Dad
+  - Key: mem_ch8.text
+    Value: Mom kept the best piece. Nobody touches it.
+  - Key: mem_ch8.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch9
+    Value: "The feast at Granny T\xE1m's"
+  - Key: mem_ch9.text
+    Value: Eight trays, three dogs, one very sweaty boy.
+  - Key: mem_ch9.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_ch10
+    Value: Our family
+  - Key: mem_ch10.text
+    Value: Taken the very night Dad came home.
+  - Key: mem_ch10.hint
+    Value: Continue Waiting for Dad, start at Mom's eatery
+  - Key: mem_dog_leader
+    Value: The spiked collar
+  - Key: mem_dog_leader.text
+    Value: With its collar back, the leader walks tall.
+  - Key: mem_dog_leader.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_dog_listener
+    Value: The lost puppies
+  - Key: mem_dog_listener.text
+    Value: It heard a cry no one else could hear.
+  - Key: mem_dog_listener.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_dog_tracker
+    Value: Shoes on the porch
+  - Key: mem_dog_tracker.text
+    Value: The old house is empty, the shoes still wait.
+  - Key: mem_dog_tracker.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_dog_alarm
+    Value: The hen thief
+  - Key: mem_dog_alarm.text
+    Value: Standing tall, innocent face, feathers on its lips.
+  - Key: mem_dog_alarm.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_dog_sleeper
+    Value: Awake every night
+  - Key: mem_dog_sleeper.text
+    Value: It sleeps by day because it guards the crossing by night.
+  - Key: mem_dog_sleeper.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_dog_patrol
+    Value: Round the village
+  - Key: mem_dog_patrol.text
+    Value: "Where Mr. B\u1EA3y's lamp goes, the dogs fall quiet."
+  - Key: mem_dog_patrol.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_dog_clever
+    Value: The trap at Mom's
+  - Key: mem_dog_clever.text
+    Value: Three days of missing cakes. The culprit has a tail.
+  - Key: mem_dog_clever.hint
+    Value: "After the story, hear each dog's tale in Mr. B\u1EA3y's yard"
+  - Key: mem_job_tyre
+    Value: The old tyre
+  - Key: mem_job_tyre.text
+    Value: Who needs a bike when you have a tyre?
+  - Key: mem_job_tyre.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_cricket
+    Value: Cricket in a matchbox
+  - Key: mem_job_cricket.text
+    Value: I still remember its song at night.
+  - Key: mem_job_cricket.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_candy
+    Value: Pulled candy
+  - Key: mem_job_candy.text
+    Value: Paid for with cans and feathers.
+  - Key: mem_job_candy.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_shuttle
+    Value: Shuttlecock on the roof
+  - Key: mem_job_shuttle.text
+    Value: That roof holds more toys than a shop.
+  - Key: mem_job_shuttle.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_worm
+    Value: A can of worms
+  - Key: mem_job_worm.text
+    Value: The softer the soil, the better.
+  - Key: mem_job_worm.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_water
+    Value: Water from the well
+  - Key: mem_job_water.text
+    Value: Slow and full beats fast and empty.
+  - Key: mem_job_water.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_calf
+    Value: The calf's bell
+  - Key: mem_job_calf.text
+    Value: One clonk tells you where it is.
+  - Key: mem_job_calf.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_school
+    Value: Walk to school
+  - Key: mem_job_school.text
+    Value: Walk a little slower and the road lasts longer.
+  - Key: mem_job_school.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_birds
+    Value: The scarecrow
+  - Key: mem_job_birds.text
+    Value: All day in the sun and still smiling.
+  - Key: mem_job_birds.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_race
+    Value: First in the village
+  - Key: mem_job_race.text
+    Value: Made from a milk tin, worth more than gold.
+  - Key: mem_job_race.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_job_fish
+    Value: Fishing contest
+  - Key: mem_job_fish.text
+    Value: "Uncle T\u01B0 lost and laughed the loudest."
+  - Key: mem_job_fish.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_fest_market
+    Value: The New Year market
+  - Key: mem_fest_market.text
+    Value: We sold everything and Mom bought a rice cake.
+  - Key: mem_fest_market.hint
+    Value: "On the board in the days before T\u1EBFt"
+  - Key: mem_fest_movie
+    Value: The outdoor movie
+  - Key: mem_fest_movie.text
+    Value: A slipper saves your seat, one screen for everyone.
+  - Key: mem_fest_movie.hint
+    Value: Look for this job on the board under the banyan
+  - Key: mem_fish_ro
+    Value: Climbing perch
+  - Key: mem_fish_ro.text
+    Value: Those fins will prick you.
+  - Key: mem_fish_ro.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_diec
+    Value: Crucian carp
+  - Key: mem_fish_diec.text
+    Value: Braised with ginger, you smell it from the lane.
+  - Key: mem_fish_diec.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_longtong
+    Value: Rasbora
+  - Key: mem_fish_longtong.text
+    Value: Tiny and quick as lightning.
+  - Key: mem_fish_longtong.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_chach
+    Value: Loach
+  - Key: mem_fish_chach.text
+    Value: However you hold it, it slips.
+  - Key: mem_fish_chach.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_chep
+    Value: Carp
+  - Key: mem_fish_chep.text
+    Value: They say it leaps the gate and becomes a dragon.
+  - Key: mem_fish_chep.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_loc
+    Value: Snakehead
+  - Key: mem_fish_loc.text
+    Value: Best grilled in burning straw.
+  - Key: mem_fish_loc.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_tre
+    Value: Catfish
+  - Key: mem_fish_tre.text
+    Value: The finest whiskers in the river.
+  - Key: mem_fish_tre.hint
+    Value: Fish at the east dock
+  - Key: mem_fish_chepvang
+    Value: Golden carp
+  - Key: mem_fish_chepvang.text
+    Value: Look, let go and make a wish.
+  - Key: mem_fish_chepvang.hint
+    Value: Rare, super bait helps
+  - Key: mem_fish_co
+    Value: Paradise fish
+  - Key: mem_fish_co.text
+    Value: Fins like festival flags.
+  - Key: mem_fish_co.hint
+    Value: Rare, daytime only
+  - Key: mem_fish_luon
+    Value: Night eel
+  - Key: mem_fish_luon.text
+    Value: Only peeks out after dark.
+  - Key: mem_fish_luon.hint
+    Value: Rare, evenings only
+  - Key: mem_tat_lon
+    Value: Falling cans
+  - Key: mem_tat_lon.text
+    Value: One clatter and the whole yard cheers.
+  - Key: mem_tat_lon.hint
+    Value: Get two stars in this game
+  - Key: mem_o_an_quan
+    Value: Mandarin squares
+  - Key: mem_o_an_quan.text
+    Value: Drawn with brick, played with pebbles.
+  - Key: mem_o_an_quan.hint
+    Value: Get two stars in this game
+  - Key: mem_tha_dieu
+    Value: Kite string
+  - Key: mem_tha_dieu.text
+    Value: All the string let out and still wanting more.
+  - Key: mem_tha_dieu.hint
+    Value: Get two stars in this game
+  - Key: mem_nhay_day
+    Value: The jump rope
+  - Key: mem_nhay_day.text
+    Value: Braided from banana fibre, tougher than it looks.
+  - Key: mem_nhay_day.hint
+    Value: Get two stars in this game
+  - Key: mem_da_bong
+    Value: Golden ball
+  - Key: mem_da_bong.text
+    Value: The medal is a flattened bottle cap.
+  - Key: mem_da_bong.hint
+    Value: Get two stars in this game
+  - Key: mem_kem
+    Value: Five hundred ice cream
+  - Key: mem_kem.text
+    Value: Eaten as slowly as possible.
+  - Key: mem_kem.hint
+    Value: Wander the village and it will happen
+  - Key: mem_ga
+    Value: A hen's feather
+  - Key: mem_ga.text
+    Value: Four hens caught, feathers everywhere.
+  - Key: mem_ga.hint
+    Value: Wander the village and it will happen
+  - Key: mem_mua
+    Value: Saving the rice
+  - Key: mem_mua.text
+    Value: First raindrop and everyone runs out.
+  - Key: mem_mua.hint
+    Value: Wander the village and it will happen
+  - Key: mem_dieu
+    Value: The runaway kite
+  - Key: mem_dieu.text
+    Value: Nobody knows whose it was, but how it flew.
+  - Key: mem_dieu.hint
+    Value: Wander the village and it will happen
+  - Key: mem_tau
+    Value: Waving at the train
+  - Key: mem_tau.text
+    Value: A stranger waved back and made my day.
+  - Key: mem_tau.hint
+    Value: Wander the village and it will happen
+  - Key: mem_deliver
+    Value: The lunch box
+  - Key: mem_deliver.text
+    Value: From Mom's kitchen to the far end, still hot.
+  - Key: mem_deliver.hint
+    Value: Deliver one order for Mom's eatery
+  - Key: mem_serve
+    Value: The coin jar
+  - Key: mem_serve.text
+    Value: Saving up for Dad's present.
+  - Key: mem_serve.hint
+    Value: Wait tables for one round
+  - Key: mem_secret
+    Value: Seven days a week
+  - Key: mem_secret.text
+    Value: Seven dogs, one waiting at the gate each day.
+  - Key: mem_secret.hint
+    Value: Befriend the villagers and hear all six tales
+  - Key: q.ch1.title
+    Value: The first letter
+  - Key: q.ch1.note
+    Value: The tracker dog ran off with Dad's letter
+  - Key: letter.ch1
+    Value: "Dear both of you,\n\nI arrived safely. The building site is lively, and
+      the canteen food is far saltier than Mom's.\n\nT\xED, help your mother, and
+      please don't kick your ball into Mr. B\u1EA3y's yard again.\n\nDad"
+  - Key: q.ch1.1
+    Value: "T\xED! The postman came by. There's a letter from Dad!"
+  - Key: q.ch1.2
+    Value: From Dad? Where is it, Mom?
+  - Key: q.ch1.3
+    Value: "I put it on the table and Mr. B\u1EA3y's dog with the saddlebag ran off
+      with it. Follow its paw prints!"
+  - Key: q.ch1.4
+    Value: See Mom at the eatery
+  - Key: q.ch1.5
+    Value: Follow the paw prints
+  - Key: q.ch1.6
+    Value: Get the letter back
+  - Key: q.ch1.7
+    Value: Here it is! A little drooly, though...
+  - Key: q.ch1.8
+    Value: Never mind, Dad's writing is still clear. Let's read it.
+  - Key: q.ch1.9
+    Value: Bring the letter to Mom
+  - Key: q.ch2.title
+    Value: Skipping nap time
+  - Key: q.ch2.note
+    Value: Sneak out to play and be back before Mom wakes up
+  - Key: letter.ch2
+    Value: "Dear T\xED,\n\nWhen I was your age I skipped my nap every single day.
+      Don't tell your mother I said so.\n\nAnd wash your feet before you get into
+      bed.\n\nDad"
+  - Key: q.ch2.1
+    Value: It's so hot, lie down for a while. And no sneaking out to play!
+  - Key: q.ch2.2
+    Value: "Yes, Mom... But T\xE8o is waiting at the pitch. I'll wait till she nods
+      off."
+  - Key: q.ch2.3
+    Value: See Mom at the eatery
+  - Key: q.ch2.4
+    Value: Tiptoe out without waking Mom
+  - Key: q.ch2.5
+    Value: Nice shots! Hey, it's late, your mom will wake up!
+  - Key: q.ch2.6
+    Value: "Play football with T\xE8o"
+  - Key: q.ch2.7
+    Value: Run back before Mom wakes up
+  - Key: q.ch2.8
+    Value: What a good boy, fast asleep... Wait, why is your shirt soaked?
+  - Key: q.ch2.9
+    Value: Um... I dreamed I was playing football!
+  - Key: q.ch2.10
+    Value: Tiptoe back to bed
+  - Key: q.ch3.title
+    Value: Out of onions
+  - Key: q.ch3.note
+    Value: Customers are waiting, race to the market
+  - Key: letter.ch3
+    Value: "Dear T\xED,\n\nYour mother wrote that you ran to the market like the
+      wind. I read it aloud and everyone laughed.\n\nEvery night I save one candy
+      for you. When the box is full, I'll come home.\n\nDad"
+  - Key: q.ch3.1
+    Value: Customers are waiting and I'm out of onions! Run to the market for a bunch,
+      quickly!
+  - Key: q.ch3.2
+    Value: Leave it to me! I'll be back in a flash.
+  - Key: q.ch3.3
+    Value: See Mom at the eatery
+  - Key: q.ch3.4
+    Value: Get onions at the market
+  - Key: q.ch3.5
+    Value: "Just in time! Ph\u1EDF isn't ph\u1EDF without onions."
+  - Key: q.ch3.6
+    Value: Sit and catch your breath, I'll fix you a bowl.
+  - Key: q.ch3.7
+    Value: Bring the onions back, they're waiting
+  - Key: q.ch4.title
+    Value: Porridge for the station master
+  - Key: q.ch4.note
+    Value: Deliver before the train comes, mind the dogs
+  - Key: letter.ch4
+    Value: "Dear T\xED,\n\nLast night the supply train stopped at a little station
+      and for a moment I thought it was ours.\n\nDoes the station master still wear
+      his red cap? The candy box is half full now.\n\nDad"
+  - Key: q.ch4.1
+    Value: The station master worked all night without eating. Take him this fish
+      porridge before the train comes.
+  - Key: q.ch4.2
+    Value: "It smells so good that Mr. B\u1EA3y's dogs will come begging!"
+  - Key: q.ch4.3
+    Value: See Mom at the eatery
+  - Key: q.ch4.4
+    Value: Oh, it's still steaming! Your mother is so kind.
+  - Key: q.ch4.5
+    Value: Your dad always takes the five o'clock. When he comes, I'll blow the whistle
+      for the whole village!
+  - Key: q.ch4.6
+    Value: Get the porridge to the station while it's hot
+  - Key: q.ch5.title
+    Value: The bad test
+  - Key: q.ch5.note
+    Value: Hide it, or tell Mom the truth?
+  - Key: letter.ch5
+    Value: "Dear T\xED,\n\nMom told me about the three. I'm not angry, I'm glad you
+      told the truth.\n\nI once got a two and never dared to say so. I still remember
+      it.\n\nDad"
+  - Key: q.ch5.1
+    Value: "Here is your test, T\xED. Three out of ten. Have your mother sign it
+      tonight."
+  - Key: q.ch5.2
+    Value: Three... Mom will be so upset! Maybe I'll hide it in the haystack?
+  - Key: q.ch5.3
+    Value: See the teacher at school
+  - Key: q.ch5.4
+    Value: It's hidden... so why do I feel so bad?
+  - Key: q.ch5.5
+    Value: No. I'll take it home and tell Mom the truth.
+  - Key: q.ch5.6
+    Value: Hide it in the haystack, don't get seen
+  - Key: q.ch5.7
+    Value: Mom... I got three out of ten.
+  - Key: q.ch5.8
+    Value: You told me the truth, and that makes me happy. We'll study together tonight.
+  - Key: q.ch5.9
+    Value: Take the test home and tell Mom
+  - Key: q.ch6.title
+    Value: The blackout
+  - Key: q.ch6.note
+    Value: Bring oil lamps to seven homes before dark
+  - Key: letter.ch6
+    Value: "Dear both of you,\n\nThe power goes out here too. We sit around the lamp
+      and talk about home.\n\nI told them how T\xED lit up the whole lane. Now they
+      all want to visit.\n\nDad"
+  - Key: q.ch6.1
+    Value: The power is out! I have some oil lamps, take them to the houses on the
+      north side.
+  - Key: q.ch6.2
+    Value: Seven houses! I'm off before it gets dark.
+  - Key: q.ch6.3
+    Value: See Mom at the eatery
+  - Key: q.ch6.4
+    Value: Leave a lamp at seven homes
+  - Key: q.ch6.5
+    Value: Look, the whole lane is glowing! Everyone is out telling stories.
+  - Key: q.ch6.6
+    Value: Blackouts are fun, aren't they, Mom?
+  - Key: q.ch6.7
+    Value: Go back to Mom
+  - Key: q.ch7.title
+    Value: The silent radio
+  - Key: q.ch7.note
+    Value: Find three batteries around the village
+  - Key: letter.ch7
+    Value: "Dear T\xED,\n\nTap that radio twice on the side and it works. Never three
+      times, it gets offended.\n\nI listen at seven every night, so we all hear the
+      same news together.\n\nDad"
+  - Key: q.ch7.1
+    Value: Dad's radio is dead. I want the weather news, to know if the trains are
+      on time.
+  - Key: q.ch7.2
+    Value: I'll find some batteries. There must be some around!
+  - Key: q.ch7.3
+    Value: See Mom at the eatery
+  - Key: q.ch7.4
+    Value: Find three batteries
+  - Key: q.ch7.5
+    Value: Crackle... It works! The trains are running on time.
+  - Key: q.ch7.6
+    Value: Maybe Dad is listening right now too.
+  - Key: q.ch7.7
+    Value: Take the batteries to Mom
+  - Key: q.ch8.title
+    Value: A fish for dinner
+  - Key: q.ch8.note
+    Value: Catch one big fish
+  - Key: letter.ch8
+    Value: 'Dear both of you,
+
+
+      I dreamed about Mom''s braised fish and woke
+      up hungry all day.
+
+
+      The work is almost done. The candy box needs only
+      a few more.
+
+
+      Dad'
+  - Key: q.ch8.1
+    Value: Your dad loves braised fish. Catch me a really big one and I'll cook it
+      for him.
+  - Key: q.ch8.2
+    Value: Big ones put up a fight. I can do it!
+  - Key: q.ch8.3
+    Value: See Mom at the eatery
+  - Key: q.ch8.4
+    Value: It's as big as your leg! The middle piece is Dad's, nobody touches it.
+  - Key: q.ch8.5
+    Value: Not even me, Mom?
+  - Key: q.ch8.6
+    Value: Catch a big fish for Mom
+  - Key: q.ch9.title
+    Value: "Granny T\xE1m's feast"
+  - Key: q.ch9.note
+    Value: Carry eight trays past the waiting dogs
+  - Key: letter.ch9
+    Value: 'Dear both of you,
+
+
+      I''m done here! I''ll be home tomorrow on the
+      five o''clock train.
+
+
+      Don''t cook too much. Braised fish and the three
+      of us is all I need.
+
+
+      Dad'
+  - Key: q.ch9.1
+    Value: We have a family feast today and nobody to serve. Help me carry eight
+      trays!
+  - Key: q.ch9.2
+    Value: Mind those three dogs waiting over there. Be quick!
+  - Key: q.ch9.3
+    Value: "Help Granny T\xE1m at the communal house"
+  - Key: q.ch9.4
+    Value: Carry the trays from the kitchen
+  - Key: q.ch9.5
+    Value: All eight! Your dad would be so proud.
+  - Key: q.ch9.6
+    Value: When he comes home, bring him over to pay respects.
+  - Key: q.ch9.7
+    Value: "Tell Granny T\xE1m"
+  - Key: q.ch10.title
+    Value: The five o'clock train
+  - Key: q.ch10.note
+    Value: Dad is coming home! Run to the station
+  - Key: q.ch10.1
+    Value: It's almost five! Run ahead and meet Dad, I'll close up and follow!
+  - Key: q.ch10.2
+    Value: Everybody! My dad is coming home!
+  - Key: q.ch10.3
+    Value: See Mom at the eatery
+  - Key: q.ch10.4
+    Value: "T\xED! You've grown so much I hardly knew you!"
+  - Key: q.ch10.5
+    Value: Dad! I missed you so much!
+  - Key: q.ch10.6
+    Value: Here, the box is full. And where did these seven dogs come from? Come
+      on, let's all go home!
+  - Key: q.ch10.7
+    Value: Run to the station to meet Dad
+  - Key: q.dog_leader.title
+    Value: The spiked collar
+  - Key: q.dog_leader.note
+    Value: The leader lost its collar by the lotus pond
+  - Key: q.dog_leader.1
+    Value: The leader has been so gloomy. It lost its spiked collar, the one its
+      first owner left behind.
+  - Key: q.dog_leader.2
+    Value: I'll find it! Where did it fall?
+  - Key: q.dog_leader.3
+    Value: It went to drink at the lotus pond. Mind the geese there, they're fiercer
+      than dogs!
+  - Key: q.dog_leader.4
+    Value: "Ask Mr. B\u1EA3y about the leader"
+  - Key: q.dog_leader.5
+    Value: Find the collar by the lotus pond
+  - Key: q.dog_leader.6
+    Value: That's the one! Look at that tail go.
+  - Key: q.dog_leader.7
+    Value: From now on, just call and it will follow you.
+  - Key: q.dog_leader.8
+    Value: Take the collar back to the leader
+  - Key: q.dog_listener.title
+    Value: A cry in the night
+  - Key: q.dog_listener.note
+    Value: The big-eared dog hears lost puppies
+  - Key: q.dog_listener.1
+    Value: Every night the big-eared one listens and whimpers. I'm old, I can't hear
+      a thing.
+  - Key: q.dog_listener.2
+    Value: Shh... I think I hear puppies crying!
+  - Key: q.dog_listener.3
+    Value: "Ask Mr. B\u1EA3y about the big-eared one"
+  - Key: q.dog_listener.4
+    Value: Listen and find three puppies
+  - Key: q.dog_listener.5
+    Value: Oh my, three tiny ones! They're shivering.
+  - Key: q.dog_listener.6
+    Value: Look, it's keeping them warm. It was once left in a paper box just like
+      them.
+  - Key: q.dog_listener.7
+    Value: "Carry the puppies to Mr. B\u1EA3y"
+  - Key: q.dog_tracker.title
+    Value: The old house
+  - Key: q.dog_tracker.note
+    Value: Follow the tracker to its first home
+  - Key: q.dog_tracker.1
+    Value: Every few days the tracker disappears for half a day. I can't keep up.
+  - Key: q.dog_tracker.2
+    Value: I'll follow it and see.
+  - Key: q.dog_tracker.3
+    Value: "Ask Mr. B\u1EA3y about the tracker"
+  - Key: q.dog_tracker.4
+    Value: Follow the tracker
+  - Key: q.dog_tracker.5
+    Value: Look at the porch of the old house
+  - Key: q.dog_tracker.6
+    Value: The house has been locked for years. Only a pair of shoes and a hook for
+      a mail bag.
+  - Key: q.dog_tracker.7
+    Value: So this is where you come to wait for your owner?
+  - Key: q.dog_tracker.8
+    Value: The old postman's shoes. He moved to the city, where they don't allow
+      dogs.
+  - Key: q.dog_tracker.9
+    Value: It wears that bag to remember him. We'll put his shoes by its bed.
+  - Key: q.dog_tracker.10
+    Value: "Take the shoes to Mr. B\u1EA3y"
+  - Key: q.dog_alarm.title
+    Value: The hen thief
+  - Key: q.dog_alarm.note
+    Value: Guard the hen house with the bell dog
+  - Key: q.dog_alarm.1
+    Value: People complain that the bell dog barks all night. Meanwhile the hens
+      keep vanishing.
+  - Key: q.dog_alarm.2
+    Value: Maybe it barks because of a thief? I'll keep watch tonight!
+  - Key: q.dog_alarm.3
+    Value: "Ask Mr. B\u1EA3y about the bell dog"
+  - Key: q.dog_alarm.4
+    Value: Guard the hens, chase the thief away
+  - Key: q.dog_alarm.5
+    Value: It was a weasel! The bell dog was barking to warn us!
+  - Key: q.dog_alarm.6
+    Value: And everyone blamed it all this time. Come here, you've earned a bone!
+  - Key: q.dog_alarm.7
+    Value: "Tell Mr. B\u1EA3y"
+  - Key: q.dog_sleeper.title
+    Value: Where it goes at night
+  - Key: q.dog_sleeper.note
+    Value: Quietly follow the sleepy one
+  - Key: q.dog_sleeper.1
+    Value: It sleeps from morning till evening. Yet every night its bed is empty!
+  - Key: q.dog_sleeper.2
+    Value: How strange. I'll follow it tonight, very quietly.
+  - Key: q.dog_sleeper.3
+    Value: "Ask Mr. B\u1EA3y about the sleepy one"
+  - Key: q.dog_sleeper.4
+    Value: Follow the sleepy one, not too close
+  - Key: q.dog_sleeper.5
+    Value: Shh... Every night it lies here guarding the crossing.
+  - Key: q.dog_sleeper.6
+    Value: If someone comes along when a train is due, it barks. Three years without
+      an accident, thanks to it.
+  - Key: q.dog_sleeper.7
+    Value: Ask the station master
+  - Key: q.dog_sleeper.8
+    Value: So that's it! And I kept calling it lazy...
+  - Key: q.dog_sleeper.9
+    Value: From tomorrow, nobody wakes it up in the daytime!
+  - Key: q.dog_sleeper.10
+    Value: "Go back and tell Mr. B\u1EA3y"
+  - Key: q.dog_patrol.title
+    Value: Round the village
+  - Key: q.dog_patrol.note
+    Value: "Go on patrol with Mr. B\u1EA3y"
+  - Key: q.dog_patrol.1
+    Value: Three rounds in the morning, three at night, never misses one. Care to
+      walk a round with us?
+  - Key: q.dog_patrol.2
+    Value: Of course! Let's go.
+  - Key: q.dog_patrol.3
+    Value: "Ask Mr. B\u1EA3y about the patrol dog"
+  - Key: q.dog_patrol.4
+    Value: "Walk with Mr. B\u1EA3y"
+  - Key: q.dog_patrol.5
+    Value: When I worked the railway I walked like this every night. I was all alone
+      then.
+  - Key: q.dog_patrol.6
+    Value: Now I have it, and you. Much better.
+  - Key: q.dog_patrol.7
+    Value: "Talk to Mr. B\u1EA3y"
+  - Key: q.dog_clever.title
+    Value: The trap at Mom's
+  - Key: q.dog_clever.note
+    Value: Who has been stealing cakes?
+  - Key: q.dog_clever.1
+    Value: Cakes have vanished three days in a row. And every morning the dog with
+      headphones is sitting right there!
+  - Key: q.dog_clever.2
+    Value: The smartest dog, a thief? A trap will tell us.
+  - Key: q.dog_clever.3
+    Value: Ask Mom about the missing cakes
+  - Key: q.dog_clever.4
+    Value: Set three traps around the eatery
+  - Key: q.dog_clever.5
+    Value: Hide and wait for the thief
+  - Key: q.dog_clever.6
+    Value: There it is! Catch it!
+  - Key: q.dog_clever.7
+    Value: "So it was B\u1EDDm's calf! And I blamed the poor dog."
+  - Key: q.dog_clever.8
+    Value: It guarded our cakes three nights in a row, Mom!
+  - Key: q.dog_clever.9
+    Value: Bring the culprit to Mom
+  - Key: q.job_tyre.title
+    Value: Tyre race
+  - Key: q.job_tyre.note
+    Value: Roll a tyre round the south side, mind the potholes
+  - Key: q.job_tyre.1
+    Value: "B\u1EDDm and I found three old tyres. Race you?"
+  - Key: q.job_tyre.2
+    Value: The road is full of potholes, step in one and you slow down!
+  - Key: q.job_tyre.3
+    Value: "See T\xE8o at the pitch"
+  - Key: q.job_tyre.4
+    Value: Wow, you really can roll that thing!
+  - Key: q.job_tyre.5
+    Value: "Beat T\xE8o and B\u1EDDm to the finish"
+  - Key: q.job_cricket.title
+    Value: Cricket fight
+  - Key: q.job_cricket.note
+    Value: "Catch crickets at dusk, then challenge B\u1EDDm"
+  - Key: q.job_cricket.1
+    Value: My cricket is the champion. Bring me a worthy opponent, if you can find
+      one!
+  - Key: q.job_cricket.2
+    Value: Tiptoe when you hunt crickets. Run and they vanish.
+  - Key: q.job_cricket.3
+    Value: "See B\u1EDDm at the buffalo stable"
+  - Key: q.job_cricket.4
+    Value: Tiptoe and catch three crickets
+  - Key: q.job_cricket.5
+    Value: I lost... Your cricket is tough! Here, keep it in this matchbox.
+  - Key: q.job_cricket.6
+    Value: 'Cricket duel: poke fast!'
+  - Key: q.job_candy.title
+    Value: Pulled candy
+  - Key: q.job_candy.note
+    Value: Trade cans and feathers for candy
+  - Key: q.job_candy.1
+    Value: "T\xED, the toy seller has pulled candy! But I'm out of money..."
+  - Key: q.job_candy.2
+    Value: He trades it for cans and feathers. I'll go and find some!
+  - Key: q.job_candy.3
+    Value: See little Na
+  - Key: q.job_candy.4
+    Value: Collect cans and feathers
+  - Key: q.job_candy.5
+    Value: What a haul! Here, an extra long one for you.
+  - Key: q.job_candy.6
+    Value: Trade for candy
+  - Key: q.job_candy.7
+    Value: "So sweet it sticks to my teeth! You have half, T\xED."
+  - Key: q.job_candy.8
+    Value: Take the candy to Na
+  - Key: q.job_shuttle.title
+    Value: Shuttlecocks on the roof
+  - Key: q.job_shuttle.note
+    Value: Knock them down with your slippers
+  - Key: q.job_shuttle.1
+    Value: We were playing at the communal house and all three shuttlecocks are on
+      the roof! You're good with slippers, help me out.
+  - Key: q.job_shuttle.2
+    Value: "See T\xE8o at the pitch"
+  - Key: q.job_shuttle.3
+    Value: Hit the three shuttlecocks on the roof
+  - Key: q.job_shuttle.4
+    Value: All three! There must be a dozen slippers up there too.
+  - Key: q.job_shuttle.5
+    Value: "Take them back to T\xE8o"
+  - Key: q.job_worm.title
+    Value: Digging for worms
+  - Key: q.job_worm.note
+    Value: Dig the damp spots and earn a bait pack
+  - Key: q.job_worm.1
+    Value: I'm out of bait! Dig me some worms, look for the damp soil.
+  - Key: q.job_worm.2
+    Value: Stand still while you dig or they'll burrow away.
+  - Key: q.job_worm.3
+    Value: "See Uncle T\u01B0 at the dock"
+  - Key: q.job_worm.4
+    Value: Stand still on damp soil to dig
+  - Key: q.job_worm.5
+    Value: A whole can! Here, take a pack of good bait.
+  - Key: q.job_worm.6
+    Value: "Take the worms to Uncle T\u01B0"
+  - Key: q.job_water.title
+    Value: Water from the well
+  - Key: q.job_water.note
+    Value: Bring Granny water, run and it spills
+  - Key: q.job_water.1
+    Value: My back hurts. Would you carry two loads of water from the village well?
+  - Key: q.job_water.2
+    Value: Take it slow. If you run, it all splashes out.
+  - Key: q.job_water.3
+    Value: "See Granny T\xE1m"
+  - Key: q.job_water.4
+    Value: Fetch water at the well
+  - Key: q.job_water.5
+    Value: Full to the brim! One more, dear.
+  - Key: q.job_water.6
+    Value: Carry it to Granny, slowly
+  - Key: q.job_water.7
+    Value: One more load
+  - Key: q.job_water.8
+    Value: Thank you! That will last me all week.
+  - Key: q.job_water.9
+    Value: Carry it to Granny, slowly
+  - Key: q.job_calf.title
+    Value: The lost calf
+  - Key: q.job_calf.note
+    Value: Follow the sound of its bell
+  - Key: q.job_calf.1
+    Value: My calf has wandered off! It wears a wooden bell. Listen for the clonk.
+  - Key: q.job_calf.2
+    Value: "See B\u1EDDm at the buffalo stable"
+  - Key: q.job_calf.3
+    Value: Listen for the bell and find the calf
+  - Key: q.job_calf.4
+    Value: Lead the calf home
+  - Key: q.job_calf.5
+    Value: There you are! Thank you, let me play you a tune.
+  - Key: q.job_calf.6
+    Value: "Return the calf to B\u1EDDm"
+  - Key: q.job_school.title
+    Value: Walk Na to school
+  - Key: q.job_school.note
+    Value: Wait for her and keep her safe
+  - Key: q.job_school.1
+    Value: Will you walk me to school? There are geese on the way and I'm scared.
+  - Key: q.job_school.2
+    Value: I'm here. Stay right behind me.
+  - Key: q.job_school.3
+    Value: See little Na
+  - Key: q.job_school.4
+    Value: Take Na to school
+  - Key: q.job_school.5
+    Value: "Na, right on time! Thank you, T\xED."
+  - Key: q.job_school.6
+    Value: And how about your homework?
+  - Key: q.job_school.7
+    Value: Greet the teacher
+  - Key: q.job_birds.title
+    Value: Shoo the sparrows
+  - Key: q.job_birds.note
+    Value: Guard the drying rice for 60 seconds
+  - Key: q.job_birds.1
+    Value: My rice is drying on the south side and the sparrows are robbing me. Guard
+      it for a while!
+  - Key: q.job_birds.2
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.job_birds.3
+    Value: Keep the sparrows off the rice
+  - Key: q.job_birds.4
+    Value: Not a grain missing! You're better than my scarecrow.
+  - Key: q.job_birds.5
+    Value: "Tell Old N\u0103m"
+  - Key: q.job_race.title
+    Value: Race round the village
+  - Key: q.job_race.note
+    Value: Race the gang, find your own shortcuts
+  - Key: q.job_race.1
+    Value: Everyone's here! One lap round the village, first one back gets the cup.
+  - Key: q.job_race.2
+    Value: Shortcuts are fine as long as you pass every mark.
+  - Key: q.job_race.3
+    Value: "See T\xE8o at the pitch"
+  - Key: q.job_race.4
+    Value: Fastest in the village! The milk-tin cup is yours.
+  - Key: q.job_race.5
+    Value: Finish first
+  - Key: q.job_fish.title
+    Value: Fishing contest
+  - Key: q.job_fish.note
+    Value: Three minutes, most fish wins
+  - Key: q.job_fish.1
+    Value: Fancy a contest? Three minutes, most fish wins!
+  - Key: q.job_fish.2
+    Value: The clock starts when you cast.
+  - Key: q.job_fish.3
+    Value: "See Uncle T\u01B0 at the dock"
+  - Key: q.job_fish.4
+    Value: Fair and square! I should be calling you master.
+  - Key: q.job_fish.5
+    Value: "Out-fish Uncle T\u01B0"
+  - Key: q.fest_market.title
+    Value: The New Year market
+  - Key: q.fest_market.note
+    Value: Sell all of Mom's greens before noon
+  - Key: q.fest_market.1
+    Value: The New Year market is packed! Take my greens and sell them all before
+      noon.
+  - Key: q.fest_market.2
+    Value: See Mom at the eatery
+  - Key: q.fest_market.3
+    Value: Carry the greens to market
+  - Key: q.fest_market.4
+    Value: Bring greens to each customer
+  - Key: q.fest_market.5
+    Value: All sold? Well done! Here, a rice cake just for you.
+  - Key: q.fest_market.6
+    Value: Go and tell Mom
+  - Key: q.fest_movie.title
+    Value: The outdoor movie
+  - Key: q.fest_movie.note
+    Value: Save seats with slippers before the crowd
+  - Key: q.fest_movie.1
+    Value: The travelling cinema is here tonight! Run to the communal yard and save
+      five seats, a slipper on the mat will do.
+  - Key: q.fest_movie.2
+    Value: "Five seats! For Mom, T\xE8o, Na, B\u1EDDm and you."
+  - Key: q.fest_movie.3
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.fest_movie.4
+    Value: Save five seats with slippers
+  - Key: q.fest_movie.5
+    Value: Shh... it's starting!
+  - Key: q.fest_movie.6
+    Value: The whole village on one big mat, this is great!
+  - Key: q.fest_movie.7
+    Value: Sit down and watch
+  - Key: q.eat_serve.title
+    Value: Waiting tables
+  - Key: q.eat_serve.note
+    Value: 90 seconds of lunch rush
+  - Key: q.eat_serve.1
+    Value: Serve the right dishes
+  - Key: npc.me
+    Value: Mom
+  - Key: npc.bo
+    Value: Dad
+  - Key: npc.co_giao
+    Value: Teacher
+  - Key: npc.do_choi
+    Value: Toy seller
+  - Key: npc.ba_nuoc
+    Value: Tea granny
+  - Key: npc.khach
+    Value: Customer
+  - Key: act.talk
+    Value: Talk
+  - Key: act.hide
+    Value: Hide
+  - Key: act.crawl
+    Value: Crawl
+  - Key: act.board
+    Value: See jobs
+  - Key: act.shop
+    Value: Shop
+  - Key: act.eat
+    Value: Help Mom
+  - Key: act.tv
+    Value: 'Watch an ad:
+
+      {0} slippers, {1} bananas'
+  - Key: act.poke
+    Value: Poke!
+  - Key: act.dogstory
+    Value: Hear its story
+  - Key: act.dogcome
+    Value: Come along
+  - Key: act.dogstay
+    Value: Go home
+  - Key: act.tat_lon
+    Value: Can toss
+  - Key: act.o_an_quan
+    Value: Mandarin squares
+  - Key: act.tha_dieu
+    Value: Fly a kite
+  - Key: act.nhay_day
+    Value: Jump rope
+  - Key: act.da_bong
+    Value: Football
+  - Key: quest.run
+    Value: Got it! Run!
+  - Key: quest.need
+    Value: '{0} more {1} needed'
+  - Key: quest.slipper
+    Value: Out of slippers, here are two more!
+  - Key: quest.cancel
+    Value: Tap again to drop this job
+  - Key: quest.hours
+    Value: Come back after {0}:00
+  - Key: quest.tray
+    Value: One tray gone! Go back for another.
+  - Key: quest.duel
+    Value: Poke as fast as you can!
+  - Key: race.go
+    Value: GO!
+  - Key: quest.fail.late
+    Value: Too late! Try again.
+  - Key: quest.fail.cold
+    Value: It went cold! Fetch another one.
+  - Key: quest.fail.spill
+    Value: The water spilled! Walk slowly.
+  - Key: quest.fail.stolen
+    Value: The dogs ate it!
+  - Key: quest.fail.birds
+    Value: The birds ate all the rice!
+  - Key: quest.fail.weasel
+    Value: The weasel got the hens!
+  - Key: quest.fail.noise
+    Value: Too loud! Tiptoe this time.
+  - Key: quest.fail.seen
+    Value: You were seen! Try again.
+  - Key: quest.fail.lost
+    Value: You lost track! Stay closer.
+  - Key: quest.fail.race
+    Value: Beaten! Race again.
+  - Key: quest.fail.fish
+    Value: "Uncle T\u01B0 caught more! Try again."
+  - Key: quest.fail.game
+    Value: You lost! One more round.
+  - Key: quest.fail.serve
+    Value: Not enough customers! Try another round.
+  - Key: quest.fail.bitten
+    Value: You got bitten. Restart this step.
+  - Key: quest.fail.duel
+    Value: Your cricket ran off! Try again.
+  - Key: mission.help
+    Value: Do a job from the board to win trust ({0}/{1})
+  - Key: over.revived
+    Value: Back on your feet, run!
+  - Key: say.found1
+    Value: Oh no, you found me!
+  - Key: say.found2
+    Value: Hehe, well done!
+  - Key: say.found3
+    Value: How did you know?
+  - Key: say.scared
+    Value: I'm scared, chase it away!
+  - Key: say.wait
+    Value: Wait, too fast!
+  - Key: say.caught
+    Value: Hey, stop there!
+  - Key: say.hole
+    Value: Ouch, a pothole!
+  - Key: say.cry.cho_con
+    Value: Yip... yip...
+  - Key: say.cry.nghe
+    Value: Clonk... moo!
+  - Key: hide.seen
+    Value: It saw you, too late to hide!
+  - Key: feel.dodge
+    Value: Phew!
+  - Key: feel.escape
+    Value: Phew... got away!
+  - Key: hurt.ngong
+    Value: Pecked by a goose!
+  - Key: hurt.ga_choi
+    Value: Kicked by the rooster!
+  - Key: hurt.trau
+    Value: Butted head over heels by the buffalo!
+  - Key: hurt.ong
+    Value: Stung! Run to the water!
+  - Key: chaser.ngong
+    Value: the geese
+  - Key: chaser.ga_choi
+    Value: the fighting rooster
+  - Key: chaser.trau
+    Value: the buffalo
+  - Key: chaser.ong
+    Value: the bees
+  - Key: bag.Slipper
+    Value: slippers
+  - Key: bag.Banana
+    Value: bananas
+  - Key: bag.Fish
+    Value: small fish
+  - Key: bag.BigFish
+    Value: big fish
+  - Key: bag.HarvestedRice
+    Value: rice bundles
+  - Key: bag.HarvestedCabbage
+    Value: cabbages
+  - Key: bag.HarvestedPumpkin
+    Value: pumpkins
+  - Key: bag.SuperFishingBait
+    Value: bait packs
+  - Key: bag.Bone
+    Value: bones
+  - Key: bag.RattleDrum
+    Value: rattle drums
+  - Key: fish.nibble
+    Value: Just a nibble, wait!
+  - Key: fish.bite.now
+    Value: IT'S UNDER! PULL!
+  - Key: fish.pull
+    Value: Pull
+  - Key: fish.hold
+    Value: Hold
+  - Key: fish.stop
+    Value: Reel in
+  - Key: fish.tug.pull
+    Value: 'It''s tired: hold to reel in!'
+  - Key: fish.tug.let
+    Value: 'It''s fighting: let go!'
+  - Key: fish.haul
+    Value: Reeling in
+  - Key: fish.strain
+    Value: Line tension
+  - Key: fish.early
+    Value: Too early, it swam off!
+  - Key: fish.late
+    Value: Too slow, it let go!
+  - Key: fish.broke
+    Value: The line snapped! Let go when it fights.
+  - Key: fish.bait
+    Value: Bait
+  - Key: fish.bait.casts
+    Value: '{0} left'
+  - Key: fish.bait.on
+    Value: 'Super bait on: 5 casts, bites twice as fast'
+  - Key: fish.bait.none
+    Value: No bait left, buy some at the market
+  - Key: fish.bait.got
+    Value: You got a pack of super bait!
+  - Key: fish.bait.ad
+    Value: 'Watch an ad:
+
+      1 bait pack'
+  - Key: offer.rod
+    Value: With the super rod, big fish can't snap your line!
+  - Key: fish.ro
+    Value: Climbing perch
+  - Key: fish.diec
+    Value: Crucian carp
+  - Key: fish.longtong
+    Value: Rasbora
+  - Key: fish.chach
+    Value: Loach
+  - Key: fish.chep
+    Value: Carp
+  - Key: fish.loc
+    Value: Snakehead
+  - Key: fish.tre
+    Value: Catfish
+  - Key: fish.chepvang
+    Value: Golden carp
+  - Key: fish.co
+    Value: Paradise fish
+  - Key: fish.luon
+    Value: Night eel
+  - Key: shop.owned
+    Value: Owned
+  - Key: shop.enough
+    Value: One is all you need!
+  - Key: note.slipper
+    Value: A hit stuns the dog for a while.
+  - Key: note.banana
+    Value: Drop it behind you and dogs will slip.
+  - Key: note.bone
+    Value: Throw it and the dog stops to chew.
+  - Key: note.drum
+    Value: Throw it away and dogs follow the rattle.
+  - Key: note.bait
+    Value: Bites twice as fast, rare fish more often. 5 casts.
+  - Key: note.rod
+    Value: Tough line, lands any big fish.
+  - Key: note.seed
+    Value: Plant it on your farm and water it.
+  - Key: note.water
+    Value: One watering makes a crop grow.
+  - Key: note.crop
+    Value: Give it to Mom to cook, or sell it.
+  - Key: farm.ripe
+    Value: Everything is ripe, harvest time!
+  - Key: farm.ad
+    Value: 'Watch an ad:
+
+      ripen now'
+  - Key: ad.none
+    Value: No ad right now, try again later
+  - Key: ad.revive
+    Value: 'Watch an ad: get up'
+  - Key: ad.double
+    Value: 'Watch an ad: x2 coins'
+  - Key: ad.jobs
+    Value: 'Watch an ad: new jobs'
+  - Key: tv.gift
+    Value: Granny gave you {0} slippers and {1} bananas!
+  - Key: board.title
+    Value: JOB BOARD
+  - Key: board.count
+    Value: 'Jobs done: {0}'
+  - Key: board.busy
+    Value: Finish what you're doing first
+  - Key: board.take
+    Value: Take job
+  - Key: board.from
+    Value: From
+  - Key: done.title
+    Value: WELL DONE!
+  - Key: done.star1
+    Value: Finished
+  - Key: done.star2
+    Value: Never caught
+  - Key: done.star3
+    Value: In time
+  - Key: done.memory
+    Value: New memory
+  - Key: done.next
+    Value: Continue
+  - Key: gen.talk
+    Value: Go and see {0}
+  - Key: gen.back
+    Value: Go back to {0}
+  - Key: gen.pick
+    Value: Get {0}
+  - Key: gen.bring
+    Value: Take {0} to {1}
+  - Key: gen.return
+    Value: Bring {0} back to {1}
+  - Key: gen.give
+    Value: Bring {0} {1}
+  - Key: gen.trail
+    Value: Follow the tracks
+  - Key: gen.fetch.title
+    Value: Fetch it, please
+  - Key: gen.fetch.note
+    Value: Something fierce is guarding it
+  - Key: gen.fetch.say
+    Value: Please fetch {0}. Watch out for {1}!
+  - Key: gen.deliver.title
+    Value: Special delivery
+  - Key: gen.deliver.note
+    Value: Get across the village in time
+  - Key: gen.deliver.say
+    Value: Please take {0} to {1}, they're waiting!
+  - Key: gen.lost.title
+    Value: Lost and found
+  - Key: gen.lost.note
+    Value: There are strange tracks on the ground
+  - Key: gen.lost.say
+    Value: Something ran off with {0}. Look, tracks!
+  - Key: gen.catch.title
+    Value: Hens on the loose
+  - Key: gen.catch.note
+    Value: Catch every hen
+  - Key: gen.catch.say
+    Value: '{0} hens got out, please catch them!'
+  - Key: gen.catch.do
+    Value: Catch the hens
+  - Key: gen.fish.title
+    Value: Fish for the soup
+  - Key: gen.fish.note
+    Value: Catch enough fish
+  - Key: gen.fish.say
+    Value: We need {0} fish for the soup. Can you catch them?
+  - Key: gen.bigfish.say
+    Value: We have a special guest. Please catch one big fish!
+  - Key: gen.crop.title
+    Value: Fresh from the farm
+  - Key: gen.crop.note
+    Value: Deliver your harvest
+  - Key: gen.crop.say
+    Value: I need {0} {1}. Save some for me, will you?
+  - Key: gen.collect.title
+    Value: Pick them up
+  - Key: gen.collect.note
+    Value: The wind blew things everywhere
+  - Key: gen.collect.say
+    Value: The wind scattered {0} pieces of {1}. Please help!
+  - Key: gen.collect.do
+    Value: Pick up {0}
+  - Key: gen.hide.title
+    Value: Hide and seek
+  - Key: gen.hide.note
+    Value: Five friends are hiding around the village
+  - Key: gen.hide.do
+    Value: Find all five friends
+  - Key: gen.thanks.1
+    Value: Thank you so much!
+  - Key: gen.thanks.2
+    Value: Well done, you're a big help!
+  - Key: gen.thanks.3
+    Value: So fast! Here's a little treat money.
+  - Key: thing.non
+    Value: the leaf hat
+  - Key: thing.gio
+    Value: the vegetable basket
+  - Key: thing.cap
+    Value: the lunch box
+  - Key: thing.dai
+    Value: the radio
+  - Key: thing.sach
+    Value: the school bag
+  - Key: thing.xo
+    Value: the water buckets
+  - Key: thing.trong
+    Value: the rattle drum
+  - Key: thing.den
+    Value: the oil lamp
+  - Key: thing.banh
+    Value: the biscuit tin
+  - Key: thing.thu
+    Value: the letter
+  - Key: thing.ghe
+    Value: the wooden stool
+  - Key: thing.choi
+    Value: the straw broom
+  - Key: chapter.next
+    Value: 'Mom says: come by the eatery'
+  - Key: chapter.end.title
+    Value: DAD IS HOME!
+  - Key: chapter.end.text
+    Value: The five o'clock train brought Dad home. The whole village ran to the
+      station, seven dogs right behind them. That night the lights in Mom's eatery
+      stayed on till late.
+  - Key: photo.save
+    Value: Save photo
+  - Key: photo.saved
+    Value: Saved to your gallery
+  - Key: photo.saved.app
+    Value: Saved to the game folder
+  - Key: letter.close
+    Value: Fold the letter
+  - Key: dog.bye
+    Value: "It ran home to Mr. B\u1EA3y's yard"
+  - Key: dog.warn
+    Value: Woof! Something's coming!
+  - Key: dog.did.Leader
+    Value: The leader growled and scared it away!
+  - Key: dog.did.Patrol
+    Value: The patrol dog blocked the way, run!
+  - Key: dog.did.Sleeper
+    Value: The sleepy one jumped in to protect you!
+  - Key: dog.help.Leader
+    Value: 'The leader joins you: scares chasers away'
+  - Key: dog.help.Listener
+    Value: 'The big-eared one joins you: hears lost coins'
+  - Key: dog.help.Tracker
+    Value: 'The tracker joins you: leads the way'
+  - Key: dog.help.Alarm
+    Value: 'The bell dog joins you: warns of danger'
+  - Key: dog.help.Sleeper
+    Value: 'The sleepy one joins you: saves you once'
+  - Key: dog.help.Patrol
+    Value: 'The patrol dog joins you: blocks chasers'
+  - Key: dog.help.Clever
+    Value: 'The clever one joins you: fetches slippers'
+  - Key: book.title
+    Value: MEMORY BOOK
+  - Key: book.new
+    Value: Added to your memory book
+  - Key: book.intin
+    Value: Book is full, kept in the biscuit tin
+  - Key: book.missing
+    Value: Not found yet
+  - Key: book.page
+    Value: Glued {0}/{1}
+  - Key: book.tin
+    Value: 'In the biscuit tin: {0} waiting for a page'
+  - Key: book.tin.empty
+    Value: The biscuit tin is empty
+  - Key: book.offer.title
+    Value: NO PAGES LEFT!
+  - Key: book.offer
+    Value: Get another book for sixteen more memories?
+  - Key: book.offer.tin
+    Value: '{0} memories are waiting in the biscuit tin. Get another book for them?'
+  - Key: book.offer.or
+    Value: or
+  - Key: book.later
+    Value: Later
+  - Key: eat.title
+    Value: MOM'S EATERY
+  - Key: eat.stock
+    Value: 'Ingredients you brought: {0}'
+  - Key: eat.give
+    Value: Give Mom {0}
+  - Key: eat.give.none
+    Value: Nothing to cook in your bag
+  - Key: eat.deliver
+    Value: Deliver food
+  - Key: eat.deliver.note
+    Value: Bring hot food to a customer, beware of hungry dogs!
+  - Key: eat.serve
+    Value: Wait tables
+  - Key: eat.serve.note
+    Value: '90 seconds: right dish, right table'
+  - Key: eat.upgrade
+    Value: Upgrade the eatery
+  - Key: eat.note
+    Value: 'Bring rice, cabbage, pumpkin and fish: customers pay half as much again.'
+  - Key: eat.closed
+    Value: "Return T\xE8o's ball first, then help Mom"
+  - Key: eat.deliver.title
+    Value: Food delivery
+  - Key: eat.deliver.pick
+    Value: Pick up the food
+  - Key: eat.deliver.do
+    Value: Take {0} to {1}
+  - Key: eat.thanks.1
+    Value: Still hot! Thank you.
+  - Key: eat.thanks.2
+    Value: Smells wonderful, your mom is a great cook!
+  - Key: eat.thanks.3
+    Value: Did the dogs chase you? Well done!
+  - Key: eat.thanks.4
+    Value: Bring me another one tomorrow!
+  - Key: serve.start
+    Value: Take a dish and bring it to whoever ordered it!
+  - Key: serve.left
+    Value: The customer got tired of waiting!
+  - Key: serve.do
+    Value: Serve the customers
+  - Key: dish.chao_ca
+    Value: fish porridge
+  - Key: dish.com_rang
+    Value: cabbage fried rice
+  - Key: dish.canh_bi
+    Value: pumpkin soup
+  - Key: dish.che_bi
+    Value: sweet pumpkin soup
+  - Key: event.kem.start
+    Value: Ding ding! The ice cream bike!
+  - Key: event.kem.do
+    Value: Catch the ice cream bike
+  - Key: event.kem.win
+    Value: 'Swapped a slipper for ice cream: run faster for a minute!'
+  - Key: event.kem.lose
+    Value: The ice cream bike is gone
+  - Key: event.ga.start
+    Value: The hens got out, catch them!
+  - Key: event.ga.do
+    Value: Catch the hens
+  - Key: event.ga.win
+    Value: All the hens are back, great!
+  - Key: event.ga.lose
+    Value: The hens got away
+  - Key: event.mua.start
+    Value: It's raining! Save the rice!
+  - Key: event.mua.do
+    Value: Gather the rice
+  - Key: event.mua.win
+    Value: All the rice is safe!
+  - Key: event.mua.lose
+    Value: Some of the rice got wet
+  - Key: event.dieu.start
+    Value: A kite broke loose, follow it!
+  - Key: event.dieu.do
+    Value: Follow the kite
+  - Key: event.dieu.win
+    Value: You got the kite!
+  - Key: event.dieu.lose
+    Value: The wind took the kite away
+  - Key: event.tau.start
+    Value: A train is coming, go wave at it!
+  - Key: event.tau.do
+    Value: Wave at the train
+  - Key: event.tau.wave
+    Value: Hello, train!
+  - Key: event.tau.win
+    Value: Someone waved back and dropped a banana!
+  - Key: event.tau.lose
+    Value: The train has gone by
+  - Key: game.start
+    Value: Play
+  - Key: game.again
+    Value: Again
+  - Key: game.exit
+    Value: Leave
+  - Key: game.result
+    Value: 'Score: {0}     Best: {1}'
+  - Key: game.slippers
+    Value: '{0} slippers left'
+  - Key: game.shots
+    Value: '{0} shots left'
+  - Key: game.lives
+    Value: '{0} trips left'
+  - Key: game.double
+    Value: 'Afternoon: double reward'
+  - Key: game.can.title
+    Value: CAN TOSS
+  - Key: game.can.how
+    Value: 'Tap Throw when the pointer is in the green zone.
+
+      The cans stand
+      farther each time.'
+  - Key: game.can.do
+    Value: Throw!
+  - Key: game.quan.title
+    Value: MANDARIN
+  - Key: game.quan.how
+    Value: 'Pick a square on your side, then a direction.
+
+      Stop before an empty
+      square and you capture the next one.'
+  - Key: game.quan.you
+    Value: 'Your turn: pick a square'
+  - Key: game.quan.rival
+    Value: "Old N\u0103m is thinking..."
+  - Key: game.quan.over
+    Value: No mandarins left, game over!
+  - Key: game.kite.title
+    Value: KITE FLYING
+  - Key: game.kite.how
+    Value: 'Hold left or right to steer the kite.
+
+      Avoid birds and poles, fly
+      through rings for points.'
+  - Key: game.kite.info
+    Value: '{0} m     {1}     {2} lives'
+  - Key: game.kite.hit
+    Value: Oops, tangled!
+  - Key: game.kite.snap
+    Value: The string snapped!
+  - Key: game.rope.title
+    Value: JUMP ROPE
+  - Key: game.rope.how
+    Value: 'Tap Jump just before the rope sweeps your feet.
+
+      It spins faster
+      and faster!'
+  - Key: game.rope.do
+    Value: Jump!
+  - Key: game.ball.title
+    Value: PENALTIES
+  - Key: game.ball.how
+    Value: "The target slides across the goal.\nTap Shoot when T\xE8o is far from
+      it."
+  - Key: game.ball.do
+    Value: Shoot!
+  - Key: toy.title
+    Value: THE TOY SELLER
+  - Key: shop.got
+    Value: 'You got: {0}'
+  - Key: shop.wear
+    Value: Wear
+  - Key: shop.takeoff
+    Value: Take off
+  - Key: shop.use
+    Value: Use
+  - Key: shop.place
+    Value: Place
+  - Key: shop.store
+    Value: Put away
+  - Key: shop.open
+    Value: Open
+  - Key: shop.restore
+    Value: Restore purchases
+  - Key: shop.owned.mark
+    Value: Yours
+  - Key: shop.tab.Book
+    Value: Memory books
+  - Key: shop.tab.Eatery
+    Value: Mom's eatery
+  - Key: shop.tab.Yard
+    Value: Your yard
+  - Key: shop.tab.Outfit
+    Value: Outfits
+  - Key: shop.tab.Slipper
+    Value: Slippers
+  - Key: shop.tab.Fishing
+    Value: Fishing
+  - Key: shop.tab.Festival
+    Value: Festival
+  - Key: shop.tab.Special
+    Value: Special
+  - Key: iap.test
+    Value: 'TEST PURCHASE
+
+      {0}
+
+      Price: {1}
+
+      This is a test build,
+      no real money is charged.'
+  - Key: iap.test.yes
+    Value: Buy (test)
+  - Key: iap.test.no
+    Value: Cancel
+  - Key: iap.soon
+    Value: Coming soon
+  - Key: iap.cancel
+    Value: Purchase cancelled
+  - Key: iap.fail
+    Value: Purchase failed, please try again
+  - Key: iap.none
+    Value: This item isn't available yet
+  - Key: iap.invalid
+    Value: The receipt is not valid
+  - Key: iap.offline
+    Value: Can't reach the store, check your connection
+  - Key: iap.wait
+    Value: Payment pending, you'll get it when it clears
+  - Key: iap.restored
+    Value: Restored {0} item(s)
+  - Key: season.title
+    Value: SEASON BOOK
+  - Key: season.points
+    Value: '{0}/{1} stars'
+  - Key: season.days
+    Value: '{0} days left'
+  - Key: season.tier
+    Value: New gift in your season book!
+  - Key: season.needpass
+    Value: The lower row needs the season book
+  - Key: season.free
+    Value: Free
+  - Key: season.paid
+    Value: Season
+  - Key: season.how
+    Value: Every star from jobs and games is one point.
+  - Key: season.buy
+    Value: Get the book
+  - Key: gift.money
+    Value: '{0} coins'
+  - Key: gift.slipper
+    Value: Slippers x{0}
+  - Key: gift.banana
+    Value: Bananas x{0}
+  - Key: gift.bait
+    Value: Bait x{0}
+  - Key: gift.bone
+    Value: Bones x{0}
+  - Key: gift.drum
+    Value: Drums x{0}
+  - Key: gift.item
+    Value: Special
+  - Key: friend.gift
+    Value: You've helped so much, please take this gift!
+  - Key: talk.hello
+    Value: "Hi T\xED! Where are you off to?"
+  - Key: news.kem
+    Value: Was that you chasing the ice cream bike? So fast!
+  - Key: news.ga
+    Value: Whose hens were making all that noise?
+  - Key: news.mua
+    Value: Rain again. My laundry has been out for three days.
+  - Key: news.dieu
+    Value: A kite flew right over my roof just now.
+  - Key: news.tau
+    Value: The train whistle makes me miss those far away.
+  - Key: news.game
+    Value: The kids say you're really good at games!
+  - Key: news.chapter
+    Value: I heard your dad sent a letter!
+  - Key: news.dog
+    Value: "Mr. B\u1EA3y's dogs really like you!"
+  - Key: news.job
+    Value: Everyone is saying what a helpful boy you are!
+  - Key: news.tet
+    Value: "T\u1EBFt is almost here! Has your family made rice cakes yet?"
+  - Key: news.trungthu
+    Value: Come to the banyan tree for the moon festival!
+  - Key: news.dogs
+    Value: "I heard Mr. B\u1EA3y's dogs chased you yesterday!"
+  - Key: news.peace
+    Value: "The village has been so cheerful since Mr. B\u1EA3y opened his gate."
+  - Key: news.sang1
+    Value: The market is cheap this morning, go early.
+  - Key: news.sang2
+    Value: I'm up as soon as the rooster crows.
+  - Key: news.sang3
+    Value: "Off to school, T\xED? You'll be late!"
+  - Key: news.trua1
+    Value: It's so hot even the dogs are dozing.
+  - Key: news.trua2
+    Value: It's nap time, your mom will scold you.
+  - Key: news.trua3
+    Value: Those cicadas are deafening!
+  - Key: news.chieu1
+    Value: It's afternoon, the kids are playing at the communal house.
+  - Key: news.chieu2
+    Value: Perfect wind for a kite.
+  - Key: news.chieu3
+    Value: All the games pay double this afternoon.
+  - Key: news.toi1
+    Value: Everyone's watching TV at the tea stall tonight.
+  - Key: news.toi2
+    Value: So many fireflies, how pretty!
+  - Key: news.toi3
+    Value: Go fishing at night and you might catch an eel.
+  - Key: talk.tam.1
+    Value: I keep sweeping and the leaves keep falling.
+  - Key: talk.tam.2
+    Value: Your mom was just as naughty when she was little.
+  - Key: talk.nam.1
+    Value: Can you play mandarin squares? Sit down for a game!
+  - Key: talk.nam.2
+    Value: Every move, think three moves ahead.
+  - Key: talk.tu.1
+    Value: A bobbing float is just a nibble. Pull when it sinks.
+  - Key: talk.tu.2
+    Value: Let the line go when a big one fights, reel when it tires.
+  - Key: talk.ga.1
+    Value: The five o'clock train is always full.
+  - Key: talk.ga.2
+    Value: When the barrier comes down, you must stop.
+  - Key: talk.yta.1
+    Value: "Mr. B\u1EA3y's dogs are all vaccinated, don't worry."
+  - Key: talk.yta.2
+    Value: Drink plenty of water when you run around.
+  - Key: talk.co_giao.1
+    Value: Have you done your homework?
+  - Key: talk.co_giao.2
+    Value: Even one page a day is good reading.
+  - Key: talk.teo.1
+    Value: Football this afternoon? I'll be the keeper!
+  - Key: talk.teo.2
+    Value: I'm not losing this time!
+  - Key: talk.na.1
+    Value: My kite flies highest in the whole village!
+  - Key: talk.na.2
+    Value: "T\xED, walk me to school tomorrow, please!"
+  - Key: talk.bom.1
+    Value: My buffalo only listens to the flute.
+  - Key: talk.bom.2
+    Value: Catching crickets here at night is so much fun!
+  - Key: talk.bay.1
+    Value: My gate isn't locked, come in anytime.
+  - Key: talk.bay.2
+    Value: All seven of them keep asking for you!
+  - Key: talk.bo.1
+    Value: Home at last. Even the barking sounds happy.
+  - Key: talk.bo.2
+    Value: You've grown so much! Let's go fishing tomorrow.
+  - Key: talk.ba_nuoc.1
+    Value: Have a cool cup of tea first.
+  - Key: talk.ba_nuoc.2
+    Value: Come and watch TV here tonight.
+  - Key: talk.kem.1
+    Value: Ice cream! I'll even trade for a broken slipper!
+  - Key: talk.kem.2
+    Value: When you hear the bell, come running!
+  - Key: talk.quet.1
+    Value: Step lightly, I just swept here.
+  - Key: talk.quet.2
+    Value: Dry leaves are best for baking sweet potatoes.
+  - Key: talk.nhay.1
+    Value: One, two, three... jump in!
+  - Key: talk.nhay.2
+    Value: I can do fifty in a row!
+  - Key: talk.cho.1
+    Value: Fresh greens, still wet with dew.
+  - Key: talk.cho.2
+    Value: Once I sell these I'm off to cook dinner.
+  - Key: talk.bong.1
+    Value: Pass it! Pass it!
+  - Key: talk.bong.2
+    Value: "Kick it too hard and it'll land in Mr. B\u1EA3y's yard again!"
+  - Key: talk.thoc.1
+    Value: Three sunny days and the rice is crisp.
+  - Key: talk.thoc.2
+    Value: When dark clouds come, we run to save the rice.
+  - Key: talk.cau.1
+    Value: Shh... here comes one.
+  - Key: talk.cau.2
+    Value: Fishing takes patience, my boy.
+  - Key: talk.cuoc.1
+    Value: This soil is perfect for cabbages.
+  - Key: talk.cuoc.2
+    Value: I've been weeding all day, my back is killing me.
+  - Key: talk.hoc.1
+    Value: "Do we sing well, T\xED?"
+  - Key: talk.hoc.2
+    Value: The teacher's coming, stand straight!
+  - Key: talk.khach.1
+    Value: The wait is long, but the breeze is nice.
+  - Key: talk.khach.2
+    Value: I'm visiting my daughter with some eggs.
+  - Key: talk.gach.1
+    Value: Fresh from the kiln and very hot, don't touch!
+  - Key: talk.gach.2
+    Value: Ten more loads and we can build a kitchen.
+  - Key: talk.xe.1
+    Value: Make way, make way, big load coming!
+  - Key: talk.xe.2
+    Value: One more load, then iced tea.
+  - Key: secret.1
+    Value: "When he was young, Mr. B\u1EA3y worked the railway switches. Every night
+      he saved half his dinner for the stray dogs."
+  - Key: secret.2
+    Value: The leader came first. It waited for its owner on the platform for three
+      months, even in the rain.
+  - Key: secret.3
+    Value: One night the sleepy one barked the whole village awake. That's how a
+      man stuck on the rails was saved.
+  - Key: secret.4
+    Value: "The three little ones were in a box left on the last carriage. Mr. B\u1EA3y
+      kept them warm in his arms all night."
+  - Key: secret.5
+    Value: "The headphones belonged to Mr. B\u1EA3y's youngest son before he moved
+      away. The clever one insisted on wearing them."
+  - Key: secret.6
+    Value: "Mr. B\u1EA3y says seven dogs make a week: every day there's one waiting
+      for him at the gate."
+  - Key: gen.herd.title
+    Value: Ducks go home
+  - Key: gen.herd.note
+    Value: The ducks forgot the way home
+  - Key: gen.herd.say
+    Value: '{0} ducks won''t come home! Herd them to the pen by the lotus pond.'
+  - Key: gen.herd.do
+    Value: Herd the ducks to the pen by the pond
+  - Key: gen.fruit.title
+    Value: Mango picking
+  - Key: gen.fruit.note
+    Value: Knock ripe mangoes down with slippers
+  - Key: gen.fruit.name
+    Value: the mangoes
+  - Key: gen.fruit.say
+    Value: The mangoes are ripe but too high. You're good with slippers, get me {0}!
+  - Key: gen.fruit.do
+    Value: Knock down the mangoes
+  - Key: gen.game.title
+    Value: The challenge
+  - Key: gen.game.note
+    Value: Someone dares you to a game
+  - Key: gen.game.say
+    Value: They say you're good at {0}? Show me two stars and I'll believe it!
+  - Key: gen.game.do
+    Value: 'Get two stars: {0}'
+  - Key: gen.game.win
+    Value: I give up! You really are that good.
+  - Key: shop.empty
+    Value: Festival items are only sold in season, come back later!
+  - Key: hurt.lose
+    Value: You dropped {0} coins.
+  - Key: quest.fail.ngong
+    Value: Pecked by a goose! Try this part again.
+  - Key: quest.fail.ga_choi
+    Value: Kicked by the rooster! Try this part again.
+  - Key: quest.fail.trau
+    Value: Knocked down by the buffalo! Try this part again.
+  - Key: quest.fail.ong
+    Value: Stung by the bees! Try this part again.
+  - Key: done.extra
+    Value: '{1} +{0}'
+  - Key: offer.table
+    Value: So many customers, no seats left! Time for another table.
+  - Key: offer.shop
+    Value: Drop by the toy seller at the banyan tree!
+  - Key: mem_tet_visit
+    Value: Lucky money
+  - Key: mem_tet_visit.text
+    Value: Mom said she would keep it for me. She still does.
+  - Key: mem_tet_visit.hint
+    Value: "On the board on the first three days of T\u1EBFt"
+  - Key: mem_moon_parade
+    Value: Star lantern
+  - Key: mem_moon_parade.text
+    Value: Red cellophane, one candle and the whole road lit up.
+  - Key: mem_moon_parade.hint
+    Value: On the board around the Moon Festival
+  - Key: mem_summer_lotus
+    Value: Morning lotus
+  - Key: mem_summer_lotus.text
+    Value: Home again, and my hands still smelled of it.
+  - Key: mem_summer_lotus.hint
+    Value: On the board in summer
+  - Key: mem_rain_boat
+    Value: Paper boat
+  - Key: mem_rain_boat.text
+    Value: One old notebook page makes a whole fleet.
+  - Key: mem_rain_boat.hint
+    Value: On the board in the rainy season
+  - Key: q.tet_visit.title
+    Value: New Year visits
+  - Key: q.tet_visit.note
+    Value: Visit the neighbours and mind your manners
+  - Key: q.tet_visit.1
+    Value: "It's T\u1EBFt! Go and wish our neighbours well. Fold your arms and speak
+      up!"
+  - Key: q.tet_visit.2
+    Value: Yes, Mom! I know all the wishes by heart.
+  - Key: q.tet_visit.3
+    Value: See Mom at the eatery
+  - Key: q.tet_visit.4
+    Value: May you live to be a hundred, sir!
+  - Key: q.tet_visit.5
+    Value: Ha ha, good boy! Here's lucky money to help you grow.
+  - Key: q.tet_visit.6
+    Value: "Visit Old N\u0103m"
+  - Key: q.tet_visit.7
+    Value: Good health, miss, and nobody to give shots to!
+  - Key: q.tet_visit.8
+    Value: Then don't get bitten this year! Here you go.
+  - Key: q.tet_visit.9
+    Value: Visit the nurse
+  - Key: q.tet_visit.10
+    Value: Good meals, good sleep and no more back pain, Granny!
+  - Key: q.tet_visit.11
+    Value: Such sweet words! Take this, and some candied coconut too.
+  - Key: q.tet_visit.12
+    Value: "Visit Granny T\xE1m"
+  - Key: q.tet_visit.13
+    Value: Happy New Year, miss! May the whole class get full marks!
+  - Key: q.tet_visit.14
+    Value: That includes you! Here's lucky money and a new notebook.
+  - Key: q.tet_visit.15
+    Value: Visit the teacher
+  - Key: q.tet_visit.16
+    Value: So many envelopes! Give them here, I'll keep them till you're grown.
+  - Key: q.tet_visit.17
+    Value: You say that every single year!
+  - Key: q.tet_visit.18
+    Value: Show Mom
+  - Key: q.tet_cake.title
+    Value: The rice cake pot
+  - Key: q.tet_cake.note
+    Value: Haul the rice for Granny, then watch the fire
+  - Key: q.tet_cake.1
+    Value: "I'm boiling rice cakes for everyone tonight! The rice is at Old N\u0103m's.
+      Would you haul it over?"
+  - Key: q.tet_cake.2
+    Value: "See Granny T\xE1m"
+  - Key: q.tet_cake.3
+    Value: Fresh sticky rice. It's heavy, hold on tight!
+  - Key: q.tet_cake.4
+    Value: "Get the rice from Old N\u0103m"
+  - Key: q.tet_cake.5
+    Value: Well done! The cakes are wrapped, let's light the fire.
+  - Key: q.tet_cake.6
+    Value: Haul the rice to Granny
+  - Key: q.tet_cake.7
+    Value: Your dad used to sit right here. Once he dozed off and singed his trousers.
+  - Key: q.tet_cake.8
+    Value: Really? Wait till I tell Mom!
+  - Key: q.tet_cake.9
+    Value: Watch the pot with Granny
+  - Key: q.tet_cake.10
+    Value: Still steaming! First one for our ancestors, then we eat.
+  - Key: q.tet_cake.11
+    Value: Take a hot cake to Mom, mind the dogs
+  - Key: q.moon_parade.title
+    Value: The lantern parade
+  - Key: q.moon_parade.note
+    Value: Lead the kids and their lanterns round the village
+  - Key: q.moon_parade.1
+    Value: "T\xED, it's the full moon! We all have star lanterns. Lead us round the
+      village!"
+  - Key: q.moon_parade.2
+    Value: Stay close, and don't let the wind blow your candles out!
+  - Key: q.moon_parade.3
+    Value: See little Na
+  - Key: q.moon_parade.4
+    Value: Mine is the brightest!
+  - Key: q.moon_parade.5
+    Value: "No, mine is! Let's do it again tomorrow, T\xED."
+  - Key: q.moon_parade.6
+    Value: Lead the lantern parade
+  - Key: q.moon_feast.title
+    Value: The moon feast
+  - Key: q.moon_feast.note
+    Value: Fetch the cakes, set out lanterns, then feast
+  - Key: q.moon_feast.1
+    Value: We're feasting under the banyan tonight. Your mom's cakes are ready, run
+      and fetch them!
+  - Key: q.moon_feast.2
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.moon_feast.3
+    Value: Fresh from the oven! Careful, those dogs have sharp noses.
+  - Key: q.moon_feast.4
+    Value: Get the mooncakes from Mom
+  - Key: q.moon_feast.5
+    Value: Smells wonderful! Now set the lanterns round the tree.
+  - Key: q.moon_feast.6
+    Value: Bring the cakes, don't let the dogs get them
+  - Key: q.moon_feast.7
+    Value: Set out five lanterns
+  - Key: q.moon_feast.8
+    Value: The moon is as big as a tray!
+  - Key: q.moon_feast.9
+    Value: Eat up, kids, and save a piece for the man in the moon.
+  - Key: q.moon_feast.10
+    Value: Sit down with everyone
+  - Key: q.summer_lotus.title
+    Value: Picking lotus
+  - Key: q.summer_lotus.note
+    Value: "Pick lotus for Old N\u0103m's tea"
+  - Key: q.summer_lotus.1
+    Value: The lotus by the fishing dock is in full bloom. Pick me five flowers for
+      my tea, would you?
+  - Key: q.summer_lotus.2
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.summer_lotus.3
+    Value: Pick five lotuses by the dock
+  - Key: q.summer_lotus.4
+    Value: The whole square smells of it! Sit down, I'll pour you a cup.
+  - Key: q.summer_lotus.5
+    Value: It's bitter... Oh, but then it turns sweet!
+  - Key: q.summer_lotus.6
+    Value: "Take the lotus to Old N\u0103m"
+  - Key: q.harvest_run.title
+    Value: Beat the rain
+  - Key: q.harvest_run.note
+    Value: Dark clouds are coming, get the rice under cover
+  - Key: q.harvest_run.1
+    Value: "Dark clouds, T\xED! Our rice is still out in the south yard. Help me
+      carry it under cover!"
+  - Key: q.harvest_run.2
+    Value: "See B\u1EDDm at the buffalo stable"
+  - Key: q.harvest_run.3
+    Value: Carry the sacks to the porch
+  - Key: q.harvest_run.4
+    Value: Just in time! One wet grain and Dad would scold me all week.
+  - Key: q.harvest_run.5
+    Value: "Tell B\u1EDDm"
+  - Key: q.rain_boat.title
+    Value: Paper boats
+  - Key: q.rain_boat.note
+    Value: It's raining, sail paper boats down the stream
+  - Key: q.rain_boat.1
+    Value: "It's raining, T\xED! I folded three paper boats. I'll run ahead to the
+      wooden bridge by the station!"
+  - Key: q.rain_boat.2
+    Value: See little Na
+  - Key: q.rain_boat.3
+    Value: Launch the boats from the bridge
+  - Key: q.rain_boat.4
+    Value: Mine is the fastest! It will reach the sea!
+  - Key: q.rain_boat.5
+    Value: Let's go home, we're soaked! Mom will have a word with us.
+  - Key: say.parade1
+    Value: Hurry, before the candles go out!
+  - Key: say.parade2
+    Value: The whole village is glowing!
+  - Key: say.parade3
+    Value: Wait for me!
+  - Key: news.he
+    Value: The lotus is blooming, you can smell it from afar.
+  - Key: news.gat
+    Value: It's harvest time, every yard is golden with rice.
+  - Key: q.rain_boat.6
+    Value: Watch them sail away
+  - Key: fish.busy
+    Value: Your hands are full, deliver that first!
+  - Key: ad.notice
+    Value: 'Quick break!
+
+      A short ad is next'
+  - Key: ad.off
+    Value: No more pop-up ads? {0}
+  - Key: item.ao_tet
+    Value: "Mom's T\u1EBFt shirt"
+  - Key: item.ao_tet.note
+    Value: Mom sewed every button by night
+  - Key: holiday.tet_tay
+    Value: New Year's Day
+  - Key: holiday.tet_tay.note
+    Value: 'Happy New Year!
+
+      Hang a new calendar and write some cards.'
+  - Key: holiday.ong_tao
+    Value: Kitchen God's Day
+  - Key: holiday.ong_tao.note
+    Value: 'The Kitchen God rides to heaven.
+
+      Set the carps free!'
+  - Key: holiday.tet_truoc
+    Value: "Getting ready for T\u1EBFt"
+  - Key: holiday.tet_truoc.note
+    Value: "T\u1EBFt is coming!\nMarket, new-year pole, rice cakes, new clothes."
+  - Key: holiday.giao_thua
+    Value: New Year's Eve
+  - Key: holiday.giao_thua.note
+    Value: 'Tonight is New Year''s Eve!
+
+      Come and watch TV and the fireworks.'
+  - Key: holiday.mung
+    Value: "T\u1EBFt"
+  - Key: holiday.mung.note
+    Value: 'Happy Lunar New Year!
+
+      Greet people and get lucky money.'
+  - Key: holiday.hoi_lang
+    Value: Village festival
+  - Key: holiday.hoi_lang.note
+    Value: 'The village festival is on!
+
+      Lion dance and games.'
+  - Key: holiday.ram_gieng
+    Value: First full moon
+  - Key: holiday.ram_gieng.note
+    Value: 'First full moon of the year.
+
+      Granny is making sweet rice balls.'
+  - Key: holiday.gio_to
+    Value: Hung Kings' Day
+  - Key: holiday.gio_to.note
+    Value: 'Hung Kings'' Day.
+
+      Bring rice cakes to the communal house.'
+  - Key: holiday.thieu_nhi
+    Value: Children's Day
+  - Key: holiday.thieu_nhi.note
+    Value: 'It''s Children''s Day!
+
+      The teacher is treating everyone to ice
+      cream.'
+  - Key: holiday.doan_ngo
+    Value: Mid-year festival
+  - Key: holiday.doan_ngo.note
+    Value: 'Mid-year festival.
+
+      Pick herbs and eat sweet rice wine.'
+  - Key: holiday.vu_lan
+    Value: Mothers' festival
+  - Key: holiday.vu_lan.note
+    Value: 'The festival of mothers.
+
+      Pin a rose on Mom''s blouse.'
+  - Key: holiday.quoc_khanh
+    Value: National Day
+  - Key: holiday.quoc_khanh.note
+    Value: 'National Day.
+
+      Hang red flags all over the village!'
+  - Key: holiday.ram_trung_thu
+    Value: Moon Festival
+  - Key: holiday.ram_trung_thu.note
+    Value: 'The full moon of autumn!
+
+      Lantern parade and a feast under the
+      banyan.'
+  - Key: holiday.nha_giao
+    Value: Teachers' Day
+  - Key: holiday.nha_giao.note
+    Value: 'Teachers'' Day.
+
+      Let''s pick flowers for our teacher!'
+  - Key: cal.m1
+    Value: JANUARY
+  - Key: cal.lm1
+    Value: lunar month 1
+  - Key: cal.m2
+    Value: FEBRUARY
+  - Key: cal.lm2
+    Value: lunar month 2
+  - Key: cal.m3
+    Value: MARCH
+  - Key: cal.lm3
+    Value: lunar month 3
+  - Key: cal.m4
+    Value: APRIL
+  - Key: cal.lm4
+    Value: lunar month 4
+  - Key: cal.m5
+    Value: MAY
+  - Key: cal.lm5
+    Value: lunar month 5
+  - Key: cal.m6
+    Value: JUNE
+  - Key: cal.lm6
+    Value: lunar month 6
+  - Key: cal.m7
+    Value: JULY
+  - Key: cal.lm7
+    Value: lunar month 7
+  - Key: cal.m8
+    Value: AUGUST
+  - Key: cal.lm8
+    Value: lunar month 8
+  - Key: cal.m9
+    Value: SEPTEMBER
+  - Key: cal.lm9
+    Value: lunar month 9
+  - Key: cal.m10
+    Value: OCTOBER
+  - Key: cal.lm10
+    Value: lunar month 10
+  - Key: cal.m11
+    Value: NOVEMBER
+  - Key: cal.lm11
+    Value: lunar month 11
+  - Key: cal.m12
+    Value: DECEMBER
+  - Key: cal.lm12
+    Value: lunar month 12
+  - Key: cal.w0
+    Value: SUNDAY
+  - Key: cal.w1
+    Value: MONDAY
+  - Key: cal.w2
+    Value: TUESDAY
+  - Key: cal.w3
+    Value: WEDNESDAY
+  - Key: cal.w4
+    Value: THURSDAY
+  - Key: cal.w5
+    Value: FRIDAY
+  - Key: cal.w6
+    Value: SATURDAY
+  - Key: cal.title
+    Value: CALENDAR
+  - Key: cal.next
+    Value: Happy days ahead
+  - Key: cal.short
+    Value: M {0}
+  - Key: cal.lunar
+    Value: Day {0}, {1}
+  - Key: cal.lunar.first
+    Value: '{0}'
+  - Key: cal.lunar.day
+    Value: '{0}'
+  - Key: cal.leap
+    Value: (leap)
+  - Key: cal.today
+    Value: Today!
+  - Key: cal.tomorrow
+    Value: '{1}/{0}, tomorrow'
+  - Key: cal.left
+    Value: '{1}/{0}, in {2} days'
+  - Key: lixi.1
+    Value: Grow big and strong! Here, a crisp new note.
+  - Key: lixi.2
+    Value: Study hard this year, and tease fewer dogs!
+  - Key: lixi.3
+    Value: "May every day be as happy as T\u1EBFt!"
+  - Key: lixi.4
+    Value: Here you go. Hide it before Mom keeps it for you!
+  - Key: lixi.got
+    Value: 'Lucky money: +{0} coins'
+  - Key: say.lion1
+    Value: Boom boom crash! The lion is here!
+  - Key: say.lion2
+    Value: Make way for the lion!
+  - Key: say.lion3
+    Value: Here's lucky money, lion!
+  - Key: news.tet_tay1
+    Value: New year! Has your family hung a new calendar?
+  - Key: news.tet_tay2
+    Value: "Wait until T\u1EBFt, that's the real fun."
+  - Key: news.ong_tao1
+    Value: Let the carps go so the Kitchen God isn't late.
+  - Key: news.ong_tao2
+    Value: The Kitchen God will report all your mischief!
+  - Key: news.tet_truoc1
+    Value: "The T\u1EBFt market is so packed I nearly lost my slippers."
+  - Key: news.tet_truoc2
+    Value: Every house smells of rice cakes.
+  - Key: news.tet_truoc3
+    Value: Cleaning the house is tiring, but fun.
+  - Key: news.giao_thua1
+    Value: Come and watch TV at the banyan tonight!
+  - Key: news.giao_thua2
+    Value: Don't fall asleep on New Year's Eve!
+  - Key: news.mung1
+    Value: Happy New Year!
+  - Key: news.mung2
+    Value: Only kind words today, dear.
+  - Key: news.mung3
+    Value: Come in for some candied coconut!
+  - Key: news.hoi_lang1
+    Value: The festival is on, go and see the lion dance!
+  - Key: news.hoi_lang2
+    Value: One beat of the lion drum and my feet start moving.
+  - Key: news.ram_gieng1
+    Value: No full moon matters more than the first one.
+  - Key: news.ram_gieng2
+    Value: "Nobody makes sweet rice balls like Granny T\xE1m."
+  - Key: news.gio_to1
+    Value: Wherever you go, remember the Hung Kings' Day.
+  - Key: news.gio_to2
+    Value: The rice cakes are so soft this year.
+  - Key: news.thieu_nhi1
+    Value: Today the children come first!
+  - Key: news.thieu_nhi2
+    Value: I hear the teacher is buying ice cream.
+  - Key: news.doan_ngo1
+    Value: Had your sweet rice wine yet? It makes the bugs dizzy!
+  - Key: news.doan_ngo2
+    Value: Herbs are best picked at noon.
+  - Key: news.vu_lan1
+    Value: While you have your mother, you have everything.
+  - Key: news.vu_lan2
+    Value: Go home early and help your mother today.
+  - Key: news.quoc_khanh1
+    Value: Red flags everywhere, what a sight!
+  - Key: news.quoc_khanh2
+    Value: The big ceremony is on TV this morning.
+  - Key: news.ram_trung_thu1
+    Value: Look how round the moon is!
+  - Key: news.ram_trung_thu2
+    Value: Come to the banyan tree for the feast!
+  - Key: news.nha_giao1
+    Value: Have you visited your teacher yet?
+  - Key: news.nha_giao2
+    Value: I used to pick wild flowers for my teacher too.
+  - Key: q.newyear_card.title
+    Value: New Year cards
+  - Key: q.newyear_card.note
+    Value: A new calendar for Mom, cards for the teacher and friends
+  - Key: q.newyear_card.1
+    Value: "Happy New Year, T\xED! I painted some cards. Will you hand them out for
+      me?"
+  - Key: q.newyear_card.2
+    Value: Sure! I'll get a new calendar for Mom at the market too.
+  - Key: q.newyear_card.3
+    Value: See little Na
+  - Key: q.newyear_card.4
+    Value: Get a new calendar at the market
+  - Key: q.newyear_card.5
+    Value: So thick and new! You may tear off one page every morning.
+  - Key: q.newyear_card.6
+    Value: "Can I tear off a whole month so T\u1EBFt comes faster?"
+  - Key: q.newyear_card.7
+    Value: Hang the calendar at Mom's
+  - Key: q.newyear_card.8
+    Value: What lovely swallows! It will hang in our classroom all year.
+  - Key: q.newyear_card.9
+    Value: Give a card to the teacher
+  - Key: q.newyear_card.10
+    Value: For me? I'll keep it with my marbles!
+  - Key: q.newyear_card.11
+    Value: "Give a card to T\xE8o"
+  - Key: q.ong_tao.title
+    Value: Farewell, Kitchen God
+  - Key: q.ong_tao.note
+    Value: Free three carps for the Kitchen God to ride
+  - Key: q.ong_tao.1
+    Value: It's time to see the Kitchen God off. Buy three carps at the market and
+      set them free for him to ride!
+  - Key: q.ong_tao.2
+    Value: Will he tell the Jade Emperor about my mischief?
+  - Key: q.ong_tao.3
+    Value: Then behave yourself until tonight!
+  - Key: q.ong_tao.4
+    Value: See Mom at the eatery
+  - Key: q.ong_tao.5
+    Value: Buy three carps at the market
+  - Key: q.ong_tao.6
+    Value: Set the carps free from the bridge
+  - Key: q.ong_tao.7
+    Value: Dear Kitchen God, please put in a good word for me!
+  - Key: q.ong_tao.8
+    Value: "And about teasing Mr. B\u1EA3y's dogs... let's not mention that."
+  - Key: q.ong_tao.9
+    Value: Watch them swim away
+  - Key: q.tet_pole.title
+    Value: The new-year pole
+  - Key: q.tet_pole.note
+    Value: Haul bamboo to the banyan and raise the pole
+  - Key: q.tet_pole.1
+    Value: This year the new-year pole is your job! There's fine straight bamboo
+      on the way to the dock. Haul it here!
+  - Key: q.tet_pole.2
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.tet_pole.3
+    Value: Get the bamboo
+  - Key: q.tet_pole.4
+    Value: Haul the bamboo to the banyan
+  - Key: q.tet_pole.5
+    Value: Stand still and dig a hole
+  - Key: q.tet_pole.6
+    Value: "So tall! The moment the pole goes up, it feels like T\u1EBFt."
+  - Key: q.tet_pole.7
+    Value: And ghosts run away when they see it?
+  - Key: q.tet_pole.8
+    Value: Admire the pole
+  - Key: q.tet_shirt.title
+    Value: New clothes
+  - Key: q.tet_shirt.note
+    Value: Deliver new shirts to your three friends
+  - Key: q.tet_shirt.1
+    Value: "I've finished new shirts for you and your three friends. Take them over
+      in time for T\u1EBFt!"
+  - Key: q.tet_shirt.2
+    Value: See Mom at the eatery
+  - Key: q.tet_shirt.3
+    Value: Bright red! I'll show it to everyone on New Year's Day.
+  - Key: q.tet_shirt.4
+    Value: Take a shirt to Na
+  - Key: q.tet_shirt.5
+    Value: Can I play football in this?
+  - Key: q.tet_shirt.6
+    Value: Don't! Mom sewed all night.
+  - Key: q.tet_shirt.7
+    Value: "Take a shirt to T\xE8o"
+  - Key: q.tet_shirt.8
+    Value: It fits! I'll keep it safe from the buffalo.
+  - Key: q.tet_shirt.9
+    Value: "Take a shirt to B\u1EDDm"
+  - Key: q.tet_shirt.10
+    Value: And this one is yours. Not before New Year's Day!
+  - Key: q.tet_shirt.11
+    Value: Yes, Mom... I'll just try it on for a second!
+  - Key: q.tet_shirt.12
+    Value: Go back to Mom
+  - Key: q.tet_eve.title
+    Value: New Year's Eve
+  - Key: q.tet_eve.note
+    Value: Gather everyone for TV and fireworks
+  - Key: q.tet_eve.1
+    Value: Tonight is New Year's Eve! Go and invite everyone to watch TV under the
+      banyan.
+  - Key: q.tet_eve.2
+    Value: See Mom at the eatery
+  - Key: q.tet_eve.3
+    Value: Coming! Let me bring some candied ginger.
+  - Key: q.tet_eve.4
+    Value: "Invite Granny T\xE1m"
+  - Key: q.tet_eve.5
+    Value: I'll come after my shift. Save me a seat!
+  - Key: q.tet_eve.6
+    Value: Invite the nurse
+  - Key: q.tet_eve.7
+    Value: Of course! I fell asleep last year. Not this time!
+  - Key: q.tet_eve.8
+    Value: "Fetch T\xE8o"
+  - Key: q.tet_eve.9
+    Value: It's nearly time! Count down, children!
+  - Key: q.tet_eve.10
+    Value: Five... four... three... two... one!
+  - Key: q.tet_eve.11
+    Value: Watch TV with everyone
+  - Key: q.tet_eve.12
+    Value: Happy New Year!
+  - Key: q.tet_eve.13
+    Value: Good health to all, and gentle dogs too!
+  - Key: q.tet_eve.14
+    Value: Welcome the new year
+  - Key: pic.giao_thua
+    Value: NEW YEAR'S EVE
+  - Key: pic.giao_thua.text
+    Value: One small TV, one wide mat, the whole neighbourhood side by side. Far
+      away the town's fireworks bloom, and here everyone is smiling. Happy New Year
+      to you!
+  - Key: q.tet_first.title
+    Value: First footing
+  - Key: q.tet_first.note
+    Value: Be the first guest and bring good luck
+  - Key: q.tet_first.1
+    Value: You're a good lad and bring good luck. Be the first guest at a few houses,
+      before anyone else gets there!
+  - Key: q.tet_first.2
+    Value: "See Granny T\xE1m"
+  - Key: q.tet_first.3
+    Value: "T\xED is our first guest? Then nobody will be ill this year!"
+  - Key: q.tet_first.4
+    Value: Reach the clinic first
+  - Key: q.tet_first.5
+    Value: "T\xED is first! Our buffalo will surely have a calf this year."
+  - Key: q.tet_first.6
+    Value: "Reach B\u1EDDm's buffalo stable"
+  - Key: q.tet_first.7
+    Value: Our first guest! Every train will be on time this year.
+  - Key: q.tet_first.8
+    Value: May your whistle blow strong this year!
+  - Key: q.tet_first.9
+    Value: Reach the station first
+  - Key: q.lion_dance.title
+    Value: The lion dance
+  - Key: q.lion_dance.note
+    Value: Lead the lion through the village with a flag
+  - Key: q.lion_dance.1
+    Value: "Our lion team needs a flag bearer! You lead the way, S\u1EEDu and I will
+      dance behind you."
+  - Key: q.lion_dance.2
+    Value: I'm in! Once around the whole village.
+  - Key: q.lion_dance.3
+    Value: "See T\xE8o at the pitch"
+  - Key: q.lion_dance.4
+    Value: Beautiful! A lion in the yard brings luck to the whole village.
+  - Key: q.lion_dance.5
+    Value: Phew... It's as hot as a rice cake pot in there!
+  - Key: q.lion_dance.6
+    Value: Lead the lion round the village
+  - Key: q.village_fair.title
+    Value: Festival games
+  - Key: q.village_fair.note
+    Value: Win three games for the village prize
+  - Key: q.village_fair.1
+    Value: 'Three games at the festival this year: tin cans, football and rope skipping.
+      Win them all and first prize is yours!'
+  - Key: q.village_fair.2
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.village_fair.3
+    Value: Tin cans at the communal yard
+  - Key: q.village_fair.4
+    Value: Rope skipping at the banyan
+  - Key: q.village_fair.5
+    Value: "Football with T\xE8o"
+  - Key: q.village_fair.6
+    Value: First in all three! Here's the prize, and share the sweets with the little
+      ones.
+  - Key: q.village_fair.7
+    Value: Collect the prize
+  - Key: q.first_moon.title
+    Value: Sweet rice balls
+  - Key: q.first_moon.note
+    Value: Carry the bowls carefully to the neighbours
+  - Key: q.first_moon.1
+    Value: It's the first full moon, so I made sweet rice balls. Take a bowl to the
+      neighbours, slowly, or the syrup will spill!
+  - Key: q.first_moon.2
+    Value: "See Granny T\xE1m"
+  - Key: q.first_moon.3
+    Value: Sweet with a touch of ginger. Eat this and the whole year runs smoothly!
+  - Key: q.first_moon.4
+    Value: "Take a bowl to Old N\u0103m"
+  - Key: q.first_moon.5
+    Value: One more for the nurse. Steady hands now.
+  - Key: q.first_moon.6
+    Value: Fetch another bowl
+  - Key: q.first_moon.7
+    Value: I've been on duty all day without a bite. Thank you both so much!
+  - Key: q.first_moon.8
+    Value: Take a bowl to the nurse
+  - Key: q.hung_king.title
+    Value: Two kinds of rice cake
+  - Key: q.hung_king.note
+    Value: Bring the square and round cakes to the communal house
+  - Key: q.hung_king.1
+    Value: "Long ago Prince Lang Li\xEAu was poor and had only rice. He made a square
+      cake for the earth and a round one for the sky, and the king gave him the throne."
+  - Key: q.hung_king.2
+    Value: Your mother has made both. Bring them to the communal house for me.
+  - Key: q.hung_king.3
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.hung_king.4
+    Value: The square one first. The dogs will smell it, so hurry!
+  - Key: q.hung_king.5
+    Value: Get the cakes from Mom
+  - Key: q.hung_king.6
+    Value: Bring the square cake to the communal house
+  - Key: q.hung_king.7
+    Value: Fetch the round cakes
+  - Key: q.hung_king.8
+    Value: In honour of the Hung Kings!
+  - Key: q.hung_king.9
+    Value: Round sky, square earth, all complete. The kings must be pleased.
+  - Key: q.hung_king.10
+    Value: Bring the round cakes to the communal house
+  - Key: q.children_day.title
+    Value: Children's Day treat
+  - Key: q.children_day.note
+    Value: Bring ice cream to your friends before it melts
+  - Key: q.children_day.1
+    Value: Today is your day! I bought ice cream for all of you. Take it to your
+      friends before it melts!
+  - Key: q.children_day.2
+    Value: Is there one for me too, miss?
+  - Key: q.children_day.3
+    Value: See the teacher at school
+  - Key: q.children_day.4
+    Value: It hasn't melted at all! I'll have the coconut one.
+  - Key: q.children_day.5
+    Value: Ice cream for Na, quickly
+  - Key: q.children_day.6
+    Value: So cold! I wish every day were Children's Day.
+  - Key: q.children_day.7
+    Value: "Ice cream for T\xE8o"
+  - Key: q.children_day.8
+    Value: All that way and it's still frozen, amazing!
+  - Key: q.children_day.9
+    Value: And the last one is mine... Oh no, it melted!
+  - Key: q.children_day.10
+    Value: "Ice cream for B\u1EDDm"
+  - Key: q.doan_ngo.title
+    Value: The bug-chasing feast
+  - Key: q.doan_ngo.note
+    Value: Pick herbs at noon, then take sweet rice wine to Mom
+  - Key: q.doan_ngo.1
+    Value: On the fifth of the fifth month, herbs picked at noon make the best medicine.
+      Six bunches, please!
+  - Key: q.doan_ngo.2
+    Value: "See Granny T\xE1m"
+  - Key: q.doan_ngo.3
+    Value: Pick six bunches of herbs
+  - Key: q.doan_ngo.4
+    Value: The smell of midsummer! Here, sweet rice wine and plums for your mother.
+  - Key: q.doan_ngo.5
+    Value: Take the herbs to Granny
+  - Key: q.doan_ngo.6
+    Value: One bowl and all the bugs in your tummy will be tipsy!
+  - Key: q.doan_ngo.7
+    Value: Mom, why do I feel a bit... wobbly too?
+  - Key: q.doan_ngo.8
+    Value: Take the sweet rice wine to Mom
+  - Key: q.vu_lan.title
+    Value: A rose for Mom
+  - Key: q.vu_lan.note
+    Value: Pick roses for the people you love
+  - Key: q.vu_lan.1
+    Value: On this day, those whose mother is alive wear a red rose, the others a
+      white one. Pick me a few, dear.
+  - Key: q.vu_lan.2
+    Value: "See Granny T\xE1m"
+  - Key: q.vu_lan.3
+    Value: Pick five roses in the village
+  - Key: q.vu_lan.4
+    Value: My mother has been gone for many years... Thank you for remembering.
+  - Key: q.vu_lan.5
+    Value: You still have yours. Go to her. That red rose is the most precious of
+      all.
+  - Key: q.vu_lan.6
+    Value: "Give Old N\u0103m a white rose"
+  - Key: q.vu_lan.7
+    Value: Let me pin this on for you. I... I love you, Mom!
+  - Key: q.vu_lan.8
+    Value: Oh, you... This kitchen smoke is stinging my eyes.
+  - Key: q.vu_lan.9
+    Value: Pin the red rose on Mom
+  - Key: q.national_day.title
+    Value: Flags for everyone
+  - Key: q.national_day.note
+    Value: Hang a flag at seven homes
+  - Key: q.national_day.1
+    Value: National Day is here and every house needs a flag. The folks on the north
+      side are old, please hang theirs!
+  - Key: q.national_day.2
+    Value: "See Old N\u0103m at the banyan"
+  - Key: q.national_day.3
+    Value: Hang flags at seven homes in the north
+  - Key: q.national_day.4
+    Value: The whole lane is red! Seeing the flag fly makes me love this place.
+  - Key: q.national_day.5
+    Value: "Tell Old N\u0103m"
+  - Key: q.teacher_day.title
+    Value: Flowers for the teacher
+  - Key: q.teacher_day.note
+    Value: Pick flowers and give the teacher a bouquet
+  - Key: q.teacher_day.1
+    Value: "T\xED, it's Teachers' Day! Let's pick flowers for our teacher."
+  - Key: q.teacher_day.2
+    Value: "I'll do it. And this time not from Mr. B\u1EA3y's garden."
+  - Key: q.teacher_day.3
+    Value: See little Na
+  - Key: q.teacher_day.4
+    Value: Pick five flowers in the village
+  - Key: q.teacher_day.5
+    Value: We wish you joy, good health, and... a little less homework to give!
+  - Key: q.teacher_day.6
+    Value: Thank you! The loveliest bouquet I've ever had. As for the homework...
+      it's due tomorrow.
+  - Key: q.teacher_day.7
+    Value: Take the bouquet to the teacher
+  - Key: cal.now
+    Value: On now!
+  - Key: lixi.5
+    Value: A brand-new big note. Save it for your notebooks!
+  - Key: set.privacy
+    Value: Privacy policy
+  - Key: set.adchoices
+    Value: Ad choices
+  - Key: set.adchoices.fail
+    Value: Could not open. Try again when online!

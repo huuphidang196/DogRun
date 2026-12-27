@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 614491762d3fda14b970eddcd425bc79, type: 3}
+  m_Name: 19_mem_dog_listener
+  m_EditorClassIdentifier: 
+  Id: mem_dog_listener
+  Order: 19
+  Icon: {fileID: 6254298128917091186, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  TitleKey: mem_dog_listener
+  TextKey: mem_dog_listener.text
+  HintKey: mem_dog_listener.hint

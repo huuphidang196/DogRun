@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47234714405927840bbc1f64a5fc7eec, type: 3}
+  m_Name: SeasonPass
+  m_EditorClassIdentifier: 
+  PointsPerTier: 24
+  Tiers:
+  - Free:
+      Icon: {fileID: 4825093027501592710, guid: cf6349a5a3e3b664c88d7278f7e72d9f,
+        type: 3}
+      TextKey: gift.money
+      Money: 60
+      Item: 0
+      Amount: 0
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: 7408369568341904989, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.slipper
+      Money: 0
+      Item: 1
+      Amount: 4
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: 7408369568341904989, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.slipper
+      Money: 0
+      Item: 1
+      Amount: 2
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: 7680204572145352943, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.banana
+      Money: 0
+      Item: 2
+      Amount: 4
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: 7872958966054915144, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.bait
+      Money: 0
+      Item: 10
+      Amount: 1
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: -6116026084365102052, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+        type: 3}
+      TextKey: gift.bone
+      Money: 0
+      Item: 14
+      Amount: 3
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: 4825093027501592710, guid: cf6349a5a3e3b664c88d7278f7e72d9f,
+        type: 3}
+      TextKey: gift.money
+      Money: 100
+      Item: 0
+      Amount: 0
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: -6763569562203408836, guid: 0e15e0bfc40aa574088e4d926816903d,
+        type: 3}
+      TextKey: gift.item
+      Money: 0
+      Item: 0
+      Amount: 0
+      ShopItemId: dep_sao
+  - Free:
+      Icon: {fileID: -6116026084365102052, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+        type: 3}
+      TextKey: gift.bone
+      Money: 0
+      Item: 14
+      Amount: 2
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: -5881286130572502696, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+        type: 3}
+      TextKey: gift.drum
+      Money: 0
+      Item: 15
+      Amount: 3
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: 7680204572145352943, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.banana
+      Money: 0
+      Item: 2
+      Amount: 3
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: 7408369568341904989, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.slipper
+      Money: 0
+      Item: 1
+      Amount: 6
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: 4825093027501592710, guid: cf6349a5a3e3b664c88d7278f7e72d9f,
+        type: 3}
+      TextKey: gift.money
+      Money: 150
+      Item: 0
+      Amount: 0
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: -7607065522825455194, guid: 6c0d3525b708e724092a91390461664b,
+        type: 3}
+      TextKey: gift.item
+      Money: 0
+      Item: 0
+      Amount: 0
+      ShopItemId: san_cot_den
+  - Free:
+      Icon: {fileID: 7872958966054915144, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.bait
+      Money: 0
+      Item: 10
+      Amount: 2
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: 7680204572145352943, guid: 7951e9bbffbb2b248a813eceac0a652a,
+        type: 3}
+      TextKey: gift.banana
+      Money: 0
+      Item: 2
+      Amount: 6
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: -5881286130572502696, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+        type: 3}
+      TextKey: gift.drum
+      Money: 0
+      Item: 15
+      Amount: 2
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: -6116026084365102052, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be,
+        type: 3}
+      TextKey: gift.bone
+      Money: 0
+      Item: 14
+      Amount: 5
+      ShopItemId: 
+  - Free:
+      Icon: {fileID: 4825093027501592710, guid: cf6349a5a3e3b664c88d7278f7e72d9f,
+        type: 3}
+      TextKey: gift.money
+      Money: 400
+      Item: 0
+      Amount: 0
+      ShopItemId: 
+    Paid:
+      Icon: {fileID: 6042160275121480996, guid: a58127c23050def49a2c92f6fd711f77,
+        type: 3}
+      TextKey: gift.item
+      Money: 0
+      Item: 0
+      Amount: 0
+      ShopItemId: ao_mua

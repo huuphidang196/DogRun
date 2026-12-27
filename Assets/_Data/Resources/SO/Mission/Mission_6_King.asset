@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891fff5c448e77645ab57322d531937a, type: 3}
+  m_Name: Mission_6_King
+  m_EditorClassIdentifier: 
+  Id: king
+  ItemNameKey: item.king
+  ItemSprite: {fileID: -2146656956326613201, guid: a115108119f0bdc448a0e8f2ad6853dd,
+    type: 3}
+  ItemHeight: 1.2
+  ItemPosition: {x: 44, y: 26.8}
+  OwnerNameKey: npc.nam
+  OwnerPortrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  OwnerPosition: {x: 0.8, y: -9.8}
+  TalkRadius: 3.4
+  IsAutoIntro: 0
+  Intro:
+  - SpeakerKey: npc.nam
+    Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m6.in1
+  - SpeakerKey: npc.nam
+    Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m6.in2
+  Outro:
+  - SpeakerKey: npc.nam
+    Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m6.out1
+  - SpeakerKey: npc.nam
+    Portrait: {fileID: 3999930151208833058, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m6.out2
+  Guards:
+  - Type: 0
+    Center: {x: 39.8, y: 29.4}
+    Radius: 2.6
+  - Type: 3
+    Center: {x: 36.8, y: 29.6}
+    Radius: 2.4
+  - Type: 5
+    Center: {x: 27.6, y: 26.4}
+    Radius: 3
+  - Type: 2
+    Center: {x: 32.6, y: 31}
+    Radius: 2.6
+  - Type: 1
+    Center: {x: 25.4, y: 27.8}
+    Radius: 3
+  - Type: 4
+    Center: {x: 43.6, y: 30}
+    Radius: 1.4
+  DogSpeedScale: 0.76
+  LeashScale: 0.75
+  TheftAlertRange: 10
+  MaxAttackers: 2
+  AttackInterval: 1.5
+  RewardMoney: 400
+  RewardSlipper: 3
+  RewardBanana: 3

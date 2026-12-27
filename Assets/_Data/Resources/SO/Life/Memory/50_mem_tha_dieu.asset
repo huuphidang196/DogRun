@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 614491762d3fda14b970eddcd425bc79, type: 3}
+  m_Name: 50_mem_tha_dieu
+  m_EditorClassIdentifier: 
+  Id: mem_tha_dieu
+  Order: 50
+  Icon: {fileID: 4108957597280848382, guid: 0e15e0bfc40aa574088e4d926816903d, type: 3}
+  TitleKey: mem_tha_dieu
+  TextKey: mem_tha_dieu.text
+  HintKey: mem_tha_dieu.hint

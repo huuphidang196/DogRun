@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4983225c769f54c48b3e4d3ce69eb5b3, type: 3}
+  m_Name: xe_kem
+  m_EditorClassIdentifier: 
+  Id: xe_kem
+  Idle:
+  - {fileID: -3215723893945946748, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  IdleRate: 1
+  Move:
+  - {fileID: -3215723893945946748, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -3206189553465248610, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: 9129067792531961200, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: 5877869066366857286, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -5253013356512175319, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  - {fileID: -6908145042392827894, guid: 17160cd8cdc78ef4f94a523a79942966, type: 3}
+  MoveRate: 11
+  MoveSpeed: 5.6
+  Special: []
+  SpecialRate: 5
+  Height: 2.7555556
+  Shadow: {x: 2.3, y: 0.69}
+  Animator: {fileID: 0}

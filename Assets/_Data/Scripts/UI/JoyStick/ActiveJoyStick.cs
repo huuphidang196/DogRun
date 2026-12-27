@@ -16,6 +16,18 @@ public class ActiveJoyStick : CanvasCameraBehaviour
     [SerializeField] private int activeFingerId = -1;
     [SerializeField] private bool isHolding = false;
 
+    [Header("Landscape")]
+    [Tooltip("Bật cho màn ngang: joystick nằm sẵn ở góc phải (hoặc trái, theo Cài đặt). Tắt: chạm nửa dưới màn hình mới hiện như màn dọc")]
+    [SerializeField] protected bool _IsLandscape = false;
+
+    [Tooltip("Tâm joystick cách mép bên và mép dưới màn hình (đơn vị Canvas)")]
+    [SerializeField] protected Vector2 _HomeOffset = new Vector2(300f, 250f);
+
+    [Tooltip("Đường kính joystick ở cỡ Vừa (đơn vị Canvas)")]
+    [SerializeField] protected float _LandscapeSize = 340f;
+
+    [SerializeField, Range(0f, 1f)] protected float _IdleAlpha = .85f;
+
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -43,8 +55,28 @@ public class ActiveJoyStick : CanvasCameraBehaviour
         this._imgHandleJoy = transform.GetChild(0).GetComponent<Image>();
     }
 
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        GameSettings.OnChanged += this.ApplyLandscapeSize;
+    }
+
+    protected override void OnDisable()
+    {
+        base.OnDisable();
+        GameSettings.OnChanged -= this.ApplyLandscapeSize;
+    }
+
+    protected override void Start()
+    {
+        base.Start();
+        this.ApplyLandscapeSize();
+    }
+
     protected virtual void Update()
     {
+        if (this._IsLandscape) this.UpdateIdleLandscape();
+
         if (Input.touchCount == 0) return;
 
         if (AreaManager.Instance.LakeFishingManager.IsAutoFishing)
@@ -85,7 +117,7 @@ public class ActiveJoyStick : CanvasCameraBehaviour
             );
 
             // 👉 chỉ bên trái
-            if (localPos.y > 0)
+            if (!this.IsInJoystickZone(localPos))
                 continue;
 
             // 🟢 BEGIN
@@ -116,6 +148,94 @@ public class ActiveJoyStick : CanvasCameraBehaviour
                 }
                 break;
         }
+    }
+
+    // ================= LANDSCAPE =================
+
+    /// <summary>
+    /// Màn dọc: nửa dưới màn hình. Màn ngang: nửa bên có joystick, trừ dải trên cùng dành cho thanh thông tin.
+    /// </summary>
+    protected virtual bool IsInJoystickZone(Vector2 localPos)
+    {
+        if (!this._IsLandscape) return localPos.y <= 0;
+
+        Rect rect = (this._canvas.transform as RectTransform).rect;
+
+        bool isSide = GameSettings.JoystickOnRight ? localPos.x > 0 : localPos.x < 0;
+
+        return isSide && localPos.y < rect.height * .28f;
+    }
+
+    /// <summary>
+    /// Chưa chạm: joystick nằm mờ ở góc để người chơi biết chỗ đặt tay. Đang câu cá thì ẩn hẳn.
+    /// </summary>
+    protected virtual void UpdateIdleLandscape()
+    {
+        bool isFishing = AreaManager.Instance != null && AreaManager.Instance.LakeFishingManager.IsAutoFishing;
+
+        if (isFishing && this.isHolding) this.EndHolding();
+
+        if (this.isHolding)
+        {
+            this.SetAlpha(1f);
+            return;
+        }
+
+        this._imgBGJoy.enabled = !isFishing;
+        this._imgHandleJoy.enabled = !isFishing;
+
+        // Không chặn chạm: nhấn đúng vào hình joystick vẫn phải bắt đầu điều khiển được
+        this._imgBGJoy.raycastTarget = false;
+        this._imgHandleJoy.raycastTarget = false;
+
+        this.SetAlpha(this._IdleAlpha);
+        this._joystick.Show(this.GetHomePosition());
+    }
+
+    protected virtual Vector2 GetHomePosition()
+    {
+        Rect rect = (this._canvas.transform as RectTransform).rect;
+        float scale = Mathf.Max(.01f, this._canvas.scaleFactor);
+        Rect safe = Screen.safeArea;
+
+        float side = GameSettings.JoystickOnRight ? 1f : -1f;
+        float inset = (GameSettings.JoystickOnRight ? Screen.width - safe.xMax : safe.xMin) / scale;
+
+        return new Vector2(
+            side * (rect.width * .5f - inset - this._HomeOffset.x),
+            -rect.height * .5f + this._HomeOffset.y
+        );
+    }
+
+    protected virtual void ApplyLandscapeSize()
+    {
+        if (!this._IsLandscape || this._joystick == null) return;
+
+        float[] factors = { .8f, 1f, 1.2f };
+
+        this._joystick.SetSize(this._LandscapeSize * factors[GameSettings.JoystickSize]);
+    }
+
+    protected virtual void SetAlpha(float alpha)
+    {
+        Color background = this._imgBGJoy.color;
+        Color handle = this._imgHandleJoy.color;
+
+        if (Mathf.Approximately(background.a, alpha) && Mathf.Approximately(handle.a, alpha)) return;
+
+        background.a = alpha;
+        handle.a = alpha;
+
+        this._imgBGJoy.color = background;
+        this._imgHandleJoy.color = handle;
+    }
+
+    protected virtual void EndHolding()
+    {
+        this.activeFingerId = -1;
+        this.isHolding = false;
+        this._joystick.Hide();
+        this.ShowHideUIJoyStick(false);
     }
 
     protected virtual void ShowHideUIJoyStick(bool isShowed)

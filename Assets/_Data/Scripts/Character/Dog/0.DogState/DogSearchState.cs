@@ -34,9 +34,19 @@ public class DogSearchState : DogStateAbstract, IDogState, IDogStuckHandler
         this._SearchCenter =
             this.DogObjCtrl.DogInputData.MoveTargetPosition;
 
+        if (this.IsQuick)
+        {
+            this.EnterQuickSearch();
+            return;
+        }
+
         this.DogObjCtrl.DogInputMovement.ChangeSpeedData(
             this.StateType
         );
+
+        // Bản mới: tìm quanh nhanh hơn đi tuần
+        if (this.DogObjCtrl.DogConfig.SearchSpeed > 0f)
+            this.DogObjCtrl.DogInputMovement.ChangeSpeed(this.DogObjCtrl.DogConfig.SearchSpeed);
 
         // Search dùng layer Passive (không còn dính Solid từ Chase)
         this.DogObjCtrl.DogCollisionController.UpdateCollisionByState(
@@ -84,6 +94,12 @@ public class DogSearchState : DogStateAbstract, IDogState, IDogStuckHandler
 
         AIPath aiPath = this.DogObjCtrl.AIPath;
 
+        if (this.IsQuick)
+        {
+            this.TickQuickSearch(aiPath);
+            return;
+        }
+
         if (aiPath.pathPending)
             return;
 
@@ -96,12 +112,133 @@ public class DogSearchState : DogStateAbstract, IDogState, IDogStuckHandler
     public void Exit()
     {
         this.IsFinished = false;
+        DogPack.EndSearch(this.DogObjCtrl);
+    }
+
+    protected override void OnDisable()
+    {
+        base.OnDisable();
+        if (this.DogObjCtrl != null) DogPack.EndSearch(this.DogObjCtrl);
+    }
+
+    // =========================================================
+    // BẢN MỚI (SearchSpeed trong SO): tìm nhanh, mỗi con một hướng, rồi về nhà
+    // =========================================================
+
+    private const float POINT_GAP = 2.6f;           // hai con không tìm sát chỗ nhau hơn chừng này
+    private const float POINT_REACHED = 1.3f;
+    private const float LOOK_TIME = 0.6f;           // tới nơi thì đứng ngó hai bên chừng này giây
+    private const float BLOCKED_TIME = 0.5f;        // không nhích được chừng này giây thì coi như tới nơi
+    private const float LONG_SEARCH_TIME = 5f;      // SearchDuration dài hơn chừng này (con đánh hơi) thì tìm thêm một chỗ
+
+    // Lệch bao nhiêu độ so với hướng player vừa chạy: con đầu tiên chạy thẳng theo, các con sau tỏa ra hai bên
+    private static readonly float[] QUICK_ANGLES = { 0f, 60f, -60f, 115f, -115f, 170f, -150f, 30f, -30f };
+
+    private bool IsQuick => this.DogObjCtrl.DogConfig != null && this.DogObjCtrl.DogConfig.SearchSpeed > 0f;
+
+    private int _QuickOrder;
+    private float _QuickHeading;
+    private bool _IsLooking;
+    private float _LookTimer;
+    private float _BlockedTimer;
+    private Vector2 _LastPosition;
+
+    protected virtual void EnterQuickSearch()
+    {
+        this._QuickOrder = DogPack.StartSearch(this.DogObjCtrl);
+
+        Vector2 heading = DogPack.GetSmoothVelocity();
+        if (heading.sqrMagnitude < 1f) heading = this._SearchCenter - (Vector2)this.DogObjCtrl.transform.position;
+        this._QuickHeading = Mathf.Atan2(heading.y, heading.x) * Mathf.Rad2Deg;
+
+        this.DogObjCtrl.DogCollisionController.UpdateCollisionByState(this.StateType);
+        this.FindQuickPoint();
+    }
+
+    protected virtual void TickQuickSearch(AIPath aiPath)
+    {
+        if (this._IsLooking)
+        {
+            float half = LOOK_TIME * 0.5f;
+            bool isTurn = this._LookTimer > half && this._LookTimer - Time.deltaTime <= half;
+            this._LookTimer -= Time.deltaTime;
+
+            if (isTurn) this.LookBack();
+            if (this._LookTimer <= 0f) this.FindQuickPoint();
+            return;
+        }
+
+        Vector2 position = this.DogObjCtrl.transform.position;
+        float speed = Time.deltaTime > 0f ? (position - this._LastPosition).magnitude / Time.deltaTime : 1f;
+        this._LastPosition = position;
+        this._BlockedTimer = speed < 0.4f ? this._BlockedTimer + Time.deltaTime : 0f;
+
+        bool isReached = (this.DogObjCtrl.DogInputData.MoveTargetPosition - position).sqrMagnitude <= POINT_REACHED * POINT_REACHED;
+        if (!isReached && this._BlockedTimer < BLOCKED_TIME) return;
+
+        // Tới nơi: đứng lại ngó nghiêng
+        this._IsLooking = true;
+        this._LookTimer = LOOK_TIME;
+        this.DogObjCtrl.DogInputMovement.ChangeSpeed(0f);
+        this.DogObjCtrl.DogInputData.SetMoveTargetPosition(position);
+        this.DogObjCtrl.DogModel.Play(DogAnimationState.Idle);
+    }
+
+    protected virtual void LookBack()
+    {
+        Vector2 facing = this.DogObjCtrl.DogMovementNavigation.GetFacingDirection();
+        this.DogObjCtrl.DogModel.FaceTo((Vector2)this.DogObjCtrl.transform.position - facing);
+    }
+
+    protected virtual void FindQuickPoint()
+    {
+        this._IsLooking = false;
+        this._BlockedTimer = 0f;
+        this._LastPosition = this.DogObjCtrl.transform.position;
+
+        DogConfigSO config = this.DogObjCtrl.DogConfig;
+        int count = config.SearchDuration > LONG_SEARCH_TIME ? 3 : 2;
+
+        if (this._SearchPointCount >= count)
+        {
+            this.FinishSearch();
+            return;
+        }
+
+        for (int i = 0; i < QUICK_ANGLES.Length; i++)
+        {
+            float angle = (this._QuickHeading + QUICK_ANGLES[(this._QuickOrder + this._SearchPointCount * 2 + i) % QUICK_ANGLES.Length]) * Mathf.Deg2Rad;
+            float distance = config.SearchRadius * (i % 2 == 0 ? 1f : 0.65f);
+            Vector2 candidate = this._SearchCenter + new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * distance;
+
+            if (!this.DogObjCtrl.DogPathValidator.TryGetValidDestination(candidate, out Vector2 point)) continue;
+            if (!DogPack.IsSearchPointFree(this.DogObjCtrl, point, POINT_GAP)) continue;
+            if (InputManagerInstance.Instance != null &&
+                InputManagerInstance.Instance.CheckInsidePatrolArea(point)) continue;
+
+            this._SearchPointCount++;
+            DogPack.SetSearchPoint(this.DogObjCtrl, point);
+            this.DogObjCtrl.DogPathValidator.SetDestination(point);
+            this.DogObjCtrl.DogInputMovement.ChangeSpeed(config.SearchSpeed);
+            this.DogObjCtrl.DogModel.Play(DogAnimationState.Run);
+            return;
+        }
+
+        // Quanh đây hết chỗ để tìm: về nhà
+        this.RequestReturnHome = true;
+        this.FinishSearch();
     }
 
     // Bị kẹt: chuyển ngay sang điểm tìm kiếm tiếp theo
     public void OnStuck()
     {
         if (this.IsFinished) return;
+
+        if (this.IsQuick)
+        {
+            this.FindQuickPoint();
+            return;
+        }
 
         this.FindNextDestination();
     }

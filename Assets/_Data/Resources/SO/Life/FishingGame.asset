@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc77098a8a0c9a944ac7b078c31a66c5, type: 3}
+  m_Name: FishingGame
+  m_EditorClassIdentifier: 
+  Fishes:
+  - {fileID: 11400000, guid: e7ac438f870f00146abc953287e6c3fa, type: 2}
+  - {fileID: 11400000, guid: d6553f3436d9ed042aed260c6ecf6799, type: 2}
+  - {fileID: 11400000, guid: d9049124e3662154c8a032de6de311f3, type: 2}
+  - {fileID: 11400000, guid: b281a6e0af53bf140892fde9292835ce, type: 2}
+  - {fileID: 11400000, guid: 99536063cd5098143a1068b5604e65e3, type: 2}
+  - {fileID: 11400000, guid: 6ce54dd1293d75a489ee007d35942b3c, type: 2}
+  - {fileID: 11400000, guid: a98c08998a1e901428390830c4257cb5, type: 2}
+  - {fileID: 11400000, guid: 83f52a77972842243ac79cf0f66eefda, type: 2}
+  - {fileID: 11400000, guid: 6f0c3e7b97b21574b874e96e95f82719, type: 2}
+  - {fileID: 11400000, guid: 3ab21d7f1be2e3c4bb3b85621a6e8814, type: 2}
+  WaitScale: 0.7
+  BigChance: 0.3
+  RareChance: 0.01
+  BaitCasts: 5
+  BaitWaitScale: 0.5
+  BaitRareChance: 0.05
+  Nibbles: {x: 1, y: 3}
+  NibbleTime: 0.5
+  NibbleGap: {x: 0.9, y: 1.9}
+  BiteTime: 1.25
+  RetryWait: {x: 4, y: 8}
+  HaulSpeed: 0.24
+  SlipSpeed: 0.05
+  TiredTime: {x: 1.1, y: 2}
+  StruggleTime: {x: 0.8, y: 1.5}
+  StrainSpeed: 1.55
+  HoldStrain: 0.16
+  RelaxSpeed: 0.55
+  SuperRodScale: 0.45

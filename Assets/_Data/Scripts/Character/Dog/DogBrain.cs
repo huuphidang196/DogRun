@@ -18,6 +18,9 @@ public class DogBrain : DogCtrlAbstract
     [SerializeField] protected DogState _current_DogState;
     public DogState CurrentState => this._current_DogState;
 
+    /// <summary>Đổi State: (State cũ, State mới). Tiếng chó và dấu trên đầu nghe sự kiện này.</summary>
+    public event Action<DogState, DogState> OnStateChanged;
+
     #region Wander
 
     // Dự phòng khi thiếu DogConfigSO (thông số chính nằm trong SO, nhóm Idle)
@@ -44,7 +47,7 @@ public class DogBrain : DogCtrlAbstract
 
     #region Return Home
 
-    // Về nhà bắt buộc (Player vào ruộng, hoặc Search hết điểm hợp lệ):
+    // Về nhà bắt buộc (Player vào khu đặc biệt, hoặc Search hết điểm hợp lệ):
     // giữ ReturnHome cho tới khi tới nhà, trừ khi thấy Player hoặc nhận Alarm.
     private bool _forceReturnHome;
 
@@ -69,6 +72,7 @@ public class DogBrain : DogCtrlAbstract
         this._hasSearchedForCurrentTarget = false;
         this._forceReturnHome = false;
         this._wasSleeping = false;
+        this._GiveUpUntil = 0f;
 
         this.ResetWander();
     }
@@ -121,6 +125,8 @@ public class DogBrain : DogCtrlAbstract
         if (newState == _currentIState || newState == null)
             return;
 
+        DogState oldState = this._current_DogState;
+
         _currentIState?.Exit();
 
         _currentIState = newState;
@@ -128,6 +134,8 @@ public class DogBrain : DogCtrlAbstract
         this._current_DogState = _currentIState.StateType;
 
         _currentIState.Enter();
+
+        this.OnStateChanged?.Invoke(oldState, this._current_DogState);
 
         // Đổi State: đo kẹt lại từ đầu
         this.DogObjCtrl.DogStuckDetector?.ResetDetector();
@@ -229,6 +237,15 @@ public class DogBrain : DogCtrlAbstract
             return;
         }
 
+        // Đang giữa cú vồ (gầm, nhảy tới, đứng thở): làm cho xong rồi mới tính tiếp.
+        // Bản cũ không có cú vồ nên IsBusy luôn là false.
+        if (this._currentIState is DogAttackState attackState &&
+            attackState.IsBusy &&
+            !AreaManager.IsPlayerInDogFreeArea())
+        {
+            return;
+        }
+
         // 2. Sleep (chỉ với chó có DogSleepingAbility, chỉ ngủ trong PatrolArea)
         // Chu kỳ: Sleep -> Patrol -> Idle -> Sleep ... (khi không phát hiện Player)
         DogSleepingAbility sleeping = this.DogObjCtrl.DogAbilityBase as DogSleepingAbility;
@@ -262,28 +279,38 @@ public class DogBrain : DogCtrlAbstract
             }
         }
 
-        Vector3 pos = this.DogObjCtrl.transform.position;
-        // 3. Return Home
-        if (pos.y < -2f || FarmingPlantManager.Instance != null && FarmingPlantManager.Instance.CheckPlayerInPlot())
+        // 3. Return Home: Player vào hoặc tới gần khu đặc biệt (chợ, bến câu cá, ruộng của Player).
+        // Không phải mất dấu Player: trường hợp đó do Search (bước 8) xử lý. Danh sách khu nằm ở AreaManager.
+        if (AreaManager.IsPlayerInDogFreeArea())
         {
             inputData.ClearTarget();
             inputData.ClearAlarm();
 
-            // Bỏ cuộc truy đuổi hoàn toàn: Player rời ruộng thì không Search lại
+            // Bỏ cuộc truy đuổi hoàn toàn: Player rời khu đó thì không Search lại
             this._hasDetectedTarget = false;
             this._hasSearchedForCurrentTarget = false;
 
-            // Về tới nhà mới thôi, kể cả khi Player đã rời ruộng
-            this._forceReturnHome = true;
+            this._GiveUpUntil = 0f;
 
-            this.ChangeState(this.GetState(DogState.ReturnHome));
-            return;
+            // Đang ở ngoài thì về nhà, tới nơi mới thôi, kể cả khi Player đã rời khu đó.
+            // Chó đang ở sẵn trong sân thì cứ đi tuần như thường.
+            if (!isInsidePatrolArea)
+            {
+                this._forceReturnHome = true;
+
+                this.ChangeState(this.GetState(DogState.ReturnHome));
+                return;
+            }
         }
 
+        // Bản mới: đuổi ra xa sân quá thì bỏ cuộc
+        if (this.ProcessLeash(inputData, isInsidePatrolArea)) return;
+
         // 4. Attack
+        // Bản mới: chưa tới lượt vồ thì vẫn chạy kèm bên cạnh
         if (inputData.VisionLevel == VisionLevel.Attack)
         {
-            this.ChangeState(this.GetState(DogState.Attack));
+            this.ChangeState(this.GetState(DogPack.CanAttack(this.DogObjCtrl) ? DogState.Attack : DogState.Chase));
             return;
         }
 
@@ -414,12 +441,68 @@ public class DogBrain : DogCtrlAbstract
     }
 
     // =========================================================
+    // LEASH (LeashDistance trong DogConfigSO, 0 = không giới hạn)
+    // =========================================================
+
+    private float _GiveUpUntil;
+
+    protected virtual bool ProcessLeash(DogInputData inputData, bool isInsidePatrolArea)
+    {
+        DogConfigSO config = this.DogObjCtrl.DogConfig;
+
+        if (config == null || config.LeashDistance <= 0f) return false;
+
+        if (isInsidePatrolArea)
+        {
+            this._GiveUpUntil = 0f;
+            return false;
+        }
+
+        // Player còn ở ngay trong tầm đuổi thì không bỏ cuộc, đang về mà gặp lại ở gần cũng quay ra đuổi tiếp
+        if (inputData.HasTarget &&
+            Vector2.Distance(this.DogObjCtrl.transform.position, inputData.Target.position) <= config.ChaseRange)
+        {
+            this._GiveUpUntil = 0f;
+            return false;
+        }
+
+        if (Time.time >= this._GiveUpUntil)
+        {
+            PolygonCollider2D area = InputManagerInstance.Instance.PatrolArea;
+            if (area == null) return false;
+
+            Vector2 position = this.DogObjCtrl.transform.position;
+            float leash = config.LeashDistance * DogYard.LeashScale;
+
+            if ((area.ClosestPoint(position) - position).sqrMagnitude <= leash * leash)
+            {
+                return false;
+            }
+
+            this._GiveUpUntil = Time.time + config.GiveUpTime;
+        }
+
+        inputData.ClearTarget();
+        inputData.ClearAlarm();
+
+        this._hasDetectedTarget = false;
+        this._hasSearchedForCurrentTarget = false;
+        this._forceReturnHome = true;
+
+        this.ChangeState(this.GetState(DogState.ReturnHome));
+        return true;
+    }
+
+    // =========================================================
     // RETURN HOME
     // =========================================================
 
     protected virtual bool HasArrivedHome(DogInputData inputData)
     {
         if (this._current_DogState != DogState.ReturnHome) return false;
+
+        // Đang đi vòng để thoát kẹt: tới điểm vòng chưa phải là tới nhà
+        if (this._currentIState is DogReturnHomeState returnHome && returnHome.IsDetouring) return false;
 
         AIPath aiPath = this.DogObjCtrl.AIPath;
 
@@ -484,8 +567,8 @@ public class DogBrain : DogCtrlAbstract
 
         _wanderTimer_State += Time.deltaTime;
 
-        if (_wanderTimer_State <
-            this.DogObjCtrl.DogConfig.StunDuration)
+        DogReceiver receiver = this.DogObjCtrl.DogReceiver;
+        if (_wanderTimer_State < (receiver.IsChewing ? receiver.ChewTime : this.DogObjCtrl.DogConfig.StunDuration))
             return;
 
         this.DogObjCtrl.DogReceiver.ExitStunState();
@@ -520,12 +603,20 @@ public class DogBrain : DogCtrlAbstract
 
         if (this.DogObjCtrl.DogReceiver.IsStun) return;
 
+        // Bản mới: tiếng sủa của con kia không vang tới đây (sender rỗng là báo động do lấy đồ, DogYard đã lọc sẵn)
+        float reach = sender != null && sender.DogConfig != null ? sender.DogConfig.AlarmReach : 0f;
+        if (reach > 0f &&
+            Vector2.Distance(sender.transform.position, this.DogObjCtrl.transform.position) > reach) return;
+
         // Chỉ chó chưa có target mới nhận Alarm
         // (chó đang Chase theo Alarm vẫn nhận để cập nhật vị trí mới)
         if (this.DogObjCtrl.DogInputData.HasTarget) return;
 
-        // Chó ở trong PatrolArea bỏ qua Alarm.
-        if (this.DogObjCtrl.DogInputMovement.CheckInsidePatrolArea())
+        // Chó ở trong PatrolArea bỏ qua Alarm, trừ con bật HearAlarmAtHome trong SO.
+        DogConfigSO config = this.DogObjCtrl.DogConfig;
+        bool isHearAtHome = config != null && config.HearAlarmAtHome;
+
+        if (!isHearAtHome && this.DogObjCtrl.DogInputMovement.CheckInsidePatrolArea())
             return;
 
         this.DogObjCtrl.DogInputData.SetAlarmPosition(alarmPosition);

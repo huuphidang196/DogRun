@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 614491762d3fda14b970eddcd425bc79, type: 3}
+  m_Name: 21_mem_dog_alarm
+  m_EditorClassIdentifier: 
+  Id: mem_dog_alarm
+  Order: 21
+  Icon: {fileID: 3877548236124499820, guid: 4ca98e62f655e5f438c959acc1335c20, type: 3}
+  TitleKey: mem_dog_alarm
+  TextKey: mem_dog_alarm.text
+  HintKey: mem_dog_alarm.hint

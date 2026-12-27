@@ -31,6 +31,29 @@ public class UITypeItemButtonThrowParent : UITypeItemButtonParent
         this._UIBottomThrowManager = GetComponentInParent<UIBottomThrowManager>();
     }
 
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        Life.OnChanged += this.RefreshSkin;
+    }
+
+    protected override void OnDisable()
+    {
+        base.OnDisable();
+        Life.OnChanged -= this.RefreshSkin;
+    }
+
+    private Sprite _ShownSkin;
+
+    // Vừa đổi kiểu dép trong cửa hàng
+    protected virtual void RefreshSkin()
+    {
+        if (this._ShownSkin == SlipperSkin.Current || PlayerWeaponSpawner.Instance == null) return;
+
+        this._ShownSkin = SlipperSkin.Current;
+        if (this._CurrentSelected == ItemType.Slipper) this.SelectItem(ItemType.Slipper);
+    }
+
     // 👉 Được gọi từ UnityEvent OnClick của mỗi button trong Inspector
     public override void SelectItem(ItemType type)
     {
@@ -53,9 +76,32 @@ public class UITypeItemButtonThrowParent : UITypeItemButtonParent
     {
         if (type == ItemType.None || type == ItemType.Fish) return null;
 
-        if (type == ItemType.Slipper) return this._Sprites_Throw_Item[0];
+        // Kiểu dép đang dùng thì hiện luôn trên nút ném
+        if (type == ItemType.Slipper && SlipperSkin.Current != null) return SlipperSkin.Current;
 
-        return this._Sprites_Throw_Item[1];
+        int index = System.Array.IndexOf(_Order, type);
+        return index >= 0 && index < this._Sprites_Throw_Item.Count ? this._Sprites_Throw_Item[index] : this._Sprites_Throw_Item[1];
+    }
+
+    // Thứ tự đổi món. Scene cũ chỉ có hai hình (dép, chuối) thì chỉ đổi qua lại hai món đó
+    private static readonly ItemType[] _Order = { ItemType.Slipper, ItemType.Banana, ItemType.Bone, ItemType.RattleDrum };
+
+    /// <summary>Món kế tiếp còn trong túi. Không còn món nào khác thì trả về món kia trong cặp dép, chuối.</summary>
+    public virtual ItemType GetNextItem(ItemType current)
+    {
+        ItemType fallback = current == ItemType.Slipper ? ItemType.Banana : ItemType.Slipper;
+        if (PlayerCtrl.Instance == null) return fallback;
+
+        int count = Mathf.Min(_Order.Length, this._Sprites_Throw_Item.Count);
+        int from = Mathf.Max(0, System.Array.IndexOf(_Order, current));
+
+        for (int i = 1; i < count; i++)
+        {
+            ItemType next = _Order[(from + i) % count];
+            if (PlayerCtrl.Instance.PlayerInventory.HasItem(next)) return next;
+        }
+
+        return fallback;
     }
 
    

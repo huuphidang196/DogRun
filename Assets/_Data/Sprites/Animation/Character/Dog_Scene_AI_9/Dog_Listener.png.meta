@@ -1,0 +1,1409 @@
+fileFormatVersion: 2
+guid: e9080cbbd711936418a9aaf525e19422
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 452
+        width: 178
+        height: 170
+      alignment: 9
+      pivot: {x: 0.45665, y: 0.46946}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bdc24e36c20aa30800000000000000
+      internalID: 4224425258015054662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 633
+        width: 181
+        height: 174
+      alignment: 9
+      pivot: {x: 0.46597, y: 0.45822}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d115aef634344ed0800000000000000
+      internalID: -2430760488068116012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 628
+        width: 179
+        height: 179
+      alignment: 9
+      pivot: {x: 0.47403, y: 0.44489}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b452f5c9bffefc230800000000000000
+      internalID: 3661408886014813515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 629
+        width: 178
+        height: 178
+      alignment: 9
+      pivot: {x: 0.48957, y: 0.44749}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addce40b71c367c30800000000000000
+      internalID: 4356735761967402458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 632
+        width: 179
+        height: 175
+      alignment: 9
+      pivot: {x: 0.46264, y: 0.45258}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31042cf18b9e7a2e0800000000000000
+      internalID: -2114464523011080173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 451
+        width: 183
+        height: 171
+      alignment: 9
+      pivot: {x: 0.46645, y: 0.4666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa89fb53c4eb98d70800000000000000
+      internalID: 9045970561078892714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 452
+        width: 182
+        height: 170
+      alignment: 9
+      pivot: {x: 0.46621, y: 0.47245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a96164bf87fa4e0800000000000000
+      internalID: -1968221491529606502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 633
+        width: 182
+        height: 174
+      alignment: 9
+      pivot: {x: 0.47041, y: 0.45529}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff24e9506918e9b0800000000000000
+      internalID: -5050759080480329730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 297
+        width: 187
+        height: 150
+      alignment: 9
+      pivot: {x: 0.51297, y: 0.53122}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fac3f968fe7ac00800000000000000
+      internalID: 911960811042025254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 298
+        width: 181
+        height: 149
+      alignment: 9
+      pivot: {x: 0.50085, y: 0.53491}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7292d57fd1e949990800000000000000
+      internalID: -7380100037812082393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 294
+        width: 180
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5008, y: 0.52376}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c1e609ab31c750800000000000000
+      internalID: 6323400948955858692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 465
+        width: 182
+        height: 157
+      alignment: 9
+      pivot: {x: 0.48385, y: 0.50668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1950eaa8d7ae55460800000000000000
+      internalID: 7229942601731671441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 142
+        width: 187
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5019, y: 0.51125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ecaf11765d6b990800000000000000
+      internalID: -7370469101485240741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 294
+        width: 181
+        height: 153
+      alignment: 9
+      pivot: {x: 0.48559, y: 0.52042}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d394003c7318dda40800000000000000
+      internalID: 5394610005154482493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 292
+        width: 180
+        height: 155
+      alignment: 9
+      pivot: {x: 0.48693, y: 0.51346}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d768460ea8797c30800000000000000
+      internalID: 4357646803282716624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 465
+        width: 181
+        height: 157
+      alignment: 9
+      pivot: {x: 0.49244, y: 0.50668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfae590a3300f9ad0800000000000000
+      internalID: -2693433830406755589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 12
+        width: 215
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5252, y: 0.38677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbbe1bf6a7d1dd20800000000000000
+      internalID: 3301657114016922619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 291
+        width: 205
+        height: 156
+      alignment: 9
+      pivot: {x: 0.52511, y: 0.50756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b455f7d36ee1ae70800000000000000
+      internalID: 9124836432621687991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 464
+        width: 190
+        height: 158
+      alignment: 9
+      pivot: {x: 0.48728, y: 0.50038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb91baa8768f38cd0800000000000000
+      internalID: -2556927039824520770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 294
+        width: 192
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49309, y: 0.45634}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cd8496894bec580800000000000000
+      internalID: -8804901654768329643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 141
+        width: 191
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5004, y: 0.40574}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4884bf59ffbc79110800000000000000
+      internalID: 1267706118721456260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 632
+        width: 196
+        height: 175
+      alignment: 9
+      pivot: {x: 0.49396, y: 0.45806}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3234b4ec8c7c0640800000000000000
+      internalID: 5047546226949763642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 629
+        width: 204
+        height: 178
+      alignment: 9
+      pivot: {x: 0.49952, y: 0.44933}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74781091cbbcbec0800000000000000
+      internalID: -3549755966254189446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 631
+        width: 214
+        height: 176
+      alignment: 9
+      pivot: {x: 0.51122, y: 0.44909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03023ee1098d049f0800000000000000
+      internalID: -486150646250921936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 145
+        width: 214
+        height: 144
+      alignment: 9
+      pivot: {x: 0.47641, y: 0.55408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d355a1257b2a25f30800000000000000
+      internalID: 4562888280719906109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 150
+        width: 209
+        height: 139
+      alignment: 9
+      pivot: {x: 0.46973, y: 0.57454}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a707297ce6c911a80800000000000000
+      internalID: -8497839022262816646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 141
+        width: 201
+        height: 148
+      alignment: 9
+      pivot: {x: 0.46883, y: 0.53565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30804d9748c64e3e0800000000000000
+      internalID: -2025374616174458877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 10
+        width: 234
+        height: 129
+      alignment: 9
+      pivot: {x: 0.50479, y: 0.43667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b853db25b1a2810800000000000000
+      internalID: 1741234248107789092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 146
+        width: 233
+        height: 143
+      alignment: 9
+      pivot: {x: 0.46339, y: 0.45239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc416b02933c2540800000000000000
+      internalID: 4984415589941464269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 449
+        width: 206
+        height: 173
+      alignment: 9
+      pivot: {x: 0.49362, y: 0.45935}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cced2f72a3847c60800000000000000
+      internalID: 7815015987336309952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 292
+        width: 211
+        height: 155
+      alignment: 9
+      pivot: {x: 0.46836, y: 0.51297}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c6570ae8d17a940800000000000000
+      internalID: 5307243184294030467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 291
+        width: 213
+        height: 156
+      alignment: 9
+      pivot: {x: 0.46781, y: 0.51248}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bbc025502473e60800000000000000
+      internalID: 7941889058509994831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 815
+        width: 187
+        height: 203
+      alignment: 9
+      pivot: {x: 0.50817, y: 0.39126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3908d1387a424c2c0800000000000000
+      internalID: -4412361433038356333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 624
+        width: 179
+        height: 183
+      alignment: 9
+      pivot: {x: 0.49688, y: 0.40684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d84775765de8790800000000000000
+      internalID: -7525843287463916257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 459
+        width: 189
+        height: 163
+      alignment: 9
+      pivot: {x: 0.44313, y: 0.49112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afc1a4be059db1b0800000000000000
+      internalID: -5639187268005408858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 819
+        width: 199
+        height: 199
+      alignment: 9
+      pivot: {x: 0.50294, y: 0.37343}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b5d85e029463240800000000000000
+      internalID: 4771081260884646803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 809
+        width: 201
+        height: 209
+      alignment: 9
+      pivot: {x: 0.50125, y: 0.37945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79778bdb2ba7fa90800000000000000
+      internalID: -7280162067766085254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 824
+        width: 190
+        height: 194
+      alignment: 9
+      pivot: {x: 0.50207, y: 0.41179}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceba740872a30ab10800000000000000
+      internalID: 1990654976628075500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 625
+        width: 181
+        height: 182
+      alignment: 9
+      pivot: {x: 0.49956, y: 0.43722}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe977b6a31034000800000000000000
+      internalID: 18860173862346488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 814
+        width: 186
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5142, y: 0.39152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f7461e1d84eb730800000000000000
+      internalID: 4016727983927885644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 152
+        width: 209
+        height: 137
+      alignment: 9
+      pivot: {x: 0.48192, y: 0.57958}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8fd993fd5183d40800000000000000
+      internalID: 5564221388104792283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 10
+        width: 211
+        height: 129
+      alignment: 9
+      pivot: {x: 0.48988, y: 0.61704}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cc14ff600993da0800000000000000
+      internalID: -5964577871748805563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 154
+        width: 209
+        height: 135
+      alignment: 9
+      pivot: {x: 0.49332, y: 0.58954}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c06004b191ce71c0800000000000000
+      internalID: -4503949745789574968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 7
+        width: 217
+        height: 132
+      alignment: 9
+      pivot: {x: 0.4849, y: 0.60091}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330acd26cdcb71310800000000000000
+      internalID: 1375775865922428979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 151
+        width: 212
+        height: 138
+      alignment: 9
+      pivot: {x: 0.47956, y: 0.57866}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3c28243886fb6b0800000000000000
+      internalID: -5278385325289061398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 8
+        width: 214
+        height: 131
+      alignment: 9
+      pivot: {x: 0.48693, y: 0.6062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7cf0f8967ac7500800000000000000
+      internalID: 395374939115341755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 5
+        width: 209
+        height: 134
+      alignment: 9
+      pivot: {x: 0.48434, y: 0.59055}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2b649214e2c8f90800000000000000
+      internalID: -6950129267539266847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 7
+        width: 211
+        height: 132
+      alignment: 9
+      pivot: {x: 0.47944, y: 0.60091}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d914c76e16eac6440800000000000000
+      internalID: 4930507427565814173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_00
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 452
+        width: 203
+        height: 170
+      alignment: 9
+      pivot: {x: 0.48839, y: 0.46624}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda9101ef855e9190800000000000000
+      internalID: -7953825815446054180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_01
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 826
+        width: 194
+        height: 192
+      alignment: 9
+      pivot: {x: 0.50615, y: 0.41332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a33604ba9b90da0800000000000000
+      internalID: -5978042885186831789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_02
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 832
+        width: 195
+        height: 186
+      alignment: 9
+      pivot: {x: 0.51154, y: 0.42972}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89d63fdac36adc00800000000000000
+      internalID: 926162396357515659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_03
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 832
+        width: 200
+        height: 186
+      alignment: 9
+      pivot: {x: 0.51149, y: 0.42678}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda18e76a1307fca0800000000000000
+      internalID: -5983310167991117091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_04
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 833
+        width: 195
+        height: 185
+      alignment: 9
+      pivot: {x: 0.51235, y: 0.43256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c434a905cd2bda40800000000000000
+      internalID: 5393955302999864518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_05
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 822
+        width: 193
+        height: 196
+      alignment: 9
+      pivot: {x: 0.51901, y: 0.40574}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87eb58192fdecee0800000000000000
+      internalID: -1238807479884978291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_06
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 465
+        width: 209
+        height: 157
+      alignment: 9
+      pivot: {x: 0.48331, y: 0.50574}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05956d1a86e3f500800000000000000
+      internalID: 428939870403400973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Listener_07
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 293
+        width: 210
+        height: 154
+      alignment: 9
+      pivot: {x: 0.48271, y: 0.51389}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74ab461fa26bc5a0800000000000000
+      internalID: -6499993133046324101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Listener_00: 4562888280719906109
+      Attack_Listener_01: -8497839022262816646
+      Attack_Listener_02: -2025374616174458877
+      Attack_Listener_03: 1741234248107789092
+      Attack_Listener_04: 4984415589941464269
+      Attack_Listener_05: 7815015987336309952
+      Attack_Listener_06: 5307243184294030467
+      Attack_Listener_07: 7941889058509994831
+      Attack_Listener_08: 8122574169883851598
+      Attack_Listener_09: 987038002870091524
+      Attack_Listener_10: 5965071157632131649
+      Attack_Listener_11: -5767805214381341941
+      Attack_Listener_12: 4892226440911817304
+      Attack_Listener_13: -9025389166898702328
+      Attack_Listener_14: -1591974458827478145
+      Attack_Listener_15: 5765169049254130887
+      Idle_Listener_00: 4224425258015054662
+      Idle_Listener_01: -2430760488068116012
+      Idle_Listener_02: 3661408886014813515
+      Idle_Listener_03: 4356735761967402458
+      Idle_Listener_04: -2114464523011080173
+      Idle_Listener_05: 9045970561078892714
+      Idle_Listener_06: -1968221491529606502
+      Idle_Listener_07: -5050759080480329730
+      Idle_Listener_08: -8557168484676658842
+      Idle_Listener_09: -366631083227708754
+      Idle_Listener_10: 7864886127202463786
+      Idle_Listener_11: 1437477143285441228
+      Idle_Listener_12: 1662095111128886005
+      Idle_Listener_13: 3301727678097594342
+      Idle_Listener_14: 9009497986154140099
+      Idle_Listener_15: -1837782656834335609
+      Idle_Listener_16: -4585115437002423868
+      Idle_Listener_17: -5807461494813210262
+      Idle_Listener_18: -3642502345204668853
+      Idle_Listener_19: -520967047184925275
+      Idle_Listener_20: 1192186463737290348
+      Idle_Listener_21: -6910557863536025449
+      Idle_Listener_22: -4833761884085282046
+      Idle_Listener_23: 4082766226964515474
+      Run_Listener_00: 3301657114016922619
+      Run_Listener_01: 9124836432621687991
+      Run_Listener_02: -2556927039824520770
+      Run_Listener_03: -8804901654768329643
+      Run_Listener_04: 1267706118721456260
+      Run_Listener_05: 5047546226949763642
+      Run_Listener_06: -3549755966254189446
+      Run_Listener_07: -486150646250921936
+      Run_Listener_08: 1326484439878745053
+      Run_Listener_09: 5057208171630195474
+      Run_Listener_10: -5980867700130541115
+      Run_Listener_11: -7407427987239288575
+      Search_Listener_00: 5564221388104792283
+      Search_Listener_01: -5964577871748805563
+      Search_Listener_02: -4503949745789574968
+      Search_Listener_03: 1375775865922428979
+      Search_Listener_04: -5278385325289061398
+      Search_Listener_05: 395374939115341755
+      Search_Listener_06: -6950129267539266847
+      Search_Listener_07: 4930507427565814173
+      Search_Listener_08: 5805890748578489009
+      Search_Listener_09: 5820424764521721884
+      Search_Listener_10: 4674952822317130968
+      Search_Listener_11: -9186675333123425485
+      Special_Listener_00: -7953825815446054180
+      Special_Listener_01: -5978042885186831789
+      Special_Listener_02: 926162396357515659
+      Special_Listener_03: -5983310167991117091
+      Special_Listener_04: 5393955302999864518
+      Special_Listener_05: -1238807479884978291
+      Special_Listener_06: 428939870403400973
+      Special_Listener_07: -6499993133046324101
+      Special_Listener_08: -317551453913865903
+      Special_Listener_09: -7729313184758497701
+      Special_Listener_10: -8538959706526768205
+      Special_Listener_11: 2465453923170673839
+      Special_Listener_12: 2026620634976249662
+      Special_Listener_13: -2776768342363368704
+      Special_Listener_14: 6170820806037874024
+      Special_Listener_15: -4363774789661432463
+      Stun_Listener_00: -4412361433038356333
+      Stun_Listener_01: -7525843287463916257
+      Stun_Listener_02: -5639187268005408858
+      Stun_Listener_03: 4771081260884646803
+      Stun_Listener_04: -7280162067766085254
+      Stun_Listener_05: 1990654976628075500
+      Stun_Listener_06: 18860173862346488
+      Stun_Listener_07: 4016727983927885644
+      Stun_Listener_08: -50763317401865389
+      Stun_Listener_09: -3752926956113336534
+      Stun_Listener_10: 4758360801358924394
+      Stun_Listener_11: -4941350808455773110
+      Stun_Listener_12: -7708067646677396939
+      Stun_Listener_13: 8881512394194750679
+      Walk_Listener_00: 911960811042025254
+      Walk_Listener_01: -7380100037812082393
+      Walk_Listener_02: 6323400948955858692
+      Walk_Listener_03: 7229942601731671441
+      Walk_Listener_04: -7370469101485240741
+      Walk_Listener_05: 5394610005154482493
+      Walk_Listener_06: 4357646803282716624
+      Walk_Listener_07: -2693433830406755589
+      Walk_Listener_08: -6073406340938364809
+      Walk_Listener_09: -5099775229090795201
+      Walk_Listener_10: 5484039921171858218
+      Walk_Listener_11: 7078399751385231610
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

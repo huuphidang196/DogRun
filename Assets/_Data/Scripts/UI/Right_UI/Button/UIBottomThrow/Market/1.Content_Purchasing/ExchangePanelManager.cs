@@ -23,6 +23,18 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
     [SerializeField] private Button _ButtonConfirm;
     [SerializeField] private Button _ButtonClose;
 
+    [Header("Landscape (để trống nếu không dùng)")]
+    [SerializeField] private TMP_Text _TextConfirm;             // chữ trên nút xác nhận: MUA / BÁN
+    [SerializeField] private Image _ImageConfirm;
+    [SerializeField] private Image _ImageModeRibbon;
+    [SerializeField] private Sprite _SpriteConfirmBuy, _SpriteConfirmSell;
+    [SerializeField] private Sprite _SpriteRibbonBuy, _SpriteRibbonSell;
+    [SerializeField] private TMP_Text _TextHave;                // "Đang có: 3"
+    [SerializeField] private TMP_Text _TextNote;                // món này để làm gì (để trống nếu không dùng)
+    [SerializeField] private Color _ColorSuccess = Color.green;
+    [SerializeField] private Color _ColorFail = Color.red;
+    [SerializeField] private ItemIconSetSO _IconSet;            // bộ hình riêng của giao diện này
+
     private ItemExchangeDataSO _CurrentItem;
     private ExchangeMode _CurrentMode;
     private int _Amount = 1;
@@ -252,10 +264,14 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
         int unitPrice = GetUnitPrice();
 
         if (_ItemIcon != null)
-            _ItemIcon.sprite = _CurrentItem.Icon;
+            _ItemIcon.sprite = _IconSet != null
+                ? _IconSet.Get(_CurrentItem.ItemType, _CurrentItem.Icon)
+                : _CurrentItem.Icon;
 
         if (_ItemName != null)
-            _ItemName.text = _CurrentItem.ItemName_Vie;
+            _ItemName.text = LanguageManager.Current == GameLanguage.English
+                ? _CurrentItem.ItemName_Eng
+                : _CurrentItem.ItemName_Vie;
 
         if (_TextExchangeMode != null)
         {
@@ -263,6 +279,8 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
                 ? "MUA"
                 : "BÁN";
         }
+
+        this.RefreshLandscapeUI();
 
         if (_UnitPrice != null)
             _UnitPrice.text = unitPrice.ToString();
@@ -278,10 +296,40 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
         RefreshButtonState();
     }
 
+    /// <summary>
+    /// Mua: nút và dải tiêu đề màu xanh lá. Bán: màu cam. Kèm số lượng đang có trong kho.
+    /// </summary>
+    protected virtual void RefreshLandscapeUI()
+    {
+        bool isBuy = _CurrentMode == ExchangeMode.Buy;
+
+        if (_TextConfirm != null)
+        {
+            string mode = LanguageManager.Get(isBuy ? "shop.buy" : "shop.sell");
+
+            _TextConfirm.text = mode;
+            if (_TextExchangeMode != null) _TextExchangeMode.text = mode;
+        }
+
+        if (_ImageConfirm != null) _ImageConfirm.sprite = isBuy ? _SpriteConfirmBuy : _SpriteConfirmSell;
+        if (_ImageModeRibbon != null) _ImageModeRibbon.sprite = isBuy ? _SpriteRibbonBuy : _SpriteRibbonSell;
+
+        if (_TextHave != null && PlayerCtrl.Instance != null)
+        {
+            int amount = PlayerCtrl.Instance.PlayerInventory.GetAmount(_CurrentItem.ItemType);
+
+            _TextHave.text = string.Format(LanguageManager.Get("shop.have"), amount);
+        }
+
+        // Dòng nói món này để làm gì
+        if (_TextNote != null)
+            _TextNote.text = string.IsNullOrEmpty(_CurrentItem.NoteKey) ? "" : LanguageManager.Get(_CurrentItem.NoteKey);
+    }
+
     protected virtual int GetUnitPrice()
     {
         return _CurrentMode == ExchangeMode.Buy
-            ? _CurrentItem.BuyPrice
+            ? DayEffects.GetBuyPrice(_CurrentItem)
             : _CurrentItem.SellPrice;
     }
 
@@ -293,7 +341,7 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
 
         // Plus: Không cho vượt giới hạn int.
         if (_ButtonPlus != null)
-            _ButtonPlus.interactable = _Amount < int.MaxValue;
+            _ButtonPlus.interactable = _Amount < (_CurrentMode == ExchangeMode.Buy && _CurrentItem != null && _CurrentItem.MaxOwn > 0 ? _CurrentItem.MaxOwn : int.MaxValue);
 
         if (_ButtonConfirm == null || _CurrentItem == null)
             return;
@@ -324,18 +372,33 @@ public class ExchangePanelManager : ContentPurchasingManagerAbstract
         if (success)
         {
             this.ShowExchangeNotify(
-                "Giao dịch của bạn được thực hiện thành công!",
-                Color.green
+                LanguageManager.Get("shop.ok"),
+                this._ColorSuccess
             );
+
+            this.RefreshLandscapeUI();
 
             Debug.Log("Giao dịch thành công!");
             return;
         }
 
-        this.ShowExchangeNotify(this._CurrentMode == ExchangeMode.Buy? "Số tiền không đủ để thực hiện giao dịch!" : "Hàng hóa không đủ để thực hiện giao dịch!"
-            , Color.red
-        );
+        this.ShowExchangeNotify(LanguageManager.Get(this.GetFailKey()), this._ColorFail);
 
         Debug.Log("Giao dịch thất bại!");
+    }
+
+    /// <summary>
+    /// Vật phẩm chưa có ItemDefinition trong kho thì không mua được dù đủ tiền: báo đúng lý do thay vì báo thiếu tiền.
+    /// </summary>
+    protected virtual string GetFailKey()
+    {
+        if (PlayerCtrl.Instance.PlayerInventory.GetItemDateByType(_CurrentItem.ItemType) == null)
+            return "shop.soon";
+
+        if (this._CurrentMode == ExchangeMode.Buy && this._CurrentItem.MaxOwn > 0 &&
+            PlayerCtrl.Instance.PlayerInventory.GetAmount(this._CurrentItem.ItemType) >= this._CurrentItem.MaxOwn)
+            return "shop.enough";
+
+        return this._CurrentMode == ExchangeMode.Buy ? "shop.nomoney" : "shop.nogoods";
     }
 }

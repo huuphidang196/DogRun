@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 614491762d3fda14b970eddcd425bc79, type: 3}
+  m_Name: 25_mem_job_tyre
+  m_EditorClassIdentifier: 
+  Id: mem_job_tyre
+  Order: 25
+  Icon: {fileID: 391545339797169907, guid: cf6349a5a3e3b664c88d7278f7e72d9f, type: 3}
+  TitleKey: mem_job_tyre
+  TextKey: mem_job_tyre.text
+  HintKey: mem_job_tyre.hint

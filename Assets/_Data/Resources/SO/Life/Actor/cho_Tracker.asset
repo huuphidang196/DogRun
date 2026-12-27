@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4983225c769f54c48b3e4d3ce69eb5b3, type: 3}
+  m_Name: cho_Tracker
+  m_EditorClassIdentifier: 
+  Id: cho_Tracker
+  Idle:
+  - {fileID: 3389609535683291084, guid: 3f2538b54526eac42b0ce1e5ccab9968, type: 3}
+  IdleRate: 2
+  Move: []
+  MoveRate: 10
+  MoveSpeed: 7.5
+  Special: []
+  SpecialRate: 6
+  Height: 1.44
+  Shadow: {x: 1.5, y: 0.5}
+  Animator: {fileID: 9100000, guid: 7d3e773fe22c0e446b31c075c868794c, type: 2}

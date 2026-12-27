@@ -15,10 +15,10 @@ public static partial class VillageNatural
     private static readonly Vector2 STALL = new Vector2(-60.4f, -37f);      // chân gian hàng (toạ độ thiết kế)
     private const float STALL_W = 7.92f;                                     // 6.6 cũ x 1.2
 
-    private static bool Attach()
+    private static bool Attach(bool fields = true)
     {
         var r = GameObject.Find(ROOT); if (r == null) { Debug.LogWarning("[Village Natural] Chưa dựng làng."); return false; }
-        if (_gDirt == null) BuildFields(); IndexSprites(); _root = r.transform; _groups = new Dictionary<string, Transform>(); foreach (Transform t in _root) _groups[t.name] = t;
+        if (fields && _gDirt == null) BuildFields(); IndexSprites(); _root = r.transform; _groups = new Dictionary<string, Transform>(); foreach (Transform t in _root) _groups[t.name] = t;
         _obstacle = LayerMask.NameToLayer("Obstacle"); _mat = AssetDatabase.LoadAssetAtPath<Material>("Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat"); _shadow = Load<Sprite>("Objects/Shadow.png");
         _windTree = Load<Material>("Materials/M_Wind_Tree.mat"); _windBush = Load<Material>("Materials/M_Wind_Bush.mat"); _flag = Load<Material>("Materials/M_Flag.mat");
         _foot = _foot ?? new List<Rect>(); _look = _look ?? new List<Vector2>(); _solid = _solid ?? new List<Vector3>(); _walkId = _walkId ?? new Dictionary<string, int>(); return true;

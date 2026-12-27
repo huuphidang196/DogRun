@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee38c58f7e3ccf941aed1a339d7fc8c1, type: 3}
+  m_Name: 14_nha_giao
+  m_EditorClassIdentifier: 
+  Id: nha_giao
+  NameKey: holiday.nha_giao
+  NoteKey: holiday.nha_giao.note
+  Icon: {fileID: 86328822592756750, guid: 7bf713133b370a748a070cb5bf75d2da, type: 3}
+  IsLunar: 0
+  Day: 20
+  Month: 11
+  Before: 1
+  After: 0
+  IsListed: 1

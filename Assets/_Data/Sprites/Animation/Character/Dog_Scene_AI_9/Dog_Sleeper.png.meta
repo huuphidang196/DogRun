@@ -1,0 +1,1576 @@
+fileFormatVersion: 2
+guid: 403b5f0a014e9a8468e289960d937e01
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 599
+        width: 205
+        height: 160
+      alignment: 9
+      pivot: {x: 0.46299, y: 0.49662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93a049ec01662370800000000000000
+      internalID: 8297426071557546909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 764
+        width: 206
+        height: 164
+      alignment: 9
+      pivot: {x: 0.48306, y: 0.48581}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55af2fd0fed87c260800000000000000
+      internalID: 7117813793953086037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 966
+        width: 206
+        height: 168
+      alignment: 9
+      pivot: {x: 0.49225, y: 0.4723}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a00c0b1d94397cb0800000000000000
+      internalID: -4865800073028829021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 763
+        width: 205
+        height: 165
+      alignment: 9
+      pivot: {x: 0.49333, y: 0.4791}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5606ee9700946fd70800000000000000
+      internalID: 9076522365406306405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 763
+        width: 204
+        height: 165
+      alignment: 9
+      pivot: {x: 0.48382, y: 0.48565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e985013676053dc30800000000000000
+      internalID: 4382935267335493790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 766
+        width: 206
+        height: 162
+      alignment: 9
+      pivot: {x: 0.48568, y: 0.49282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800a3d9b851067160800000000000000
+      internalID: 7022802149517271048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 599
+        width: 206
+        height: 160
+      alignment: 9
+      pivot: {x: 0.48962, y: 0.50338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adebaea076c928fb0800000000000000
+      internalID: -4646979899114209574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 597
+        width: 204
+        height: 162
+      alignment: 9
+      pivot: {x: 0.49442, y: 0.49282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5624d4ef34fa0500800000000000000
+      internalID: 363371275215971933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 441
+        width: 222
+        height: 154
+      alignment: 9
+      pivot: {x: 0.4844, y: 0.51915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fa57970f02d0980800000000000000
+      internalID: -8571158298614190183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 287
+        width: 220
+        height: 149
+      alignment: 9
+      pivot: {x: 0.49151, y: 0.53568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879a4163caa029970800000000000000
+      internalID: 8760075959947012472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 438
+        width: 216
+        height: 157
+      alignment: 9
+      pivot: {x: 0.49468, y: 0.50422}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4b7ba33bcf24800800000000000000
+      internalID: 595315947480790241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 441
+        width: 213
+        height: 154
+      alignment: 9
+      pivot: {x: 0.49097, y: 0.51915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f638ea50add18f0800000000000000
+      internalID: -568058260041273461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 442
+        width: 216
+        height: 153
+      alignment: 9
+      pivot: {x: 0.48287, y: 0.51954}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9bf2d372ebc23c0800000000000000
+      internalID: -4382919261598795343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 285
+        width: 216
+        height: 151
+      alignment: 9
+      pivot: {x: 0.50128, y: 0.52392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecca66173aecc9eb0800000000000000
+      internalID: -4711663908758836018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 599
+        width: 213
+        height: 160
+      alignment: 9
+      pivot: {x: 0.49137, y: 0.49662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528b139bda1ffefe0800000000000000
+      internalID: -1157440850772248539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 765
+        width: 218
+        height: 163
+      alignment: 9
+      pivot: {x: 0.4977, y: 0.49261}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4eebd403e23f6330800000000000000
+      internalID: 3706236968969694797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 9
+        width: 222
+        height: 130
+      alignment: 9
+      pivot: {x: 0.49043, y: 0.40092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151cb75e5544ec010800000000000000
+      internalID: 1210980485522243921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 442
+        width: 216
+        height: 153
+      alignment: 9
+      pivot: {x: 0.50739, y: 0.51869}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6494d9583111a970800000000000000
+      internalID: 8764305283562640495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 286
+        width: 211
+        height: 150
+      alignment: 9
+      pivot: {x: 0.51186, y: 0.53027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d502c83d8ed963690800000000000000
+      internalID: -7622731695970836387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 143
+        width: 207
+        height: 140
+      alignment: 9
+      pivot: {x: 0.50079, y: 0.45507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ffcc8b38c1985f0800000000000000
+      internalID: -754040110541111463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 5
+        width: 197
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49764, y: 0.42672}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bae6dd24e84076d0800000000000000
+      internalID: -2994813607342576975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 441
+        width: 204
+        height: 154
+      alignment: 9
+      pivot: {x: 0.49043, y: 0.51838}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98db89f6aed3fc410800000000000000
+      internalID: 1499485278041587081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 598
+        width: 211
+        height: 161
+      alignment: 9
+      pivot: {x: 0.48009, y: 0.49652}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9797210295ddb3c40800000000000000
+      internalID: 5493227545368361337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Run_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 439
+        width: 223
+        height: 156
+      alignment: 9
+      pivot: {x: 0.47864, y: 0.40564}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413b174e3e5017a20800000000000000
+      internalID: 3058232098309649172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 211
+        height: 135
+      alignment: 9
+      pivot: {x: 0.46959, y: 0.58768}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0b76b5b72e9f320800000000000000
+      internalID: 2592352079970808050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 5
+        width: 201
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49011, y: 0.59267}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e551ff145d5c94f70800000000000000
+      internalID: 9172079635842667870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 439
+        width: 209
+        height: 156
+      alignment: 9
+      pivot: {x: 0.48878, y: 0.51145}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e36b39006d1f960800000000000000
+      internalID: 7634118141336239771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 287
+        width: 222
+        height: 149
+      alignment: 9
+      pivot: {x: 0.47885, y: 0.43405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a7211bf5113bd80800000000000000
+      internalID: -8236220190840161680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 290
+        width: 227
+        height: 146
+      alignment: 9
+      pivot: {x: 0.46642, y: 0.36315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd58e91797aa6dec0800000000000000
+      internalID: -3542456618306337316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 764
+        width: 212
+        height: 164
+      alignment: 9
+      pivot: {x: 0.49971, y: 0.48581}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70bb801ba0310c00800000000000000
+      internalID: 865026114706976895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 286
+        width: 201
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47973, y: 0.53156}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf2773bf94816de0800000000000000
+      internalID: -1341645392534097983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 293
+        width: 202
+        height: 143
+      alignment: 9
+      pivot: {x: 0.48303, y: 0.5578}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598958e8c1913a900800000000000000
+      internalID: 694426377986087061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 942
+        width: 209
+        height: 192
+      alignment: 9
+      pivot: {x: 0.49477, y: 0.41518}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d6e89779f6d0750800000000000000
+      internalID: 6272792552367091014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 954
+        width: 209
+        height: 180
+      alignment: 9
+      pivot: {x: 0.50292, y: 0.44415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70eef1b15b704cc80800000000000000
+      internalID: -8303503338538799609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 598
+        width: 224
+        height: 161
+      alignment: 9
+      pivot: {x: 0.47063, y: 0.49944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e549df2e146cd2610800000000000000
+      internalID: 1598151429069837406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 937
+        width: 211
+        height: 197
+      alignment: 9
+      pivot: {x: 0.50019, y: 0.40462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eceaebbce61a2210800000000000000
+      internalID: 1308883847725378785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 930
+        width: 199
+        height: 204
+      alignment: 9
+      pivot: {x: 0.49942, y: 0.38961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859845ac99b2bbfb0800000000000000
+      internalID: -4631059852295894696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 937
+        width: 209
+        height: 197
+      alignment: 9
+      pivot: {x: 0.49871, y: 0.40462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c889ac4afadde3c0800000000000000
+      internalID: -4328562898270320442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 957
+        width: 200
+        height: 177
+      alignment: 9
+      pivot: {x: 0.48245, y: 0.4473}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c04571463768d360800000000000000
+      internalID: 7194613887448465607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 942
+        width: 210
+        height: 192
+      alignment: 9
+      pivot: {x: 0.49883, y: 0.41228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fd4052264ae93f0800000000000000
+      internalID: -892094934737952909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 294
+        width: 221
+        height: 142
+      alignment: 9
+      pivot: {x: 0.48238, y: 0.55849}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c3d19b022f42400800000000000000
+      internalID: 298629697671871601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 142
+        width: 215
+        height: 141
+      alignment: 9
+      pivot: {x: 0.48667, y: 0.56687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1477eff928abea700800000000000000
+      internalID: 553584874405918529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 294
+        width: 209
+        height: 142
+      alignment: 9
+      pivot: {x: 0.49471, y: 0.55849}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90a0629a92df3a50800000000000000
+      internalID: 6503147948268888218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 142
+        width: 214
+        height: 141
+      alignment: 9
+      pivot: {x: 0.49034, y: 0.56687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c2133f6521ae500800000000000000
+      internalID: 426173279396506675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 146
+        width: 211
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49775, y: 0.57791}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e242a1c3619457d90800000000000000
+      internalID: -7100688877633264594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 146
+        width: 207
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49385, y: 0.58186}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb5908b1175b4ce0800000000000000
+      internalID: -1419945523891577934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 145
+        width: 210
+        height: 138
+      alignment: 9
+      pivot: {x: 0.48786, y: 0.57705}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206a8502964a0f4d0800000000000000
+      internalID: -3102799371837069822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Search_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 145
+        width: 214
+        height: 138
+      alignment: 9
+      pivot: {x: 0.48153, y: 0.57705}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77ed21a1cf530150800000000000000
+      internalID: 5837614827239761786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 21
+        width: 215
+        height: 118
+      alignment: 9
+      pivot: {x: 0.47648, y: 0.63199}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3602332911b6ccc10800000000000000
+      internalID: 2075151251522396259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 21
+        width: 215
+        height: 118
+      alignment: 9
+      pivot: {x: 0.47709, y: 0.63199}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823e1226b85141170800000000000000
+      internalID: 8148161314211095336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 146
+        width: 210
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49485, y: 0.5415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a511e3bbc5dd774b0800000000000000
+      internalID: -5442638234305818278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 598
+        width: 188
+        height: 161
+      alignment: 9
+      pivot: {x: 0.52445, y: 0.49631}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5845d75929946beb0800000000000000
+      internalID: -4704491866819832699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 766
+        width: 207
+        height: 162
+      alignment: 9
+      pivot: {x: 0.428, y: 0.49258}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f738bc4da44e1520800000000000000
+      internalID: 2674650739811825651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 439
+        width: 214
+        height: 156
+      alignment: 9
+      pivot: {x: 0.53419, y: 0.51567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ced3e3b338afc380800000000000000
+      internalID: -8948748994547032376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 761
+        width: 210
+        height: 167
+      alignment: 9
+      pivot: {x: 0.4659, y: 0.47791}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ae5c67b2737d910800000000000000
+      internalID: 1862017630756792901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Special_Sleeper_07
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 599
+        width: 196
+        height: 160
+      alignment: 9
+      pivot: {x: 0.48518, y: 0.49662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b66acbd8fc31d90800000000000000
+      internalID: -7128125577535001787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_00
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 23
+        width: 207
+        height: 116
+      alignment: 9
+      pivot: {x: 0.50824, y: 0.68957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a372ebe4c92b4900800000000000000
+      internalID: 669674895342465955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_01
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 17
+        width: 208
+        height: 122
+      alignment: 9
+      pivot: {x: 0.50707, y: 0.65705}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d479d7e6e9346a0800000000000000
+      internalID: -6466150442583241467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_02
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 141
+        width: 207
+        height: 142
+      alignment: 9
+      pivot: {x: 0.50952, y: 0.55979}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b672b744862ea1cf0800000000000000
+      internalID: -280663089303836821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_03
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 598
+        width: 215
+        height: 161
+      alignment: 9
+      pivot: {x: 0.49056, y: 0.49652}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245a93814e3b874d0800000000000000
+      internalID: -3136559348223204030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_04
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 958
+        width: 216
+        height: 176
+      alignment: 9
+      pivot: {x: 0.48706, y: 0.4521}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbabdb3de841a2e0800000000000000
+      internalID: -2116330166138721360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_05
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 765
+        width: 207
+        height: 163
+      alignment: 9
+      pivot: {x: 0.50824, y: 0.49294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12635acf947691900800000000000000
+      internalID: 655668788228077089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sleep_Sleeper_06
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 23
+        width: 207
+        height: 116
+      alignment: 9
+      pivot: {x: 0.50952, y: 0.68957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919fedf7f05fde160800000000000000
+      internalID: 7056565638078069017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack_Sleeper_00: 2592352079970808050
+      Attack_Sleeper_01: 9172079635842667870
+      Attack_Sleeper_02: 7634118141336239771
+      Attack_Sleeper_03: -8236220190840161680
+      Attack_Sleeper_04: -3542456618306337316
+      Attack_Sleeper_05: 865026114706976895
+      Attack_Sleeper_06: -1341645392534097983
+      Attack_Sleeper_07: 694426377986087061
+      Attack_Sleeper_08: 1690810562828127381
+      Attack_Sleeper_09: 2836955825743825024
+      Attack_Sleeper_10: 7150751803118997120
+      Attack_Sleeper_11: 2492858923597322858
+      Attack_Sleeper_12: -6075169861707830570
+      Attack_Sleeper_13: 1614481385616075706
+      Attack_Sleeper_14: 4240911912210570826
+      Attack_Sleeper_15: -3825568585070717493
+      Idle_Sleeper_00: 8297426071557546909
+      Idle_Sleeper_01: 7117813793953086037
+      Idle_Sleeper_02: -4865800073028829021
+      Idle_Sleeper_03: 9076522365406306405
+      Idle_Sleeper_04: 4382935267335493790
+      Idle_Sleeper_05: 7022802149517271048
+      Idle_Sleeper_06: -4646979899114209574
+      Idle_Sleeper_07: 363371275215971933
+      Idle_Sleeper_08: 3890878943530597272
+      Idle_Sleeper_09: -5762503697790098421
+      Idle_Sleeper_10: 2482410735037309275
+      Idle_Sleeper_11: 7765342761099455228
+      Idle_Sleeper_12: 2535202972728218776
+      Idle_Sleeper_13: 5622921303916503615
+      Idle_Sleeper_14: 325824523508157319
+      Idle_Sleeper_15: -4556638894565412720
+      Idle_Sleeper_16: 268431132742910214
+      Idle_Sleeper_17: -491667209321652802
+      Idle_Sleeper_18: 7603199277037254420
+      Idle_Sleeper_19: 7370720712560116504
+      Idle_Sleeper_20: 4442543067581169505
+      Idle_Sleeper_21: -6090229286543862761
+      Idle_Sleeper_22: 5260074009196922687
+      Idle_Sleeper_23: -1665850590423297537
+      Run_Sleeper_00: 1210980485522243921
+      Run_Sleeper_01: 8764305283562640495
+      Run_Sleeper_02: -7622731695970836387
+      Run_Sleeper_03: -754040110541111463
+      Run_Sleeper_04: -2994813607342576975
+      Run_Sleeper_05: 1499485278041587081
+      Run_Sleeper_06: 5493227545368361337
+      Run_Sleeper_07: 3058232098309649172
+      Run_Sleeper_08: -4404989289358496895
+      Run_Sleeper_09: 4243821882044541011
+      Run_Sleeper_10: -7717129151780510480
+      Run_Sleeper_11: -7871591200088046543
+      Search_Sleeper_00: 298629697671871601
+      Search_Sleeper_01: 553584874405918529
+      Search_Sleeper_02: 6503147948268888218
+      Search_Sleeper_03: 426173279396506675
+      Search_Sleeper_04: -7100688877633264594
+      Search_Sleeper_05: -1419945523891577934
+      Search_Sleeper_06: -3102799371837069822
+      Search_Sleeper_07: 5837614827239761786
+      Search_Sleeper_08: -1656502037343432049
+      Search_Sleeper_09: 7132876174701493877
+      Search_Sleeper_10: 7562027510205685817
+      Search_Sleeper_11: 7154611148714851211
+      Sleep_Sleeper_00: 669674895342465955
+      Sleep_Sleeper_01: -6466150442583241467
+      Sleep_Sleeper_02: -280663089303836821
+      Sleep_Sleeper_03: -3136559348223204030
+      Sleep_Sleeper_04: -2116330166138721360
+      Sleep_Sleeper_05: 655668788228077089
+      Sleep_Sleeper_06: 7056565638078069017
+      Sleep_Sleeper_07: -6219905361829541102
+      Sleep_Sleeper_08: -3609786594267421730
+      Sleep_Sleeper_09: 3407684151562098661
+      Sleep_Sleeper_10: -2492153175909139879
+      Sleep_Sleeper_11: -1568327287878098677
+      Sleep_Sleeper_12: 6719090107127950977
+      Sleep_Sleeper_13: -2819980952325888327
+      Sleep_Sleeper_14: -1454673306208773549
+      Sleep_Sleeper_15: -3559096605484131083
+      Special_Sleeper_00: 2075151251522396259
+      Special_Sleeper_01: 8148161314211095336
+      Special_Sleeper_02: -5442638234305818278
+      Special_Sleeper_03: -4704491866819832699
+      Special_Sleeper_04: 2674650739811825651
+      Special_Sleeper_05: -8948748994547032376
+      Special_Sleeper_06: 1862017630756792901
+      Special_Sleeper_07: -7128125577535001787
+      Special_Sleeper_08: 4935463188273887592
+      Special_Sleeper_09: 9073584390658042339
+      Special_Sleeper_10: -1883490242922030294
+      Special_Sleeper_11: 9031307466702072834
+      Special_Sleeper_12: -7390441635953487338
+      Special_Sleeper_13: -174535914513553324
+      Special_Sleeper_14: 648268519499288367
+      Special_Sleeper_15: 9178736434597521682
+      Special_Sleeper_16: 5164033618632707646
+      Special_Sleeper_17: 8737319942189620192
+      Special_Sleeper_18: 7516506359572314201
+      Special_Sleeper_19: -3041716893427856787
+      Stun_Sleeper_00: 6272792552367091014
+      Stun_Sleeper_01: -8303503338538799609
+      Stun_Sleeper_02: 1598151429069837406
+      Stun_Sleeper_03: 1308883847725378785
+      Stun_Sleeper_04: -4631059852295894696
+      Stun_Sleeper_05: -4328562898270320442
+      Stun_Sleeper_06: 7194613887448465607
+      Stun_Sleeper_07: -892094934737952909
+      Stun_Sleeper_08: 7869017186274768642
+      Stun_Sleeper_09: -7892529645964636536
+      Stun_Sleeper_10: 8510943308379107236
+      Stun_Sleeper_11: -5971103082789118975
+      Stun_Sleeper_12: -3634498941078560087
+      Stun_Sleeper_13: 5610421829114935484
+      Walk_Sleeper_00: -8571158298614190183
+      Walk_Sleeper_01: 8760075959947012472
+      Walk_Sleeper_02: 595315947480790241
+      Walk_Sleeper_03: -568058260041273461
+      Walk_Sleeper_04: -4382919261598795343
+      Walk_Sleeper_05: -4711663908758836018
+      Walk_Sleeper_06: -1157440850772248539
+      Walk_Sleeper_07: 3706236968969694797
+      Walk_Sleeper_08: -2128316778566093978
+      Walk_Sleeper_09: 7740721094027753591
+      Walk_Sleeper_10: 5826015173821791367
+      Walk_Sleeper_11: 362786454520800344
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f43fd55fe6c4e1541890925f592a6e89, type: 3}
+  m_Name: Pumpkin_PlantSo
+  m_EditorClassIdentifier: 
+  CropType: 2
+  SeedTile: {fileID: 11400000, guid: 2805f5e9146685e43ae2f098b69e4120, type: 2}
+  GrowingTile: {fileID: 11400000, guid: 66d99a79e50072a489c67329c80d7c78, type: 2}
+  MatureTile: {fileID: 11400000, guid: abe73fd415c990846905b5a9e1998d63, type: 2}
+  GrowTime: 120
+  MinHarvestAmount: 4
+  MaxHarvestAmount: 6

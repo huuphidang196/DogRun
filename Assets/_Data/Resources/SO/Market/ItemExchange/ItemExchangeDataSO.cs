@@ -19,6 +19,11 @@ public class ItemExchangeDataSO : ScriptableObject
     [Header("Trade Settings")]
     [SerializeField] private bool _CanBuy = true;
     [SerializeField] private bool _CanSell = true;
+    [Tooltip("Nhiều nhất được có bao nhiêu món. 0 = không giới hạn, 1 = mua một lần là đủ (cần câu siêu cấp)")]
+    [SerializeField] private int _MaxOwn = 0;
+
+    [Header("Tác dụng (Key trong LanguageConfigSO, để trống thì không hiện)")]
+    [SerializeField] private string _NoteKey;
 
     public ItemType ItemType => _ItemType;
     public Sprite Icon => _Icon;
@@ -30,6 +35,8 @@ public class ItemExchangeDataSO : ScriptableObject
 
     public bool CanBuy => _CanBuy;
     public bool CanSell => _CanSell;
+    public int MaxOwn => _MaxOwn;
+    public string NoteKey => _NoteKey;
 }
 public enum ExchangeMode
 {

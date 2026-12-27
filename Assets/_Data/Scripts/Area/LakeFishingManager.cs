@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class LakeFishingManager : StandMonoBehaviour
+public partial class LakeFishingManager : StandMonoBehaviour
 {
     [Header("References")]
     [SerializeField] protected PolygonCollider2D _Fishing_Area_Collider;
@@ -57,7 +57,17 @@ public class LakeFishingManager : StandMonoBehaviour
 
     public virtual bool CheckPlayerInPlotFishingArea() => this._Fishing_Area_Collider.OverlapPoint(PlayerCtrl.Instance.transform.position);
 
-    public virtual bool SetAutoFishing() => this.isAutoFishing = !this.isAutoFishing;
+    public virtual bool SetAutoFishing()
+    {
+        // Bản mới: đang ôm đồ thì hai tay bận, đem trả xong rồi mới câu
+        if (this.IsGame && !this.isAutoFishing && QuestManager.Instance != null && QuestManager.Instance.PlayerCarry.IsCarrying)
+        {
+            UIToast.ShowKey("fish.busy");
+            return false;
+        }
+
+        return this.isAutoFishing = !this.isAutoFishing;
+    }
 
     protected override void OnEnable()
     {
@@ -74,6 +84,9 @@ public class LakeFishingManager : StandMonoBehaviour
     {
         bool canFish = this.isAutoFishing && this.CheckPlayerInPlotFishingArea();
 
+        // Bản mới: bị đưa đi chỗ khác giữa chừng thì cất cần, không ngồi câu giữa đường
+        if (this.IsGame && this.isAutoFishing && !canFish) this.isAutoFishing = false;
+
         if (canFish && !_isFishing)
         {
             StartFishing();
@@ -88,12 +101,15 @@ public class LakeFishingManager : StandMonoBehaviour
     {
         _isFishing = true;
 
-        ScheduleNextCatch();
+        if (this.IsGame) this.StartGame();
+        else ScheduleNextCatch();
     }
 
     private void StopFishing()
     {
         _isFishing = false;
+
+        if (this.IsGame) this.StopGame();
 
         // lượt đang ăn mừng (cá đã cắn câu) vẫn chạy hết để nhận cá, chỉ huỷ lượt chờ kế tiếp
         CancelInvoke(nameof(CatchFish));

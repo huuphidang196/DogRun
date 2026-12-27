@@ -22,3 +22,3601 @@ MonoBehaviour:
     Value: "Rau qu\u1EA3 t\u01B0\u01A1i ngon \u0111\xE2y, gh\xE9 \xF4ng nh\xE9!"
   - Key: market.greeting.3
     Value: "C\xF3 g\xEC b\xE1n cho \xF4ng kh\xF4ng ch\xE1u?"
+  - Key: hud.fish.start
+    Value: "C\xE2u c\xE1"
+  - Key: hud.fish.stop
+    Value: "Thu c\u1EA7n"
+  - Key: hud.water
+    Value: "B\xECnh t\u01B0\u1EDBi"
+  - Key: farm.nowater
+    Value: "H\u1EBFt b\xECnh t\u01B0\u1EDBi r\u1ED3i! Ra c\u1EEDa h\xE0ng mua th\xEAm
+      nh\xE9."
+  - Key: farm.watertip
+    Value: "Gieo h\u1EA1t r\u1ED3i \u0111\u1EE9ng c\u1EA1nh \xF4 \u0111\u1EA5t \u0111\u1EC3
+      t\u01B0\u1EDBi."
+  - Key: shop.title
+    Value: "C\u1EECA H\xC0NG"
+  - Key: shop.sell
+    Value: "B\xC1N"
+  - Key: shop.buy
+    Value: MUA
+  - Key: shop.greeting
+    Value: "C\xF3 g\xEC c\u1EA7n b\xE1n hay mua kh\xF4ng ch\xE1u?"
+  - Key: shop.unit
+    Value: "\u0110\u01A1n gi\xE1"
+  - Key: shop.amount
+    Value: "S\u1ED1 l\u01B0\u1EE3ng"
+  - Key: shop.total
+    Value: "T\u1ED5ng ti\u1EC1n"
+  - Key: shop.have
+    Value: "\u0110ang c\xF3: {0}"
+  - Key: shop.ok
+    Value: "Giao d\u1ECBch th\xE0nh c\xF4ng!"
+  - Key: shop.nomoney
+    Value: "Kh\xF4ng \u0111\u1EE7 ti\u1EC1n r\u1ED3i!"
+  - Key: shop.nogoods
+    Value: "Kh\xF4ng \u0111\u1EE7 h\xE0ng \u0111\u1EC3 b\xE1n!"
+  - Key: shop.soon
+    Value: "M\xF3n n\xE0y ch\u01B0a c\xF3 h\xE0ng, ch\xE1u quay l\u1EA1i sau nh\xE9!"
+  - Key: set.title
+    Value: "C\xC0I \u0110\u1EB6T"
+  - Key: set.sound
+    Value: "\xC2m thanh"
+  - Key: set.music
+    Value: "Nh\u1EA1c n\u1EC1n"
+  - Key: set.sfx
+    Value: "Hi\u1EC7u \u1EE9ng"
+  - Key: set.vibrate
+    Value: Rung
+  - Key: set.control
+    Value: "\u0110i\u1EC1u khi\u1EC3n"
+  - Key: set.joyside
+    Value: "Joystick n\u1EB1m b\xEAn"
+  - Key: set.left
+    Value: "Tr\xE1i"
+  - Key: set.right
+    Value: "Ph\u1EA3i"
+  - Key: set.joysize
+    Value: "C\u1EE1 joystick"
+  - Key: set.small
+    Value: "Nh\u1ECF"
+  - Key: set.medium
+    Value: "V\u1EEBa"
+  - Key: set.big
+    Value: "L\u1EDBn"
+  - Key: set.slow
+    Value: "\u0110i ch\u1EADm khi \u0111\u1EA9y nh\u1EB9"
+  - Key: set.general
+    Value: Chung
+  - Key: set.language
+    Value: "Ng\xF4n ng\u1EEF"
+  - Key: set.autosave
+    Value: "T\u1EF1 \u0111\u1ED9ng l\u01B0u"
+  - Key: set.tutorial
+    Value: "Hi\u1EC7n h\u01B0\u1EDBng d\u1EABn"
+  - Key: set.home
+    Value: "Trang ch\u1EE7"
+  - Key: set.restart
+    Value: "Ch\u01A1i l\u1EA1i"
+  - Key: set.restart.sure
+    Value: "Ch\u1EAFc ch\u01B0a?"
+  - Key: set.continue
+    Value: "Ti\u1EBFp t\u1EE5c"
+  - Key: npc.ti
+    Value: "T\xED"
+  - Key: npc.teo
+    Value: "T\xE8o"
+  - Key: npc.na
+    Value: "B\xE9 Na"
+  - Key: npc.bom
+    Value: "B\u1EDDm"
+  - Key: npc.tu
+    Value: "Ch\xFA T\u01B0"
+  - Key: npc.ga
+    Value: "B\xE1c tr\u01B0\u1EDFng ga"
+  - Key: npc.nam
+    Value: "\xD4ng N\u0103m"
+  - Key: npc.tam
+    Value: "B\xE0 T\xE1m"
+  - Key: npc.bay
+    Value: "\xD4ng B\u1EA3y"
+  - Key: npc.yta
+    Value: "C\xF4 y t\xE1"
+  - Key: item.ball
+    Value: "qu\u1EA3 b\xF3ng"
+  - Key: item.kite
+    Value: "con di\u1EC1u"
+  - Key: item.flute
+    Value: "c\xE2y s\xE1o"
+  - Key: item.rod
+    Value: "c\u1EA7n c\xE2u"
+  - Key: item.flag
+    Value: "l\xE1 c\u1EDD hi\u1EC7u"
+  - Key: item.king
+    Value: "qu\xE2n c\u1EDD Vua"
+  - Key: item.drum
+    Value: "d\xF9i tr\u1ED1ng \u0111\xECnh"
+  - Key: mission.talk
+    Value: "T\u1EDBi g\u1EB7p {0}"
+  - Key: mission.steal
+    Value: "L\u1EA5y {0}\ntrong s\xE2n \xF4ng B\u1EA3y"
+  - Key: mission.return
+    Value: "\u0110em {0}\ntr\u1EA3 cho {1}"
+  - Key: mission.finale
+    Value: "V\xE0o s\xE2n g\u1EB7p \xF4ng B\u1EA3y"
+  - Key: mission.free
+    Value: "D\u1EA1o ch\u01A1i trong l\xE0ng"
+  - Key: mission.run
+    Value: "L\u1EA5y \u0111\u01B0\u1EE3c r\u1ED3i! Ch\u1EA1y \u0111i, C\u1EADu V\xE0ng
+      k\xECa!"
+  - Key: m1.in1
+    Value: "T\xED \u01A1i! C\u1EADu s\xFAt m\u1EA1nh qu\xE1, b\xF3ng bay tu\u1ED1t
+      v\xE0o s\xE2n nh\xE0 \xF4ng B\u1EA3y r\u1ED3i!"
+  - Key: m1.in2
+    Value: "Th\xF4i ch\u1EBFt... S\xE2n \u0111\xF3 c\xF3 b\u1EA7y ch\xF3 d\u1EEF
+      l\u1EAFm!"
+  - Key: m1.in3
+    Value: "C\u1EADu l\u1EBBn v\xE0o l\u1EA5y ra \u0111i. C\xF3 con \u0111ang ng\u1EE7
+      c\u1EA1nh qu\u1EA3 b\xF3ng \u0111\xF3, nh\u1EDB \u0111i nh\u1EB9 th\xF4i. B\u1ECB
+      c\u1EAFn l\xE0 ph\u1EA3i \u0111i ti\xEAm ph\xF2ng d\u1EA1i nha!"
+  - Key: m1.out1
+    Value: "C\u1EADu l\u1EA5y \u0111\u01B0\u1EE3c th\u1EADt h\u1EA3? Gi\u1ECFi qu\xE1
+      tr\u1EDDi!"
+  - Key: m1.out2
+    Value: "Trong s\xE2n c\xF3 nhi\u1EC1u \u0111\u1ED3 l\u1EAFm: di\u1EC1u, s\xE1o,
+      c\u1EA3 d\xF9i tr\u1ED1ng \u0111\xECnh n\u1EEFa. To\xE0n \u0111\u1ED3 l\xE0ng
+      m\xECnh b\u1ECB m\u1EA5t!"
+  - Key: m1.out3
+    Value: "Di\u1EC1u h\u1EA3? B\xE9 Na \u0111ang kh\xF3c v\xEC m\u1EA5t di\u1EC1u
+      k\xECa. C\u1EADu gi\xFAp em \u1EA5y \u0111i!"
+  - Key: m2.in1
+    Value: "Anh T\xED \u01A1i, di\u1EC1u c\u1EE7a em \u0111\u1EE9t d\xE2y, r\u01A1i
+      v\xE0o s\xE2n \xF4ng B\u1EA3y r\u1ED3i. Hu hu..."
+  - Key: m2.in2
+    Value: "N\xEDn \u0111i Na, \u0111\u1EC3 anh l\u1EA5y cho. H\xECnh nh\u01B0 \xF4ng
+      B\u1EA3y m\u1EDBi th\u1EA3 th\xEAm ch\xF3."
+  - Key: m2.in3
+    Value: "Anh coi ch\u1EEBng con \u0111eo t\xFAi nha. N\xF3 \u0111\xE1nh h\u01A1i
+      gi\u1ECFi l\u1EAFm, ra kh\u1ECFi s\xE2n r\u1ED3i n\xF3 v\u1EABn l\u1EA7n theo
+      m\xF9i \u0111\u01B0\u1EE3c \u0111\xF3!"
+  - Key: m2.out1
+    Value: "Di\u1EC1u c\u1EE7a em! Em c\u1EA3m \u01A1n anh T\xED!"
+  - Key: m2.out2
+    Value: "Anh B\u1EDDm m\u1EA5t c\xE2y s\xE1o m\u1EA5y h\xF4m nay, bu\u1ED3n thiu
+      \xE0. Anh qua chu\u1ED3ng tr\xE2u coi th\u1EED \u0111i."
+  - Key: m3.in1
+    Value: "Ch\xF3 nh\xE0 \xF4ng B\u1EA3y tha m\u1EA5t c\xE2y s\xE1o c\u1EE7a t\u1EDB.
+      Kh\xF4ng c\xF3 s\xE1o, con tr\xE2u ch\u1EB3ng ch\u1ECBu \u0111i \u0111\xE2u
+      h\u1EBFt!"
+  - Key: m3.in2
+    Value: "Con n\xE0o canh c\xE2y s\xE1o v\u1EADy?"
+  - Key: m3.in3
+    Value: "Con tai to \u0111\xF3. N\xF3 th\xEDnh l\u1EAFm, ch\u1EA1y l\xE0 n\xF3
+      nghe li\u1EC1n. Ph\u1EA3i \u0111\u1EA9y nh\u1EB9 c\u1EA7n m\xE0 \u0111i r\xF3n
+      r\xE9n!"
+  - Key: m3.out1
+    Value: "C\xE2y s\xE1o \u0111\xE2y r\u1ED3i! Nghe n\xE8, te t\xED te..."
+  - Key: m3.out2
+    Value: "L\u1EA1 gh\xEA, c\xE2y s\xE1o n\u1EE9t t\u1EEB l\xE2u m\xE0 c\xF3 ai
+      v\xE1 l\u1EA1i c\u1EA9n th\u1EADn. Ch\u1EB3ng l\u1EBD l\xE0 \xF4ng B\u1EA3y?
+      \xC0, ch\xFA T\u01B0 ngo\xE0i b\u1EBFn c\u0169ng \u0111ang t\xECm c\u1EA7n
+      c\xE2u \u0111\xF3."
+  - Key: m4.in1
+    Value: "Ch\xE1u T\xED h\u1EA3? C\u1EA7n c\xE2u v\u1EDBi c\xE1i gi\u1ECF c\u1EE7a
+      ch\xFA b\u1ECB ch\xF3 tha v\xE0o s\xE2n \xF4ng B\u1EA3y r\u1ED3i."
+  - Key: m4.in2
+    Value: "D\u1EA1o n\xE0y c\xF3 con \u0111eo chu\xF4ng. N\xF3 th\u1EA5y ch\xE1u
+      l\xE0 ng\u1EEDa c\u1ED5 s\u1EE7a, c\u1EA3 b\u1EA7y ch\u1EA1y t\u1EDBi li\u1EC1n."
+  - Key: m4.in3
+    Value: "\u0110\u1EC3 ch\xE1u th\u1EED. C\xF3 d\xE9p v\u1EDBi chu\u1ED1i l\xE0
+      ch\xE1u kh\xF4ng s\u1EE3!"
+  - Key: m4.out1
+    Value: "C\u1EA3m \u01A1n ch\xE1u! \u1EE6a, l\u01B0\u1EE1i c\xE2u \u0111\u01B0\u1EE3c
+      m\xE0i m\u1EDBi tinh lu\xF4n n\xE8."
+  - Key: m4.out2
+    Value: "B\xE1c tr\u01B0\u1EDFng ga c\u0169ng m\u1EA5t c\xE2y c\u1EDD \u0111\xF3.
+      Kh\xF4ng c\xF3 c\u1EDD th\xEC t\xE0u \u0111\xE2u d\xE1m ch\u1EA1y!"
+  - Key: m5.in1
+    Value: "Kh\xF4ng c\xF3 c\u1EDD hi\u1EC7u, b\xE1c ph\u1EA3i v\u1EABy tay m\u1ECFi
+      r\xE3 r\u1EDDi \u0111\xE2y ch\xE1u!"
+  - Key: m5.in2
+    Value: "Coi ch\u1EEBng con \u0111\u1EA7u \u0111\xE0n \u0111eo v\xF2ng gai. N\xF3
+      nh\u1EA3y qua \u0111\u01B0\u1EE3c d\xE9p, n\xE9m d\xE9p kh\xF4ng \u0103n thua
+      \u0111\xE2u, ph\u1EA3i d\xF9ng chu\u1ED1i."
+  - Key: m5.out1
+    Value: "May qu\xE1, t\xE0u ch\u1EA1y \u0111\xFAng gi\u1EDD r\u1ED3i!"
+  - Key: m5.out2
+    Value: "Ch\xE1u bi\u1EBFt kh\xF4ng, b\u1EA3y con ch\xF3 \u0111\xF3 \u0111\u1EC1u
+      b\u1ECB ng\u01B0\u1EDDi ta b\u1ECF l\u1EA1i \u1EDF s\xE2n ga n\xE0y. \xD4ng
+      B\u1EA3y th\u01B0\u01A1ng qu\xE1 n\xEAn \u0111em h\u1EBFt v\u1EC1 nu\xF4i."
+  - Key: m5.out3
+    Value: "V\u1EADy ra \xF4ng B\u1EA3y kh\xF4ng ph\u1EA3i ng\u01B0\u1EDDi kh\xF3
+      \u01B0a nh\u01B0 m\u1ECDi ng\u01B0\u1EDDi n\xF3i..."
+  - Key: m6.in1
+    Value: "Thi\u1EBFu qu\xE2n Vua th\xEC \u0111\xE1nh \u0111\u1EA5m g\xEC n\u1EEFa!
+      Ch\xF3 nh\xE0 l\xE3o B\u1EA3y tha \u0111i m\u1EA5t r\u1ED3i."
+  - Key: m6.in2
+    Value: "Ng\xE0y x\u01B0a chi\u1EC1u n\xE0o l\xE3o c\u0169ng ra \u0111\xE2y \u0111\xE1nh
+      c\u1EDD. T\u1EEB l\xFAc con ch\xE1u \u0111i xa, l\xE3o \u0111\xF3ng c\u1ED5ng
+      \u1EDF m\u1ED9t m\xECnh."
+  - Key: m6.out1
+    Value: "Qu\xE2n Vua \u0111\xE2y r\u1ED3i! L\xE3o B\u1EA3y c\xF2n lau b\xF3ng
+      lo\xE1ng n\u1EEFa ch\u1EE9."
+  - Key: m6.out2
+    Value: "Ta hi\u1EC3u r\u1ED3i. Ch\xF3 tha \u0111\u1ED3 v\u1EC1, l\xE3o s\u1EEDa
+      sang lau ch\xF9i r\u1ED3i ng\u1ED3i \u0111\u1EE3i ng\u01B0\u1EDDi ta t\u1EDBi
+      nh\u1EADn. L\xE3o ch\u1EC9 mong c\xF3 ng\u01B0\u1EDDi gh\xE9 nh\xE0 th\xF4i."
+  - Key: m7.in1
+    Value: "Mai h\u1ED9i l\xE0ng r\u1ED3i m\xE0 d\xF9i tr\u1ED1ng \u0111\xECnh m\u1EA5t
+      ti\xEAu. Kh\xF4ng c\xF3 tr\u1ED1ng sao khai h\u1ED9i \u0111\u01B0\u1EE3c!"
+  - Key: m7.in2
+    Value: "Tr\u01B0\u1EDFng th\xF4n n\xF3i, b\u1EA7y ch\xF3 m\xE0 ch\u01B0a ti\xEAm
+      ph\xF2ng th\xEC sau h\u1ED9i ph\u1EA3i \u0111\u01B0a \u0111i h\u1EBFt. T\u1ED9i
+      nghi\u1EC7p \xF4ng B\u1EA3y..."
+  - Key: m7.in3
+    Value: "Ch\xE1u s\u1EBD l\u1EA5y d\xF9i tr\u1ED1ng v\u1EC1, r\u1ED3i nh\u1EDD
+      c\xF4 y t\xE1 ti\xEAm cho c\u1EA3 b\u1EA7y!"
+  - Key: m7.in4
+    Value: "Coi ch\u1EEBng con \u0111eo tai nghe, n\xF3 kh\xF4n nh\u1EA5t b\u1EA7y.
+      Chu\u1ED1i kh\xF4ng l\u1EEBa \u0111\u01B0\u1EE3c n\xF3 \u0111\xE2u, n\xE9m
+      d\xE9p \u1EA5y."
+  - Key: m7.out1
+    Value: "D\xF9i tr\u1ED1ng \u0111\xE2y r\u1ED3i! Ch\xE1u gi\u1ECFi qu\xE1!"
+  - Key: m7.out2
+    Value: "C\xF4 mang thu\u1ED1c t\u1EDBi r\u1ED3i \u0111\xE2y. B\u1EA7y ch\xF3
+      quen m\xF9i ch\xE1u r\u1ED3i, ch\xE1u d\u1EABn c\xF4 v\xE0o s\xE2n \xF4ng B\u1EA3y
+      nh\xE9!"
+  - Key: end.l1
+    Value: "Ch\xE1u l\xE0 \u0111\u1EE9a hay l\u1EBBn v\xE0o s\xE2n \xF4ng ph\u1EA3i
+      kh\xF4ng?"
+  - Key: end.l2
+    Value: "D\u1EA1... ch\xE1u xin l\u1ED7i \xF4ng. Ch\xE1u t\u1EDBi g\u1EEDi l\u1EDDi
+      c\u1EA3m \u01A1n c\u1EE7a c\u1EA3 l\xE0ng \u1EA1."
+  - Key: end.l3
+    Value: "L\xE2u l\u1EAFm r\u1ED3i m\u1EDBi c\xF3 ng\u01B0\u1EDDi b\u01B0\u1EDBc
+      qua c\xE1nh c\u1ED5ng n\xE0y..."
+  - Key: end.l4
+    Value: "B\u1EA3y con ti\xEAm xong h\u1EBFt r\u1ED3i b\xE1c B\u1EA3y \u01A1i.
+      T\u1EEB nay kh\u1ECFi lo b\u1EC7nh d\u1EA1i n\u1EEFa!"
+  - Key: end.l5
+    Value: "\xD4ng \u01A1i, h\u1ED9i l\xE0ng n\u0103m nay m\u1EDF \u1EDF s\xE2n nh\xE0
+      \xF4ng lu\xF4n nha \xF4ng!"
+  - Key: end.l6
+    Value: "\u0110\u01B0\u1EE3c, \u0111\u01B0\u1EE3c ch\u1EE9... M\u1EA5y \u0111\u1EE9a
+      \u0111\xE2u, ra ch\xE0o kh\xE1ch \u0111i con!"
+  - Key: guide.next
+    Value: "Ti\u1EBFp"
+  - Key: guide.ok
+    Value: "\u0110\xE3 hi\u1EC3u"
+  - Key: guide.start.title
+    Value: "C\xC1CH CH\u01A0I"
+  - Key: guide.start.1
+    Value: "K\xE9o c\u1EA7n tr\xF2n \u1EDF g\xF3c d\u01B0\u1EDBi \u0111\u1EC3 ch\u1EA1y."
+  - Key: guide.start.2
+    Value: "\u0110\u1EA9y nh\u1EB9 c\u1EA7n th\xEC \u0111i r\xF3n r\xE9n, ch\xF3
+      kh\xF3 nghe th\u1EA5y."
+  - Key: guide.start.3
+    Value: "\u0110i theo m\u0169i t\xEAn v\xE0ng \u0111\u1EC3 t\u1EDBi ch\u1ED7 c\u1EA7n
+      \u0111\u1EBFn."
+  - Key: guide.goal.title
+    Value: "TR\u1EA2 \u0110\u1ED2 CHO L\xC0NG"
+  - Key: guide.goal.1
+    Value: "\u0110\u1ED3 d\xE2n l\xE0ng b\u1ECB m\u1EA5t \u0111\u1EC1u n\u1EB1m trong
+      s\xE2n nh\xE0 \xF4ng B\u1EA3y."
+  - Key: guide.goal.2
+    Value: "L\u1EBBn v\xE0o l\u1EA5y, r\u1ED3i \u0111em tr\u1EA3 cho ch\u1EE7 m\xF3n
+      \u0111\u1ED3."
+  - Key: guide.goal.3
+    Value: "B\u1ECB ch\xF3 c\u1EAFn l\xE0 ph\u1EA3i \u0111i ti\xEAm ph\xF2ng d\u1EA1i,
+      l\xE0m l\u1EA1i l\u01B0\u1EE3t \u0111\xF3."
+  - Key: guide.market.title
+    Value: "CH\u1EE2 QU\xCA"
+  - Key: guide.market.1
+    Value: "B\u01B0\u1EDBc l\xEAn t\u1EA5m chi\u1EBFu tr\u01B0\u1EDBc qu\u1EA7y \u0111\u1EC3
+      m\u1EDF c\u1EEDa h\xE0ng."
+  - Key: guide.market.2
+    Value: "B\xE1n l\xFAa, b\u1EAFp c\u1EA3i, b\xED ng\xF4 v\xE0 c\xE1 \u0111\u1EC3
+      l\u1EA5y ti\u1EC1n."
+  - Key: guide.market.3
+    Value: "Mua d\xE9p, chu\u1ED1i \u0111\u1EC3 ch\u1ED1ng ch\xF3, mua h\u1EA1t gi\u1ED1ng
+      \u0111\u1EC3 tr\u1ED3ng."
+  - Key: guide.farm.title
+    Value: "RU\u1ED8NG NH\xC0 T\xCD"
+  - Key: guide.farm.1
+    Value: "\u0110\u1EE9ng c\u1EA1nh \xF4 \u0111\u1EA5t, ch\u1ECDn h\u1EA1t gi\u1ED1ng
+      r\u1ED3i b\u1EA5m c\xE1i cu\u1ED1c."
+  - Key: guide.farm.2
+    Value: "Gieo xong th\xEC b\u1EA5m b\xECnh t\u01B0\u1EDBi, c\xE2y m\u1EDBi l\u1EDBn."
+  - Key: guide.farm.3
+    Value: "C\xE2y ch\xEDn th\xEC b\u1EA5m li\u1EC1m \u0111\u1EC3 g\u1EB7t. Ch\xF3
+      kh\xF4ng v\xE0o ru\u1ED9ng."
+  - Key: guide.fish.title
+    Value: "B\u1EBEN C\xC2U C\xC1"
+  - Key: guide.fish.1
+    Value: "\u0110i ra cu\u1ED1i b\u1EBFn g\u1ED7, \u0111\u1EE9ng v\xE0o v\xF2ng
+      v\xE0ng."
+  - Key: guide.fish.2
+    Value: "B\u1EA5m n\xFAt C\xE2u c\xE1 r\u1ED3i ng\u1ED3i ch\u1EDD c\xE1 c\u1EAFn
+      c\xE2u."
+  - Key: guide.fish.3
+    Value: "B\u1EA5m Thu c\u1EA7n khi mu\u1ED1n \u0111i ti\u1EBFp. C\xE1 \u0111em
+      ra ch\u1EE3 b\xE1n."
+  - Key: guide.dog.title
+    Value: "COI CH\u1EEANG CH\xD3 D\u1EEE"
+  - Key: guide.dog.1
+    Value: "N\u1EA5p sau \u0111\u1ED1ng r\u01A1m, g\u1ED1c c\xE2y th\xEC ch\xF3 kh\xF4ng
+      nh\xECn th\u1EA5y."
+  - Key: guide.dog.2
+    Value: "\u0110\u1EA9y nh\u1EB9 c\u1EA7n \u0111\u1EC3 \u0111i r\xF3n r\xE9n: ch\xF3
+      kh\xF3 th\u1EA5y, kh\xF3 nghe h\u01A1n h\u1EB3n."
+  - Key: guide.dog.3
+    Value: "Nghe ti\u1EBFng g\u1EA7m l\xE0 n\xF3 s\u1EAFp v\u1ED3: n\xE9 sang ngang
+      ngay!"
+  - Key: guide.throw.title
+    Value: "D\xC9P V\xC0 CHU\u1ED0I"
+  - Key: guide.throw.1
+    Value: "N\xE9m d\xE9p tr\xFAng ch\xF3 th\xEC n\xF3 cho\xE1ng m\u1ED9t l\xFAc."
+  - Key: guide.throw.2
+    Value: "Th\u1EA3 v\u1ECF chu\u1ED1i tr\xEAn \u0111\u01B0\u1EDDng ch\u1EA1y, ch\xF3
+      gi\u1EABm ph\u1EA3i l\xE0 tr\u01B0\u1EE3t."
+  - Key: guide.throw.3
+    Value: "\xD4m \u0111\u1ED3 th\xEC ch\u1EA1y ch\u1EADm h\u01A1n, nh\u1EDB ch\u1EEBa
+      d\xE9p cho \u0111\u01B0\u1EDDng v\u1EC1!"
+  - Key: card.market
+    Value: "Ch\u1EE3 qu\xEA: mua v\xE0 b\xE1n"
+  - Key: card.farm
+    Value: "Ru\u1ED9ng nh\xE0 T\xED: tr\u1ED3ng c\xE2y"
+  - Key: card.fish
+    Value: "Ra cu\u1ED1i b\u1EBFn \u0111\u1EC3 c\xE2u c\xE1"
+  - Key: card.dog
+    Value: "S\xE2n \xF4ng B\u1EA3y: ch\xF3 d\u1EEF!"
+  - Key: card.clinic
+    Value: "Tr\u1EA1m x\xE1"
+  - Key: sign.farm
+    Value: "Ru\u1ED9ng"
+  - Key: sign.dog
+    Value: "\xD4ng B\u1EA3y"
+  - Key: sign.market
+    Value: "Ch\u1EE3"
+  - Key: sign.fish
+    Value: "B\u1EBFn c\xE2u"
+  - Key: over.title
+    Value: "B\u1ECA CH\xD3 C\u1EAEN R\u1ED2I!"
+  - Key: over.body
+    Value: "Ph\u1EA3i \u0111i ti\xEAm ph\xF2ng d\u1EA1i ngay th\xF4i. M\xF3n \u0111\u1ED3
+      l\u1EA1i b\u1ECB ch\xF3 tha v\u1EC1 s\xE2n."
+  - Key: over.body.empty
+    Value: "Ph\u1EA3i \u0111i ti\xEAm ph\xF2ng d\u1EA1i ngay th\xF4i. Kho\u1EBB l\u1EA1i
+      r\u1ED3i m\xECnh th\u1EED l\u1EA7n n\u1EEFa!"
+  - Key: over.supply
+    Value: "C\xF4 y t\xE1 cho th\xEAm d\xE9p, chu\u1ED1i \u0111\u1EC3 ph\xF2ng th\xE2n"
+  - Key: over.fee
+    Value: "Ti\u1EC1n ti\xEAm: {0}"
+  - Key: over.free
+    Value: "C\xF4 y t\xE1 ti\xEAm mi\u1EC5n ph\xED"
+  - Key: over.continue
+    Value: "L\xE0m l\u1EA1i"
+  - Key: over.tip1
+    Value: "Nh\u1EDB nh\xE9: b\u1ECB ch\xF3 c\u1EAFn th\u1EADt th\xEC r\u1EEDa v\u1EBFt
+      th\u01B0\u01A1ng b\u1EB1ng x\xE0 ph\xF2ng d\u01B0\u1EDBi v\xF2i n\u01B0\u1EDBc
+      15 ph\xFAt, r\u1ED3i \u0111\u1EBFn c\u01A1 s\u1EDF y t\u1EBF ngay."
+  - Key: over.tip2
+    Value: "Nghe ti\u1EBFng g\u1EA7m th\xEC n\xE9 sang ngang, \u0111\u1EEBng c\u1EAFm
+      \u0111\u1EA7u ch\u1EA1y th\u1EB3ng."
+  - Key: over.tip3
+    Value: "Ch\xF3 n\u01B0\u1EDBc r\xFAt v\xE0i gi\xE2y l\xE0 m\u1EC7t. Ch\u1EA1y
+      v\xF2ng quanh \u0111\u1ED1ng r\u01A1m \u0111\u1EC3 c\xE2u gi\u1EDD."
+  - Key: over.tip4
+    Value: "Th\u1EA3 v\u1ECF chu\u1ED1i ngay l\u1ED1i ra tr\u01B0\u1EDBc khi v\xE0o
+      l\u1EA5y \u0111\u1ED3."
+  - Key: win.title
+    Value: "XONG NHI\u1EC6M V\u1EE4!"
+  - Key: win.item
+    Value: "\u0110\xE3 tr\u1EA3 {0}"
+  - Key: win.reward
+    Value: "Ph\u1EA7n th\u01B0\u1EDFng"
+  - Key: win.progress
+    Value: "\u0110\u1ED3 \u0111\xE3 tr\u1EA3: {0}/{1}"
+  - Key: win.next
+    Value: "Ti\u1EBFp t\u1EE5c"
+  - Key: end.title
+    Value: "H\u1ED8I L\xC0NG"
+  - Key: end.text
+    Value: "T\u1EEB h\xF4m \u0111\xF3, c\xE1nh c\u1ED5ng nh\xE0 \xF4ng B\u1EA3y kh\xF4ng
+      bao gi\u1EDD \u0111\xF3ng n\u1EEFa. B\u1EA3y ch\xFA ch\xF3 \u0111\xE3 ti\xEAm
+      ph\xF2ng, \u0111eo v\xF2ng c\u1ED5 \u0111\u1ECF v\xE0 tr\u1EDF th\xE0nh b\u1EA1n
+      c\u1EE7a c\u1EA3 l\xE0ng."
+  - Key: end.continue
+    Value: "D\u1EA1o ch\u01A1i ti\u1EBFp"
+  - Key: begin.continue
+    Value: "Ch\u01A1i ti\u1EBFp"
+  - Key: begin.new
+    Value: "Ch\u01A1i m\u1EDBi"
+  - Key: begin.play
+    Value: "Ch\u01A1i"
+  - Key: begin.sure
+    Value: "Xo\xE1, l\xE0m l\u1EA1i?"
+  - Key: begin.sub
+    Value: "B\u1EA3y con ch\xF3 nh\xE0 \xF4ng B\u1EA3y"
+  - Key: load.title
+    Value: "\u0110ang m\u1EDF c\u1ED5ng l\xE0ng..."
+  - Key: load.tip1
+    Value: "\u0110\u1EA9y nh\u1EB9 c\u1EA7n \u0111\u1EC3 \u0111i r\xF3n r\xE9n, ch\xF3
+      th\xEDnh tai m\u1EA5y c\u0169ng kh\xF3 nghe."
+  - Key: load.tip2
+    Value: "Nghe ti\u1EBFng g\u1EA7m l\xE0 ch\xF3 s\u1EAFp v\u1ED3. N\xE9 sang ngang
+      ngay!"
+  - Key: load.tip3
+    Value: "Ch\u1EA1y v\xE0o ch\u1EE3, b\u1EBFn c\xE2u hay ru\u1ED9ng th\xEC ch\xF3
+      kh\xF4ng d\xE1m theo."
+  - Key: load.tip4
+    Value: "Con \u0111\u1EA7u \u0111\xE0n nh\u1EA3y qua \u0111\u01B0\u1EE3c d\xE9p,
+      con \u0111eo tai nghe nh\u1EA3y qua \u0111\u01B0\u1EE3c chu\u1ED1i."
+  - Key: load.tip5
+    Value: "Tr\u1ED3ng l\xFAa l\u1EDDi nh\u1EA5t, b\xE1n m\u1ED9t v\u1EE5 l\xE0 \u0111\u1EE7
+      ti\u1EC1n mua d\xE9p."
+  - Key: load.tip6
+    Value: "Ch\xF3 n\u01B0\u1EDBc r\xFAt v\xE0i gi\xE2y l\xE0 m\u1EC7t. V\xF2ng quanh
+      \u0111\u1ED1ng r\u01A1m m\xE0 c\xE2u gi\u1EDD."
+  - Key: load.tip7
+    Value: "Nu\xF4i ch\xF3 nh\u1EDB ti\xEAm ph\xF2ng d\u1EA1i m\u1ED7i n\u0103m m\u1ED9t
+      l\u1EA7n nh\xE9!"
+  - Key: fish.wait1
+    Value: "\u0110ang ch\u1EDD c\xE1 c\u1EAFn c\xE2u"
+  - Key: fish.wait2
+    Value: "Su\u1EF5t, kh\u1EBD th\xF4i k\u1EBBo c\xE1 ch\u1EA1y"
+  - Key: fish.wait3
+    Value: "Phao \u0111ang nh\u1EA5p nh\xF4"
+  - Key: fish.bite
+    Value: "C\xE1 c\u1EAFn c\xE2u r\u1ED3i!"
+  - Key: item.book2
+    Value: "Quy\u1EC3n Trung thu"
+  - Key: item.book2.note
+    Value: "D\xE1n th\xEAm 16 k\u1EF7 ni\u1EC7m"
+  - Key: item.book3
+    Value: "Quy\u1EC3n T\u1EBFt"
+  - Key: item.book3.note
+    Value: "D\xE1n th\xEAm 16 k\u1EF7 ni\u1EC7m"
+  - Key: item.book4
+    Value: "Quy\u1EC3n b\u1EA3y con ch\xF3"
+  - Key: item.book4.note
+    Value: "D\xE1n th\xEAm 16 k\u1EF7 ni\u1EC7m"
+  - Key: item.eat_bundle
+    Value: "C\u1EA3 b\u1ED9 n\xE2ng c\u1EA5p"
+  - Key: item.eat_bundle.note
+    Value: "Hai b\xE0n, n\u1ED3i to, qu\u1EA1t, t\u1EE7 k\xEDnh, tivi"
+  - Key: item.eat_table3
+    Value: "B\xE0n th\u1EE9 ba"
+  - Key: item.eat_table3.note
+    Value: "Th\xEAm hai ch\u1ED7 ng\u1ED3i"
+  - Key: item.eat_table4
+    Value: "B\xE0n th\u1EE9 t\u01B0"
+  - Key: item.eat_table4.note
+    Value: "Th\xEAm hai ch\u1ED7 ng\u1ED3i"
+  - Key: item.eat_pot
+    Value: "N\u1ED3i to"
+  - Key: item.eat_pot.note
+    Value: "N\u1EA5u th\xEAm canh b\xED v\xE0 ch\xE8 b\xED \u0111\u1ECF"
+  - Key: item.eat_fan
+    Value: "Qu\u1EA1t m\xE1y"
+  - Key: item.eat_fan.note
+    Value: "Kh\xE1ch m\xE1t n\xEAn ch\u1EDD l\xE2u h\u01A1n"
+  - Key: item.eat_cabinet
+    Value: "T\u1EE7 k\xEDnh"
+  - Key: item.eat_cabinet.note
+    Value: "Kh\xE1ch tr\u1EA3 th\xEAm m\u1ED9t ph\u1EA7n m\u01B0\u1EDDi"
+  - Key: item.eat_tv
+    Value: Tivi
+  - Key: item.eat_tv.note
+    Value: "Kh\xE1ch tr\u1EA3 th\xEAm 15 ph\u1EA7n tr\u0103m"
+  - Key: item.san_xich_du
+    Value: "X\xEDch \u0111u"
+  - Key: item.san_xich_du.note
+    Value: "Treo ngay g\xF3c s\xE2n nh\xE0"
+  - Key: item.san_be_ca
+    Value: "B\u1EC3 c\xE1"
+  - Key: item.san_be_ca.note
+    Value: "Nu\xF4i m\u1EA5y con c\xE1 c\xE2u \u0111\u01B0\u1EE3c"
+  - Key: item.san_chuong_ga
+    Value: "Chu\u1ED3ng g\xE0"
+  - Key: item.san_chuong_ga.note
+    Value: "S\xE1ng n\xE0o c\u0169ng c\xF3 tr\u1EE9ng"
+  - Key: item.san_gian_bau
+    Value: "Gi\xE0n b\u1EA7u"
+  - Key: item.san_gian_bau.note
+    Value: "M\xE1t r\u01B0\u1EE3i c\u1EA3 bu\u1ED5i tr\u01B0a"
+  - Key: item.san_nha_cho
+    Value: "Nh\xE0 cho ch\xF3"
+  - Key: item.san_nha_cho.note
+    Value: "\u0110\u1EC3 d\xE0nh cho con \u0111i c\xF9ng"
+  - Key: item.san_ghe_tre
+    Value: "Ch\xF5ng tre"
+  - Key: item.san_ghe_tre.note
+    Value: "N\u1EB1m ng\u1EAFm sao th\xEC nh\u1EA5t"
+  - Key: item.san_bap_benh
+    Value: "B\u1EADp b\xEAnh"
+  - Key: item.san_bap_benh.note
+    Value: "Ch\u01A1i v\u1EDBi b\xE9 Na"
+  - Key: item.san_den_sao
+    Value: "C\xE2y \u0111\xE8n \xF4ng sao"
+  - Key: item.san_den_sao.note
+    Value: "T\u1ED1i n\xE0o c\u0169ng s\xE1ng"
+  - Key: item.san_chuong_gio
+    Value: "Chu\xF4ng gi\xF3"
+  - Key: item.san_chuong_gio.note
+    Value: "Gi\xF3 qua l\xE0 leng keng"
+  - Key: item.san_cot_den
+    Value: "C\u1ED9t \u0111\xE8n l\u1ED3ng"
+  - Key: item.san_cot_den.note
+    Value: "Qu\xE0 ri\xEAng c\u1EE7a S\u1ED5 m\xF9a"
+  - Key: item.ao_xanh
+    Value: "\xC1o xanh tr\u1EDDi"
+  - Key: item.ao_xanh.note
+    Value: "M\xE1t nh\u01B0 bu\u1ED5i s\xE1ng"
+  - Key: item.ao_tim
+    Value: "\xC1o t\xEDm hoa sim"
+  - Key: item.ao_tim.note
+    Value: "M\xE0u \u0111\u1ED3i sim ng\xE0y h\xE8"
+  - Key: item.ao_ba_ba
+    Value: "\xC1o b\xE0 ba n\xE2u"
+  - Key: item.ao_ba_ba.note
+    Value: "Y nh\u01B0 \xF4ng B\u1EA3y h\u1ED3i tr\u1EBB"
+  - Key: item.ao_cham
+    Value: "\xC1o ch\u1EA5m bi v\xE0ng"
+  - Key: item.ao_cham.note
+    Value: "Nh\xECn t\u1EEB xa \u0111\xE3 th\u1EA5y"
+  - Key: item.ao_doi
+    Value: "\xC1o \u0111\u1ED9i b\xF3ng l\xE0ng"
+  - Key: item.ao_doi.note
+    Value: "\xC1o tr\u1EAFng qu\u1EA7n \u0111\u1ECF ra s\xE2n"
+  - Key: item.ao_mua
+    Value: "\xC1o m\xF9a v\xE0ng"
+  - Key: item.ao_mua.note
+    Value: "Qu\xE0 ri\xEAng c\u1EE7a S\u1ED5 m\xF9a"
+  - Key: item.dep_to_ong
+    Value: "D\xE9p t\u1ED5 ong"
+  - Key: item.dep_to_ong.note
+    Value: "Nh\xE0 n\xE0o c\u0169ng c\xF3 m\u1ED9t \u0111\xF4i"
+  - Key: item.dep_lao
+    Value: "D\xE9p l\xE0o"
+  - Key: item.dep_lao.note
+    Value: "N\xE9m bay v\xE8o v\xE8o"
+  - Key: item.dep_nhua
+    Value: "D\xE9p nh\u1EF1a"
+  - Key: item.dep_nhua.note
+    Value: "\u0110i h\u1ECDc m\u01B0a c\u0169ng ch\u1EB3ng lo"
+  - Key: item.guoc_moc
+    Value: "Gu\u1ED1c m\u1ED9c"
+  - Key: item.guoc_moc.note
+    Value: "L\xF3c c\xF3c c\u1EA3 x\xF3m nghe"
+  - Key: item.dep_rau
+    Value: "D\xE9p r\xE2u"
+  - Key: item.dep_rau.note
+    Value: "\u0110i m\xE3i kh\xF4ng m\xF2n"
+  - Key: item.dep_ech
+    Value: "D\xE9p \u1EBFch xanh"
+  - Key: item.dep_ech.note
+    Value: "K\xEAu \u1ED9p m\u1ED9t c\xE1i khi tr\xFAng"
+  - Key: item.dep_sao
+    Value: "D\xE9p \u0111\xE8n sao"
+  - Key: item.dep_sao.note
+    Value: "Qu\xE0 ri\xEAng c\u1EE7a S\u1ED5 m\xF9a"
+  - Key: item.dep_tet
+    Value: "D\xE9p g\u1EA5m T\u1EBFt"
+  - Key: item.dep_tet.note
+    Value: "N\u1EB1m trong B\u1ED9 \u0111\u1ED3 T\u1EBFt"
+  - Key: item.fish_pack
+    Value: "G\xF3i c\xE2u c\xE1"
+  - Key: item.fish_pack.note
+    Value: "C\u1EA7n c\xE2u si\xEAu c\u1EA5p, n\xF3n c\xE2u, x\xF4 c\xE1"
+  - Key: item.fish_set
+    Value: "N\xF3n c\xE2u v\xE0 x\xF4 c\xE1"
+  - Key: item.fish_set.note
+    Value: "N\xF3n xanh r\xEAu, x\xF4 c\xE1 \u0111\u1EC3 c\u1EA1nh b\u1EBFn"
+  - Key: item.tet_set
+    Value: "B\u1ED9 \u0111\u1ED3 T\u1EBFt"
+  - Key: item.tet_set.note
+    Value: "\xC1o g\u1EA5m, d\xE9p g\u1EA5m, s\xE2n nh\xE0 \u0111\u1EA7y hoa \u0111\xE0o"
+  - Key: item.trungthu_set
+    Value: "B\u1ED9 \u0111\u1ED3 Trung thu"
+  - Key: item.trungthu_set.note
+    Value: "\xC1o \u0111\xEAm r\u1EB1m, c\u1ED5ng \u0111\xE8n sao \u1EDF s\xE2n nh\xE0"
+  - Key: item.season_pass
+    Value: "S\u1ED5 m\xF9a"
+  - Key: item.season_pass.note
+    Value: "Th\xEAm m\u1ED9t d\xE3y qu\xE0, d\xF9ng tr\u1ECDn ba th\xE1ng"
+  - Key: item.no_ads
+    Value: "T\u1EAFt qu\u1EA3ng c\xE1o t\u1EF1 hi\u1EC7n"
+  - Key: item.no_ads.note
+    Value: "Qu\u1EA3ng c\xE1o \u0111\u1ED5i qu\xE0 v\u1EABn c\xF2n, mu\u1ED1n th\xEC
+      m\u1EDBi xem"
+  - Key: mem_ball
+    Value: "Qu\u1EA3 b\xF3ng c\u1EE7a T\xE8o"
+  - Key: mem_ball.text
+    Value: "L\u1EA7n \u0111\u1EA7u chui v\xE0o s\xE2n b\u1EA3y con ch\xF3, tim \u0111\u1EADp
+      to h\u01A1n c\u1EA3 ti\u1EBFng s\u1EE7a."
+  - Key: mem_ball.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_kite
+    Value: "Con di\u1EC1u c\u1EE7a b\xE9 Na"
+  - Key: mem_kite.text
+    Value: "R\xE1ch m\u1ED9t g\xF3c, d\xE1n l\u1EA1i b\u1EB1ng h\u1ED3 n\u1EA5u t\u1EEB
+      c\u01A1m ngu\u1ED9i."
+  - Key: mem_kite.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_flute
+    Value: "C\xE2y s\xE1o c\u1EE7a B\u1EDDm"
+  - Key: mem_flute.text
+    Value: "Th\u1ED5i l\xEAn m\u1ED9t ti\u1EBFng, c\u1EA3 \u0111\xE0n tr\xE2u quay
+      \u0111\u1EA7u l\u1EA1i."
+  - Key: mem_flute.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_rod
+    Value: "C\u1EA7n c\xE2u c\u1EE7a ch\xFA T\u01B0"
+  - Key: mem_rod.text
+    Value: "C\u1EA7n cong m\xE0 tay ng\u01B0\u1EDDi c\xE2u th\xEC v\u1EEFng."
+  - Key: mem_rod.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_flag
+    Value: "L\xE1 c\u1EDD hi\u1EC7u"
+  - Key: mem_flag.text
+    Value: "Ph\u1EA5t m\u1ED9t c\xE1i, \u0111o\xE0n t\xE0u d\xE0i ngo\u1EB1ng ch\u1ECBu
+      d\u1EEBng."
+  - Key: mem_flag.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_king
+    Value: "Qu\xE2n c\u1EDD Vua"
+  - Key: mem_king.text
+    Value: "\xD4ng B\u1EA3y lau b\xF3ng \u0111\u1EBFn soi \u0111\u01B0\u1EE3c m\u1EB7t."
+  - Key: mem_king.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_drum
+    Value: "D\xF9i tr\u1ED1ng \u0111\xECnh"
+  - Key: mem_drum.text
+    Value: "T\xF9ng! C\u1EA3 l\xE0ng bi\u1EBFt l\xE0 h\u1ED9i m\u1EDF r\u1ED3i."
+  - Key: mem_drum.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n tr\u1EA3 \u0111\u1ED3 cho l\xE0ng"
+  - Key: mem_ch1
+    Value: "L\xE1 th\u01B0 \u0111\u1EA7u ti\xEAn"
+  - Key: mem_ch1.text
+    Value: "D\xEDnh m\u1ED9t d\u1EA5u ch\xE2n ch\xF3, \u0111\u1ECDc v\u1EABn r\xF5
+      t\u1EEBng ch\u1EEF."
+  - Key: mem_ch1.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch2
+    Value: "Tr\u01B0a tr\u1ED1n ng\u1EE7"
+  - Key: mem_ch2.text
+    Value: "Trong t\xFAi l\xFAc n\xE0o c\u0169ng c\xF3 ba vi\xEAn bi v\xE0 m\u1ED9t
+      l\u1EDDi n\xF3i d\u1ED1i nho nh\u1ECF."
+  - Key: mem_ch2.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch3
+    Value: "B\xF3 h\xE0nh ch\u1EA1y \u0111ua"
+  - Key: mem_ch3.text
+    Value: "V\u1EC1 t\u1EDBi n\u01A1i, h\xE0nh c\xF2n t\u01B0\u01A1i m\xE0 ng\u01B0\u1EDDi
+      th\xEC h\xE9o."
+  - Key: mem_ch3.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch4
+    Value: "T\xF4 ch\xE1o ra ga"
+  - Key: mem_ch4.text
+    Value: "Hai tay b\u01B0ng ch\xE1o, hai ch\xE2n ch\u1EA1y ch\xF3."
+  - Key: mem_ch4.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch5
+    Value: "Ba \u0111i\u1EC3m"
+  - Key: mem_ch5.text
+    Value: "N\xF3i th\u1EADt v\u1EDBi m\u1EB9 xong, t\u1EF1 nhi\xEAn nh\u1EB9 c\u1EA3
+      ng\u01B0\u1EDDi."
+  - Key: mem_ch5.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch6
+    Value: "\u0110\xEAm c\xFAp \u0111i\u1EC7n"
+  - Key: mem_ch6.text
+    Value: "B\u1EA3y ng\u1ECDn \u0111\xE8n d\u1EA7u, c\u1EA3 x\xF3m l\u1EA1i ra ng\u1ED3i
+      k\u1EC3 chuy\u1EC7n."
+  - Key: mem_ch6.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch7
+    Value: "C\xE1i \u0111\xE0i c\u1EE7a b\u1ED1"
+  - Key: mem_ch7.text
+    Value: "V\u1ED7 hai c\xE1i v\xE0o h\xF4ng l\xE0 n\xF3 l\u1EA1i n\xF3i."
+  - Key: mem_ch7.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch8
+    Value: "Con c\xE1 \u0111\u1EC3 ph\u1EA7n b\u1ED1"
+  - Key: mem_ch8.text
+    Value: "Kh\xFAc gi\u1EEFa m\u1EB9 c\u1EA5t ri\xEAng, kh\xF4ng ai \u0111\u01B0\u1EE3c
+      \u0111\u1EE5ng v\xE0o."
+  - Key: mem_ch8.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch9
+    Value: "\u0110\xE1m gi\u1ED7 nh\xE0 b\xE0 T\xE1m"
+  - Key: mem_ch9.text
+    Value: "T\xE1m m\xE2m c\u1ED7, ba con ch\xF3, m\u1ED9t \u0111\u1EE9a \u01B0\u1EDBt
+      \u0111\u1EABm m\u1ED3 h\xF4i."
+  - Key: mem_ch9.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_ch10
+    Value: "C\u1EA3 nh\xE0 m\xECnh"
+  - Key: mem_ch10.text
+    Value: "T\u1EA5m \u1EA3nh ch\u1EE5p ngay t\u1ED1i b\u1ED1 v\u1EC1."
+  - Key: mem_ch10.hint
+    Value: "L\xE0m ti\u1EBFp chuy\u1EC7n Ch\u1EDD b\u1ED1 v\u1EC1, b\u1EAFt \u0111\u1EA7u
+      t\u1EEB qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_dog_leader
+    Value: "Chi\u1EBFc v\xF2ng gai"
+  - Key: mem_dog_leader.text
+    Value: "Con \u0111\u1EA7u \u0111\xE0n \u0111eo l\u1EA1i v\xF2ng, \u0111i th\u1EB3ng
+      l\u01B0ng h\u1EB3n."
+  - Key: mem_dog_leader.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_dog_listener
+    Value: "B\u1EA7y ch\xF3 con"
+  - Key: mem_dog_listener.text
+    Value: "N\xF3 nghe th\u1EA5y ti\u1EBFng kh\xF3c m\xE0 c\u1EA3 l\xE0ng kh\xF4ng
+      ai nghe."
+  - Key: mem_dog_listener.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_dog_tracker
+    Value: "\u0110\xF4i d\xE9p tr\u01B0\u1EDBc hi\xEAn"
+  - Key: mem_dog_tracker.text
+    Value: "Nh\xE0 c\u0169 kh\xF4ng c\xF2n ai, \u0111\xF4i d\xE9p v\u1EABn \u0111\u1EE3i."
+  - Key: mem_dog_tracker.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_dog_alarm
+    Value: "K\u1EBB tr\u1ED9m g\xE0"
+  - Key: mem_dog_alarm.text
+    Value: "\u0110\u1EE9ng th\u1EB3ng l\u01B0ng, m\u1EB7t t\u1EC9nh b\u01A1, m\u1ED3m
+      c\xF2n d\xEDnh l\xF4ng."
+  - Key: mem_dog_alarm.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_dog_sleeper
+    Value: "\u0110\xEAm n\xE0o c\u0169ng th\u1EE9c"
+  - Key: mem_dog_sleeper.text
+    Value: "Ng\u1EE7 ng\xE0y l\xE0 v\xEC \u0111\xEAm ph\u1EA3i canh thanh ch\u1EAFn
+      t\xE0u."
+  - Key: mem_dog_sleeper.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_dog_patrol
+    Value: "M\u1ED9t v\xF2ng quanh l\xE0ng"
+  - Key: mem_dog_patrol.text
+    Value: "Ng\u1ECDn \u0111\xE8n c\u1EE7a \xF4ng B\u1EA3y \u0111i t\u1EDBi \u0111\xE2u,
+      ch\xF3 im t\u1EDBi \u0111\xF3."
+  - Key: mem_dog_patrol.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_dog_clever
+    Value: "C\xE1i b\u1EABy \u1EDF qu\xE1n m\u1EB9"
+  - Key: mem_dog_clever.text
+    Value: "B\xE1nh m\u1EA5t ba h\xF4m, th\u1EE7 ph\u1EA1m c\xF3 \u0111u\xF4i."
+  - Key: mem_dog_clever.hint
+    Value: "H\u1EBFt truy\u1EC7n, v\xE0o s\xE2n \xF4ng B\u1EA3y nghe chuy\u1EC7n
+      t\u1EEBng con"
+  - Key: mem_job_tyre
+    Value: "Chi\u1EBFc l\u1ED1p xe"
+  - Key: mem_job_tyre.text
+    Value: "Kh\xF4ng c\u1EA7n xe, ch\u1EC9 c\u1EA7n l\u1ED1p v\u1EDBi c\xE1i que."
+  - Key: mem_job_tyre.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_cricket
+    Value: "Con d\u1EBF trong bao di\xEAm"
+  - Key: mem_job_cricket.text
+    Value: "\u0110\xEAm n\u1EB1m nghe n\xF3 g\xE1y, nh\u1EDB m\xE3i."
+  - Key: mem_job_cricket.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_candy
+    Value: "K\u1EB9o k\xE9o"
+  - Key: mem_job_candy.text
+    Value: "\u0110\u1ED5i b\u1EB1ng lon v\u1EDBi l\xF4ng v\u1ECBt, ng\u1ECDt d\xEDnh
+      r\u0103ng."
+  - Key: mem_job_candy.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_shuttle
+    Value: "Qu\u1EA3 c\u1EA7u tr\xEAn m\xE1i \u0111\xECnh"
+  - Key: mem_job_shuttle.text
+    Value: "M\xE1i \u0111\xECnh gi\u1EEF nhi\u1EC1u \u0111\u1ED3 ch\u01A1i h\u01A1n
+      c\u1EA3 c\u1EEDa h\xE0ng."
+  - Key: mem_job_shuttle.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_worm
+    Value: Lon giun
+  - Key: mem_job_worm.text
+    Value: "\u0110\xE0o ch\u1ED7 \u0111\u1EA5t \u1EA9m, c\xE0ng m\u1EC1m c\xE0ng
+      nhi\u1EC1u."
+  - Key: mem_job_worm.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_water
+    Value: "G\xE1nh n\u01B0\u1EDBc gi\u1EBFng"
+  - Key: mem_job_water.text
+    Value: "\u0110i ch\u1EADm m\xE0 \u0111\u1EA7y c\xF2n h\u01A1n ch\u1EA1y nhanh
+      m\xE0 v\u01A1i."
+  - Key: mem_job_water.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_calf
+    Value: "C\xE1i m\xF5 c\u1EE7a con ngh\xE9"
+  - Key: mem_job_calf.text
+    Value: "L\u1ED1c c\u1ED1c m\u1ED9t ti\u1EBFng l\xE0 bi\u1EBFt n\xF3 \u1EDF \u0111\xE2u."
+  - Key: mem_job_calf.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_school
+    Value: "D\u1EAFt em \u0111i h\u1ECDc"
+  - Key: mem_job_school.text
+    Value: "\u0110i ch\u1EADm l\u1EA1i m\u1ED9t ch\xFAt, con \u0111\u01B0\u1EDDng
+      d\xE0i th\xEAm m\u1ED9t ch\xFAt."
+  - Key: mem_job_school.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_birds
+    Value: "Ng\u01B0\u1EDDi r\u01A1m"
+  - Key: mem_job_birds.text
+    Value: "\u0110\u1EE9ng gi\u1EEFa n\u1EAFng c\u1EA3 ng\xE0y m\xE0 v\u1EABn c\u01B0\u1EDDi."
+  - Key: mem_job_birds.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_race
+    Value: "Nh\u1EA5t l\xE0ng"
+  - Key: mem_job_race.text
+    Value: "C\xFAp l\xE0m t\u1EEB h\u1ED9p s\u1EEFa m\xE0 qu\xFD h\u01A1n v\xE0ng."
+  - Key: mem_job_race.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_job_fish
+    Value: "Thi c\xE2u v\u1EDBi ch\xFA T\u01B0"
+  - Key: mem_job_fish.text
+    Value: "Ch\xFA T\u01B0 thua m\xE0 c\u01B0\u1EDDi to nh\u1EA5t b\u1EBFn."
+  - Key: mem_job_fish.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_fest_market
+    Value: "Phi\xEAn ch\u1EE3 T\u1EBFt"
+  - Key: mem_fest_market.text
+    Value: "B\xE1n h\u1EBFt g\xE1nh rau, m\u1EB9 mua cho c\xE1i b\xE1nh ch\u01B0ng."
+  - Key: mem_fest_market.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin m\u1EA5y ng\xE0y s\u1EAFm
+      T\u1EBFt"
+  - Key: mem_fest_movie
+    Value: "Phim b\xE3i"
+  - Key: mem_fest_movie.text
+    Value: "Chi\u1EBFc d\xE9p gi\u1EEF ch\u1ED7, c\u1EA3 x\xF3m ng\u1ED3i chung m\u1ED9t
+      t\u1EA5m m\xE0n."
+  - Key: mem_fest_movie.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u01B0\u1EDBi g\u1ED1c
+      \u0111a"
+  - Key: mem_fish_ro
+    Value: "C\xE1 r\xF4"
+  - Key: mem_fish_ro.text
+    Value: "V\xE2y nh\u1ECDn ho\u1EAFt, b\u1EAFt kh\xF4ng kh\xE9o l\xE0 ch\u1EA3y
+      m\xE1u tay."
+  - Key: mem_fish_ro.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_diec
+    Value: "C\xE1 di\u1EBFc"
+  - Key: mem_fish_diec.text
+    Value: "Kho v\u1EDBi g\u1EEBng, th\u01A1m t\u1EDBi \u0111\u1EA7u ng\xF5."
+  - Key: mem_fish_diec.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_longtong
+    Value: "C\xE1 l\xF2ng tong"
+  - Key: mem_fish_longtong.text
+    Value: "B\xE9 t\xED m\xE0 nhanh nh\u01B0 ch\u1EDBp."
+  - Key: mem_fish_longtong.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_chach
+    Value: "C\xE1 ch\u1EA1ch"
+  - Key: mem_fish_chach.text
+    Value: "Tr\u01A1n tu\u1ED9t, n\u1EAFm \u0111\u1EB1ng n\xE0o c\u0169ng tr\u01B0\u1EE3t."
+  - Key: mem_fish_chach.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_chep
+    Value: "C\xE1 ch\xE9p"
+  - Key: mem_fish_chep.text
+    Value: "Nghe k\u1EC3 n\xF3 v\u01B0\u1EE3t v\u0169 m\xF4n ho\xE1 r\u1ED3ng."
+  - Key: mem_fish_chep.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_loc
+    Value: "C\xE1 l\xF3c"
+  - Key: mem_fish_loc.text
+    Value: "N\u01B0\u1EDBng r\u01A1m l\xE0 \u0111\xFAng v\u1ECB nh\u1EA5t."
+  - Key: mem_fish_loc.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_tre
+    Value: "C\xE1 tr\xEA"
+  - Key: mem_fish_tre.text
+    Value: "Ria m\xE9p oai nh\u1EA5t s\xF4ng."
+  - Key: mem_fish_tre.hint
+    Value: "C\xE2u \u1EDF b\u1EBFn ph\xEDa \u0111\xF4ng"
+  - Key: mem_fish_chepvang
+    Value: "C\xE1 ch\xE9p v\xE0ng"
+  - Key: mem_fish_chepvang.text
+    Value: "Ng\u1EAFm m\u1ED9t l\xFAc r\u1ED3i th\u1EA3, \u01B0\u1EDBc m\u1ED9t \u0111i\u1EC1u."
+  - Key: mem_fish_chepvang.hint
+    Value: "C\xE1 hi\u1EBFm, d\xF9ng m\u1ED3i si\xEAu \u0111\u1EC9nh d\u1EC5 g\u1EB7p
+      h\u01A1n"
+  - Key: mem_fish_co
+    Value: "C\xE1 c\u1EDD"
+  - Key: mem_fish_co.text
+    Value: "Xo\xE8 v\xE2y nh\u01B0 l\xE1 c\u1EDD h\u1ED9i."
+  - Key: mem_fish_co.hint
+    Value: "C\xE1 hi\u1EBFm, ch\u1EC9 ra ban ng\xE0y"
+  - Key: mem_fish_luon
+    Value: "L\u01B0\u01A1n \u0111\xEAm"
+  - Key: mem_fish_luon.text
+    Value: "T\u1ED1i m\u1ECBt m\u1EDBi ch\u1ECBu l\xF3 \u0111\u1EA7u ra."
+  - Key: mem_fish_luon.hint
+    Value: "C\xE1 hi\u1EBFm, ch\u1EC9 ra bu\u1ED5i t\u1ED1i"
+  - Key: mem_tat_lon
+    Value: "Ch\u1ED3ng lon \u0111\u1ED5"
+  - Key: mem_tat_lon.text
+    Value: "Lo\u1EA3ng xo\u1EA3ng m\u1ED9t c\xE1i, c\u1EA3 s\xE2n \u0111\xECnh reo."
+  - Key: mem_tat_lon.hint
+    Value: "\u0110\u01B0\u1EE3c t\u1EEB hai sao \u1EDF tr\xF2 n\xE0y"
+  - Key: mem_o_an_quan
+    Value: "\xD4 \u0103n quan"
+  - Key: mem_o_an_quan.text
+    Value: "V\u1EA1ch b\u1EB1ng g\u1EA1ch non, qu\xE2n b\u1EB1ng s\u1ECFi su\u1ED1i."
+  - Key: mem_o_an_quan.hint
+    Value: "\u0110\u01B0\u1EE3c t\u1EEB hai sao \u1EDF tr\xF2 n\xE0y"
+  - Key: mem_tha_dieu
+    Value: "Cu\u1ED9n d\xE2y di\u1EC1u"
+  - Key: mem_tha_dieu.text
+    Value: "Th\u1EA3 h\u1EBFt d\xE2y r\u1ED3i v\u1EABn c\xF2n mu\u1ED1n cao n\u1EEFa."
+  - Key: mem_tha_dieu.hint
+    Value: "\u0110\u01B0\u1EE3c t\u1EEB hai sao \u1EDF tr\xF2 n\xE0y"
+  - Key: mem_nhay_day
+    Value: "S\u1EE3i d\xE2y nh\u1EA3y"
+  - Key: mem_nhay_day.text
+    Value: "B\u1EC7n b\u1EB1ng d\xE2y chu\u1ED1i kh\xF4, ch\u1EAFc ra ph\u1EBFt."
+  - Key: mem_nhay_day.hint
+    Value: "\u0110\u01B0\u1EE3c t\u1EEB hai sao \u1EDF tr\xF2 n\xE0y"
+  - Key: mem_da_bong
+    Value: "Qu\u1EA3 b\xF3ng v\xE0ng x\xF3m \u0110\xECnh"
+  - Key: mem_da_bong.text
+    Value: "Huy ch\u01B0\u01A1ng l\xE0 n\u1EAFp chai bia \u0111\u1EADp d\u1EB9t."
+  - Key: mem_da_bong.hint
+    Value: "\u0110\u01B0\u1EE3c t\u1EEB hai sao \u1EDF tr\xF2 n\xE0y"
+  - Key: mem_kem
+    Value: "Que kem n\u0103m tr\u0103m"
+  - Key: mem_kem.text
+    Value: "M\xFAt th\u1EADt ch\u1EADm cho l\xE2u h\u1EBFt."
+  - Key: mem_kem.hint
+    Value: "D\u1EA1o trong l\xE0ng, th\u1EBF n\xE0o c\u0169ng g\u1EB7p"
+  - Key: mem_ga
+    Value: "Chi\u1EBFc l\xF4ng g\xE0"
+  - Key: mem_ga.text
+    Value: "B\u1EAFt \u0111\u01B0\u1EE3c b\u1ED1n con, d\xEDnh \u0111\u1EA7y l\xF4ng."
+  - Key: mem_ga.hint
+    Value: "D\u1EA1o trong l\xE0ng, th\u1EBF n\xE0o c\u0169ng g\u1EB7p"
+  - Key: mem_mua
+    Value: "Ch\u1EA1y th\xF3c"
+  - Key: mem_mua.text
+    Value: "H\u1EA1t m\u01B0a \u0111\u1EA7u ti\xEAn r\u01A1i l\xE0 c\u1EA3 x\xF3m
+      \xF9a ra s\xE2n."
+  - Key: mem_mua.hint
+    Value: "D\u1EA1o trong l\xE0ng, th\u1EBF n\xE0o c\u0169ng g\u1EB7p"
+  - Key: mem_dieu
+    Value: "Con di\u1EC1u \u0111\u1EE9t d\xE2y"
+  - Key: mem_dieu.text
+    Value: "Kh\xF4ng bi\u1EBFt c\u1EE7a ai, nh\u01B0ng bay \u0111\u1EB9p l\u1EAFm."
+  - Key: mem_dieu.hint
+    Value: "D\u1EA1o trong l\xE0ng, th\u1EBF n\xE0o c\u0169ng g\u1EB7p"
+  - Key: mem_tau
+    Value: "V\u1EABy t\xE0u"
+  - Key: mem_tau.text
+    Value: "Ng\u01B0\u1EDDi l\u1EA1 v\u1EABy l\u1EA1i m\xE0 vui c\u1EA3 ng\xE0y."
+  - Key: mem_tau.hint
+    Value: "D\u1EA1o trong l\xE0ng, th\u1EBF n\xE0o c\u0169ng g\u1EB7p"
+  - Key: mem_deliver
+    Value: "C\u1EB7p l\u1ED3ng c\u01A1m"
+  - Key: mem_deliver.text
+    Value: "Ch\u1EA1y t\u1EEB b\u1EBFp m\u1EB9 t\u1EDBi cu\u1ED1i l\xE0ng m\xE0 canh
+      ch\u01B0a ngu\u1ED9i."
+  - Key: mem_deliver.hint
+    Value: "Giao m\u1ED9t \u0111\u01A1n h\xE0ng cho qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: mem_serve
+    Value: "H\u0169 ti\u1EC1n l\u1EBB"
+  - Key: mem_serve.text
+    Value: "\u0110\u1EC3 d\xE0nh mua qu\xE0 cho b\u1ED1."
+  - Key: mem_serve.hint
+    Value: "Ph\u1EE5 m\u1EB9 b\u01B0ng b\xEA m\u1ED9t bu\u1ED5i"
+  - Key: mem_secret
+    Value: "B\u1EA3y ng\xE0y trong tu\u1EA7n"
+  - Key: mem_secret.text
+    Value: "B\u1EA3y con ch\xF3, ng\xE0y n\xE0o c\u0169ng c\xF3 \u0111\u1EE9a ra
+      c\u1ED5ng \u0111\xF3n."
+  - Key: mem_secret.hint
+    Value: "Th\xE2n v\u1EDBi b\xE0 con r\u1ED3i nghe \u0111\u1EE7 s\xE1u m\u1EA9u
+      chuy\u1EC7n"
+  - Key: q.ch1.title
+    Value: "L\xE1 th\u01B0 \u0111\u1EA7u ti\xEAn"
+  - Key: q.ch1.note
+    Value: "Con ch\xF3 \u0111eo t\xFAi tha m\u1EA5t l\xE1 th\u01B0 c\u1EE7a b\u1ED1"
+  - Key: letter.ch1
+    Value: "G\u1EEDi hai m\u1EB9 con,\n\nB\u1ED1 t\u1EDBi n\u01A1i b\xECnh an r\u1ED3i.
+      C\xF4ng tr\u01B0\u1EDDng \u0111\xF4ng vui, c\u01A1m b\u1EBFp t\u1EADp th\u1EC3
+      m\u1EB7n h\u01A1n c\u01A1m m\u1EB9 n\u1EA5u nhi\u1EC1u.\n\nT\xED \u1EDF nh\xE0
+      nh\u1EDB \u0111\u1EE1 \u0111\u1EA7n m\u1EB9, \u0111\u1EEBng s\xFAt b\xF3ng
+      v\xE0o s\xE2n \xF4ng B\u1EA3y n\u1EEFa nh\xE9.\n\nB\u1ED1"
+  - Key: q.ch1.1
+    Value: "T\xED \u01A1i! B\xE1c \u0111\u01B0a th\u01B0 v\u1EEBa gh\xE9, c\xF3 th\u01B0
+      c\u1EE7a b\u1ED1 con \u0111\u1EA5y!"
+  - Key: q.ch1.2
+    Value: "Th\u01B0 c\u1EE7a b\u1ED1 \u1EA1? \u0110\xE2u h\u1EA3 m\u1EB9?"
+  - Key: q.ch1.3
+    Value: "M\u1EB9 v\u1EEBa \u0111\u1EC3 l\xEAn b\xE0n th\xEC con ch\xF3 \u0111eo
+      t\xFAi c\u1EE7a \xF4ng B\u1EA3y tha \u0111i m\u1EA5t. Con l\u1EA7n theo d\u1EA5u
+      ch\xE2n n\xF3 xem!"
+  - Key: q.ch1.4
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch1.5
+    Value: "L\u1EA7n theo d\u1EA5u ch\xE2n ch\xF3"
+  - Key: q.ch1.6
+    Value: "L\u1EA5y l\u1EA1i l\xE1 th\u01B0"
+  - Key: q.ch1.7
+    Value: "Th\u01B0 \u0111\xE2y m\u1EB9! H\u01A1i \u01B0\u1EDBt n\u01B0\u1EDBc mi\u1EBFng
+      m\u1ED9t t\xED..."
+  - Key: q.ch1.8
+    Value: "Kh\xF4ng sao, ch\u1EEF b\u1ED1 v\u1EABn r\xF5. Hai m\u1EB9 con m\xECnh
+      \u0111\u1ECDc nh\xE9."
+  - Key: q.ch1.9
+    Value: "\u0110em th\u01B0 v\u1EC1 cho m\u1EB9"
+  - Key: q.ch2.title
+    Value: "Tr\u1ED1n ng\u1EE7 tr\u01B0a"
+  - Key: q.ch2.note
+    Value: "R\xF3n r\xE9n ra b\xE3i b\xF3ng r\u1ED3i v\u1EC1 tr\u01B0\u1EDBc khi
+      m\u1EB9 d\u1EADy"
+  - Key: letter.ch2
+    Value: "G\u1EEDi T\xED,\n\nH\u1ED3i b\u1EB1ng tu\u1ED5i con, tr\u01B0a n\xE0o
+      b\u1ED1 c\u0169ng tr\u1ED1n ng\u1EE7 ra b\xE3i. \u0110\u1EEBng n\xF3i v\u1EDBi
+      m\u1EB9 l\xE0 b\u1ED1 k\u1EC3 nh\xE9.\n\nChi\u1EC1u v\u1EC1 nh\u1EDB r\u1EEDa
+      ch\xE2n r\u1ED3i h\xE3y l\xEAn gi\u01B0\u1EDDng.\n\nB\u1ED1"
+  - Key: q.ch2.1
+    Value: "Tr\u01B0a n\u1EAFng th\u1EBF n\xE0y, con n\u1EB1m ngh\u1EC9 m\u1ED9t
+      l\xE1t \u0111i. C\u1EA5m tr\u1ED1n \u0111i ch\u01A1i \u0111\u1EA5y nh\xE9!"
+  - Key: q.ch2.2
+    Value: "D\u1EA1... M\xE0 th\u1EB1ng T\xE8o h\u1EB9n m\xECnh ra b\xE3i b\xF3ng
+      r\u1ED3i. \u0110\u1EE3i m\u1EB9 g\xE0 g\u1EADt \u0111\xE3."
+  - Key: q.ch2.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch2.4
+    Value: "R\xF3n r\xE9n ra kh\u1ECFi qu\xE1n, \u0111\u1EEBng \u0111\u1EC3 m\u1EB9
+      d\u1EADy"
+  - Key: q.ch2.5
+    Value: "\u0110\xE1 hay l\u1EAFm! \u1EE6a m\xE0 tr\u1EC5 r\u1ED3i k\xECa, m\u1EB9
+      c\u1EADu d\u1EADy b\xE2y gi\u1EDD!"
+  - Key: q.ch2.6
+    Value: "Ra b\xE3i \u0111\xE1 b\xF3ng v\u1EDBi T\xE8o"
+  - Key: q.ch2.7
+    Value: "Ch\u1EA1y v\u1EC1 tr\u01B0\u1EDBc khi m\u1EB9 d\u1EADy"
+  - Key: q.ch2.8
+    Value: "Ng\u1EE7 ngoan qu\xE1 ta... \u01A0, sao \xE1o con \u01B0\u1EDBt \u0111\u1EABm
+      m\u1ED3 h\xF4i th\u1EBF kia?"
+  - Key: q.ch2.9
+    Value: "D\u1EA1... con n\u1EB1m m\u01A1 th\u1EA5y \u0111\xE1 b\xF3ng \u1EA1!"
+  - Key: q.ch2.10
+    Value: "R\xF3n r\xE9n v\u1EC1 ch\u1ED7 n\u1EB1m"
+  - Key: q.ch3.title
+    Value: "M\u1EB9 h\u1EBFt h\xE0nh"
+  - Key: q.ch3.note
+    Value: "Kh\xE1ch \u0111ang ch\u1EDD, ch\u1EA1y ra ch\u1EE3 mua g\u1EA5p"
+  - Key: letter.ch3
+    Value: "G\u1EEDi T\xED,\n\nM\u1EB9 vi\u1EBFt l\xE0 con ch\u1EA1y ra ch\u1EE3
+      mua h\xE0nh nhanh nh\u01B0 gi\xF3. B\u1ED1 \u0111\u1ECDc cho c\u1EA3 l\xE1n
+      nghe, ai c\u0169ng c\u01B0\u1EDDi.\n\nM\u1ED7i t\u1ED1i b\u1ED1 \u0111\u1EC3
+      d\xE0nh m\u1ED9t vi\xEAn k\u1EB9o cho con. \u0110\u1EA7y h\u1ED9p l\xE0 b\u1ED1
+      v\u1EC1.\n\nB\u1ED1"
+  - Key: q.ch3.1
+    Value: "Kh\xE1ch \u0111ang ng\u1ED3i ch\u1EDD m\xE0 h\u1EBFt s\u1EA1ch h\xE0nh
+      r\u1ED3i! Con ch\u1EA1y ra ch\u1EE3 mua gi\xFAp m\u1EB9 m\u1ED9t b\xF3, nhanh
+      l\xEAn nh\xE9!"
+  - Key: q.ch3.2
+    Value: "\u0110\u1EC3 con! Con ch\u1EA1y c\xE1i v\xE8o l\xE0 v\u1EC1 li\u1EC1n."
+  - Key: q.ch3.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch3.4
+    Value: "Ra ch\u1EE3 mua h\xE0nh"
+  - Key: q.ch3.5
+    Value: "K\u1ECBp r\u1ED3i! C\xF3 h\xE0nh m\u1EDBi ra t\xF4 ph\u1EDF ch\u1EE9."
+  - Key: q.ch3.6
+    Value: "Con ng\u1ED3i th\u1EDF ch\xFAt \u0111i, m\u1EB9 m\xFAc cho m\u1ED9t t\xF4."
+  - Key: q.ch3.7
+    Value: "\u0110em h\xE0nh v\u1EC1 qu\xE1n, kh\xE1ch \u0111ang ch\u1EDD"
+  - Key: q.ch4.title
+    Value: "T\xF4 ch\xE1o cho b\xE1c tr\u01B0\u1EDFng ga"
+  - Key: q.ch4.note
+    Value: "Giao tr\u01B0\u1EDBc khi t\xE0u t\u1EDBi, coi ch\u1EEBng ch\xF3 ng\u1EEDi
+      th\u1EA5y"
+  - Key: letter.ch4
+    Value: "G\u1EEDi T\xED,\n\n\u0110\xEAm qua t\xE0u ch\u1EDF v\u1EADt li\u1EC7u
+      d\u1EEBng \u1EDF m\u1ED9t ga nh\u1ECF, b\u1ED1 c\u1EE9 t\u01B0\u1EDFng l\xE0
+      ga l\xE0ng m\xECnh.\n\nB\xE1c tr\u01B0\u1EDFng ga c\xF2n \u0111\u1ED9i c\xE1i
+      m\u0169 \u0111\u1ECF kh\xF4ng con? H\u1ED9p k\u1EB9o \u0111\u1EA7y \u0111\u01B0\u1EE3c
+      m\u1ED9t n\u1EEDa r\u1ED3i.\n\nB\u1ED1"
+  - Key: q.ch4.1
+    Value: "B\xE1c tr\u01B0\u1EDFng ga tr\u1EF1c c\u1EA3 \u0111\xEAm ch\u01B0a \u0103n
+      g\xEC. Con \u0111em t\xF4 ch\xE1o c\xE1 n\xE0y ra ga gi\xFAp m\u1EB9, tr\u01B0\u1EDBc
+      khi t\xE0u t\u1EDBi nh\xE9."
+  - Key: q.ch4.2
+    Value: "Ch\xE1o th\u01A1m l\u1EAFm, m\u1EA5y con ch\xF3 nh\xE0 \xF4ng B\u1EA3y
+      ng\u1EEDi th\u1EA5y l\xE0 ch\u1EA1y theo xin \u0111\u1EA5y!"
+  - Key: q.ch4.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch4.4
+    Value: "\xD4i, ch\xE1o c\xE1 c\xF2n n\xF3ng h\u1ED5i! M\u1EB9 ch\xE1u chu \u0111\xE1o
+      qu\xE1."
+  - Key: q.ch4.5
+    Value: "B\u1ED1 ch\xE1u hay \u0111i chuy\u1EBFn n\u0103m gi\u1EDD \u0111\u1EA5y.
+      Bao gi\u1EDD b\u1ED1 v\u1EC1, b\xE1c k\xE9o c\xF2i b\xE1o cho c\u1EA3 l\xE0ng
+      bi\u1EBFt!"
+  - Key: q.ch4.6
+    Value: "\u0110em ch\xE1o ra ga tr\u01B0\u1EDBc khi ngu\u1ED9i"
+  - Key: q.ch5.title
+    Value: "B\xE0i ki\u1EC3m tra \u0111i\u1EC3m k\xE9m"
+  - Key: q.ch5.note
+    Value: "Gi\u1EA5u c\xF4 gi\xE1o hay n\xF3i th\u1EADt v\u1EDBi m\u1EB9?"
+  - Key: letter.ch5
+    Value: "G\u1EEDi T\xED,\n\nM\u1EB9 k\u1EC3 chuy\u1EC7n ba \u0111i\u1EC3m r\u1ED3i.
+      B\u1ED1 kh\xF4ng gi\u1EADn, b\u1ED1 m\u1EEBng v\xEC con n\xF3i th\u1EADt.\n\nH\u1ED3i
+      tr\u01B0\u1EDBc b\u1ED1 t\u1EEBng \u0111\u01B0\u1EE3c hai \u0111i\u1EC3m m\xE0
+      kh\xF4ng d\xE1m khai. T\u1EDBi gi\u1EDD v\u1EABn c\xF2n nh\u1EDB.\n\nB\u1ED1"
+  - Key: q.ch5.1
+    Value: "B\xE0i c\u1EE7a em \u0111\xE2y, T\xED. Ba \u0111i\u1EC3m. T\u1ED1i nay
+      nh\u1EDB \u0111\u01B0a m\u1EB9 k\xFD cho c\xF4 nh\xE9."
+  - Key: q.ch5.2
+    Value: "Ba \u0111i\u1EC3m... M\u1EB9 m\xE0 bi\u1EBFt th\xEC ch\u1EBFt! Hay l\xE0
+      gi\u1EA5u v\xE0o \u0111\u1ED1ng r\u01A1m?"
+  - Key: q.ch5.3
+    Value: "T\u1EDBi tr\u01B0\u1EDDng g\u1EB7p c\xF4 gi\xE1o"
+  - Key: q.ch5.4
+    Value: "Gi\u1EA5u xong r\u1ED3i... m\xE0 sao trong b\u1EE5ng c\u1EE9 th\u1EA5y
+      kh\xF3 ch\u1ECBu."
+  - Key: q.ch5.5
+    Value: "Th\xF4i, \u0111em v\u1EC1 n\xF3i th\u1EADt v\u1EDBi m\u1EB9 v\u1EADy."
+  - Key: q.ch5.6
+    Value: "Gi\u1EA5u b\xE0i v\xE0o \u0111\u1ED1ng r\u01A1m, \u0111\u1EEBng \u0111\u1EC3
+      c\xF4 th\u1EA5y"
+  - Key: q.ch5.7
+    Value: "M\u1EB9 \u01A1i... con b\u1ECB ba \u0111i\u1EC3m."
+  - Key: q.ch5.8
+    Value: "Con d\xE1m n\xF3i th\u1EADt l\xE0 m\u1EB9 vui r\u1ED3i. T\u1ED1i nay
+      hai m\u1EB9 con m\xECnh h\u1ECDc l\u1EA1i nh\xE9."
+  - Key: q.ch5.9
+    Value: "\u0110em b\xE0i v\u1EC1 th\xFA th\u1EADt v\u1EDBi m\u1EB9"
+  - Key: q.ch6.title
+    Value: "C\xFAp \u0111i\u1EC7n"
+  - Key: q.ch6.note
+    Value: "\u0110em \u0111\xE8n d\u1EA7u t\u1EDBi b\u1EA3y nh\xE0 tr\u01B0\u1EDBc
+      khi t\u1ED1i h\u1EB3n"
+  - Key: letter.ch6
+    Value: "G\u1EEDi hai m\u1EB9 con,\n\nCh\u1ED7 b\u1ED1 c\u0169ng hay c\xFAp \u0111i\u1EC7n.
+      M\u1EA5y ch\xFA ng\u1ED3i quanh ng\u1ECDn \u0111\xE8n k\u1EC3 chuy\u1EC7n qu\xEA
+      m\xECnh.\n\nB\u1ED1 k\u1EC3 chuy\u1EC7n T\xED \u0111i th\u1EAFp \u0111\xE8n
+      cho c\u1EA3 x\xF3m, ch\xFA n\xE0o c\u0169ng \u0111\xF2i v\u1EC1 th\u0103m l\xE0ng.\n\nB\u1ED1"
+  - Key: q.ch6.1
+    Value: "C\xFAp \u0111i\u1EC7n c\u1EA3 l\xE0ng r\u1ED3i! M\u1EB9 c\xF3 m\u1EA5y
+      c\xE2y \u0111\xE8n d\u1EA7u, con \u0111em t\u1EDBi cho c\xE1c nh\xE0 x\xF3m
+      b\u1EAFc gi\xFAp m\u1EB9."
+  - Key: q.ch6.2
+    Value: "B\u1EA3y nh\xE0 l\u1EADn! Con \u0111i li\u1EC1n k\u1EBBo t\u1ED1i."
+  - Key: q.ch6.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch6.4
+    Value: "\u0110\u1EB7t \u0111\xE8n tr\u01B0\u1EDBc c\u1EEDa b\u1EA3y nh\xE0"
+  - Key: q.ch6.5
+    Value: "Nh\xECn k\xECa, c\u1EA3 x\xF3m s\xE1ng tr\u01B0ng! Ai c\u0169ng ra hi\xEAn
+      ng\u1ED3i k\u1EC3 chuy\u1EC7n."
+  - Key: q.ch6.6
+    Value: "C\xFAp \u0111i\u1EC7n m\xE0 vui gh\xEA m\u1EB9 ha!"
+  - Key: q.ch6.7
+    Value: "V\u1EC1 qu\xE1n v\u1EDBi m\u1EB9"
+  - Key: q.ch7.title
+    Value: "C\xE1i \u0111\xE0i h\u1EBFt pin"
+  - Key: q.ch7.note
+    Value: "T\xECm ba c\u1EE5c pin quanh l\xE0ng"
+  - Key: letter.ch7
+    Value: "G\u1EEDi T\xED,\n\nC\xE1i \u0111\xE0i \u0111\xF3 v\u1ED7 hai c\xE1i b\xEAn
+      h\xF4ng l\xE0 nghe \u0111\u01B0\u1EE3c. \u0110\u1EEBng v\u1ED7 ba c\xE1i, n\xF3
+      gi\u1EADn \u0111\u1EA5y.\n\nB\u1EA3y gi\u1EDD t\u1ED1i b\u1ED1 c\u0169ng m\u1EDF
+      \u0111\xE0i, v\u1EADy l\xE0 c\u1EA3 nh\xE0 m\xECnh nghe chung m\u1ED9t b\u1EA3n
+      tin.\n\nB\u1ED1"
+  - Key: q.ch7.1
+    Value: "C\xE1i \u0111\xE0i c\u1EE7a b\u1ED1 h\u1EBFt pin r\u1ED3i. M\u1EB9 mu\u1ED1n
+      nghe tin th\u1EDDi ti\u1EBFt xem t\xE0u c\xF3 ch\u1EA1y \u0111\xFAng gi\u1EDD
+      kh\xF4ng."
+  - Key: q.ch7.2
+    Value: "\u0110\u1EC3 con \u0111i t\xECm pin. Th\u1EBF n\xE0o quanh l\xE0ng c\u0169ng
+      c\xF3!"
+  - Key: q.ch7.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch7.4
+    Value: "T\xECm ba c\u1EE5c pin quanh l\xE0ng"
+  - Key: q.ch7.5
+    Value: "R\xE8 r\xE8... N\xF3i r\u1ED3i, n\xF3i r\u1ED3i! T\xE0u v\u1EABn ch\u1EA1y
+      \u0111\xFAng gi\u1EDD con \u1EA1."
+  - Key: q.ch7.6
+    Value: "Bi\u1EBFt \u0111\xE2u b\u1ED1 c\u0169ng \u0111ang nghe \u0111\xE0i \u0111\xF3
+      m\u1EB9."
+  - Key: q.ch7.7
+    Value: "\u0110em pin v\u1EC1 cho m\u1EB9"
+  - Key: q.ch8.title
+    Value: "Con c\xE1 cho b\u1EEFa c\u01A1m"
+  - Key: q.ch8.note
+    Value: "C\xE2u cho \u0111\u01B0\u1EE3c m\u1ED9t con c\xE1 to"
+  - Key: letter.ch8
+    Value: "G\u1EEDi hai m\u1EB9 con,\n\nB\u1ED1 n\u1EB1m m\u01A1 th\u1EA5y n\u1ED3i
+      c\xE1 kho c\u1EE7a m\u1EB9, t\u1EC9nh d\u1EADy \u0111\xF3i c\u1EA3 ng\xE0y.\n\nC\xF4ng
+      tr\xECnh s\u1EAFp xong r\u1ED3i. H\u1ED9p k\u1EB9o ch\u1EC9 c\xF2n thi\u1EBFu
+      v\xE0i vi\xEAn n\u1EEFa th\xF4i.\n\nB\u1ED1"
+  - Key: q.ch8.1
+    Value: "B\u1ED1 con th\xEDch nh\u1EA5t c\xE1 kho. Con c\xE2u cho m\u1EB9 m\u1ED9t
+      con th\u1EADt to, m\u1EB9 kho s\u1EB5n \u0111\u1EC3 d\xE0nh."
+  - Key: q.ch8.2
+    Value: "C\xE1 to th\xEC ph\u1EA3i gi\u1EB1ng co m\u1EDBi l\xEAn. Con l\xE0m \u0111\u01B0\u1EE3c!"
+  - Key: q.ch8.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch8.4
+    Value: "Con c\xE1 to b\u1EB1ng b\u1EAFp ch\xE2n! Kh\xFAc gi\u1EEFa \u0111\u1EC3
+      ph\u1EA7n b\u1ED1, kh\xF4ng ai \u0111\u01B0\u1EE3c \u0111\u1EE5ng v\xE0o nh\xE9."
+  - Key: q.ch8.5
+    Value: "Con c\u0169ng kh\xF4ng \u0111\u01B0\u1EE3c h\u1EA3 m\u1EB9?"
+  - Key: q.ch8.6
+    Value: "C\xE2u m\u1ED9t con c\xE1 to \u0111em v\u1EC1 cho m\u1EB9"
+  - Key: q.ch9.title
+    Value: "\u0110\xE1m gi\u1ED7 nh\xE0 b\xE0 T\xE1m"
+  - Key: q.ch9.note
+    Value: "B\u01B0ng t\xE1m m\xE2m c\u1ED7 qua s\xE2n c\xF3 ch\xF3 \u0111ang h\xF3ng"
+  - Key: letter.ch9
+    Value: "G\u1EEDi hai m\u1EB9 con,\n\nB\u1ED1 xong vi\u1EC7c r\u1ED3i! Chi\u1EC1u
+      mai b\u1ED1 v\u1EC1, chuy\u1EBFn t\xE0u n\u0103m gi\u1EDD.\n\n\u0110\u1EEBng
+      n\u1EA5u g\xEC nhi\u1EC1u, ch\u1EC9 c\u1EA7n n\u1ED3i c\xE1 kho v\xE0 c\u1EA3
+      nh\xE0 m\xECnh.\n\nB\u1ED1"
+  - Key: q.ch9.1
+    Value: "Nh\xE0 b\xE0 c\xF3 gi\u1ED7, c\u1EA3 x\xF3m t\u1EDBi \u0103n m\xE0 thi\u1EBFu
+      ng\u01B0\u1EDDi b\u01B0ng. Ch\xE1u ph\u1EE5 b\xE0 \u0111em t\xE1m m\xE2m l\xEAn
+      nh\xE9!"
+  - Key: q.ch9.2
+    Value: "Coi ch\u1EEBng ba con ch\xF3 \u0111ang ng\u1ED3i h\xF3ng kia k\xECa.
+      Nhanh tay l\u1EB9 ch\xE2n v\xE0o!"
+  - Key: q.ch9.3
+    Value: "T\u1EDBi s\xE2n \u0111\xECnh ph\u1EE5 b\xE0 T\xE1m"
+  - Key: q.ch9.4
+    Value: "B\u01B0ng m\xE2m c\u1ED7 t\u1EEB b\u1EBFp l\xEAn b\xE0n"
+  - Key: q.ch9.5
+    Value: "\u0110\u1EE7 t\xE1m m\xE2m! B\u1ED1 ch\xE1u m\xE0 th\u1EA5y ch\u1EAFc
+      n\u1EDF m\u0169i."
+  - Key: q.ch9.6
+    Value: "H\xF4m n\xE0o b\u1ED1 v\u1EC1, nh\u1EDB d\u1EAFt sang th\u1EAFp h\u01B0\u01A1ng
+      cho \xF4ng nh\xE0 b\xE0 nghe."
+  - Key: q.ch9.7
+    Value: "B\xE1o cho b\xE0 T\xE1m"
+  - Key: q.ch10.title
+    Value: "Chuy\u1EBFn t\xE0u n\u0103m gi\u1EDD"
+  - Key: q.ch10.note
+    Value: "B\u1ED1 v\u1EC1 r\u1ED3i! Ch\u1EA1y ra ga th\xF4i"
+  - Key: q.ch10.1
+    Value: "N\u0103m gi\u1EDD t\u1EDBi n\u01A1i r\u1ED3i! Con ch\u1EA1y ra ga \u0111\xF3n
+      b\u1ED1 tr\u01B0\u1EDBc \u0111i, m\u1EB9 d\u1ECDn qu\xE1n r\u1ED3i theo sau!"
+  - Key: q.ch10.2
+    Value: "C\u1EA3 l\xE0ng \u01A1i! B\u1ED1 ch\xE1u v\u1EC1 r\u1ED3i!"
+  - Key: q.ch10.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ch10.4
+    Value: "T\xED! L\u1EDBn qu\xE1 r\u1ED3i, b\u1ED1 su\xFDt kh\xF4ng nh\u1EADn ra!"
+  - Key: q.ch10.5
+    Value: "B\u1ED1 \u01A1i! Con nh\u1EDB b\u1ED1 l\u1EAFm!"
+  - Key: q.ch10.6
+    Value: "\u0110\xE2y, h\u1ED9p k\u1EB9o \u0111\u1EA7y r\u1ED3i. \u1EE6a, b\u1EA3y
+      con ch\xF3 n\xE0y \u1EDF \u0111\xE2u ra v\u1EADy? Th\xF4i, c\u1EA3 nh\xE0 m\xECnh
+      v\u1EC1!"
+  - Key: q.ch10.7
+    Value: "Ch\u1EA1y ra ga \u0111\xF3n b\u1ED1"
+  - Key: q.dog_leader.title
+    Value: "Chi\u1EBFc v\xF2ng gai"
+  - Key: q.dog_leader.note
+    Value: "Con \u0111\u1EA7u \u0111\xE0n l\xE0m r\u01A1i chi\u1EBFc v\xF2ng d\u01B0\u1EDBi
+      ao sen"
+  - Key: q.dog_leader.1
+    Value: "Con \u0111\u1EA7u \u0111\xE0n \u1EE7 r\u0169 m\u1EA5y h\xF4m nay. N\xF3
+      l\xE0m r\u01A1i m\u1EA5t c\xE1i v\xF2ng gai, v\xF2ng c\u1EE7a ch\u1EE7 c\u0169
+      \u0111\u1EC3 l\u1EA1i cho n\xF3."
+  - Key: q.dog_leader.2
+    Value: "\u0110\u1EC3 ch\xE1u \u0111i t\xECm cho n\xF3! R\u01A1i \u1EDF \u0111\xE2u
+      h\u1EA3 \xF4ng?"
+  - Key: q.dog_leader.3
+    Value: "Chi\u1EC1u \u0111\xF3 n\xF3 xu\u1ED1ng ao sen u\u1ED1ng n\u01B0\u1EDBc.
+      Coi ch\u1EEBng \u0111\xE0n ng\u1ED7ng b\xEAn \u0111\xF3, d\u1EEF h\u01A1n c\u1EA3
+      ch\xF3!"
+  - Key: q.dog_leader.4
+    Value: "H\u1ECFi \xF4ng B\u1EA3y v\u1EC1 con \u0111\u1EA7u \u0111\xE0n"
+  - Key: q.dog_leader.5
+    Value: "T\xECm chi\u1EBFc v\xF2ng gai b\xEAn ao sen"
+  - Key: q.dog_leader.6
+    Value: "\u0110\xFAng c\xE1i v\xF2ng n\xE0y r\u1ED3i! Nh\xECn n\xF3 v\u1EABy \u0111u\xF4i
+      k\xECa."
+  - Key: q.dog_leader.7
+    Value: "T\u1EEB nay ch\xE1u \u0111i \u0111\xE2u, g\u1ECDi m\u1ED9t ti\u1EBFng
+      l\xE0 n\xF3 theo."
+  - Key: q.dog_leader.8
+    Value: "\u0110em v\xF2ng v\u1EC1 cho con \u0111\u1EA7u \u0111\xE0n"
+  - Key: q.dog_listener.title
+    Value: "Ti\u1EBFng k\xEAu trong \u0111\xEAm"
+  - Key: q.dog_listener.note
+    Value: "Con tai to nghe th\u1EA5y ti\u1EBFng ch\xF3 con \u0111i l\u1EA1c"
+  - Key: q.dog_listener.1
+    Value: "\u0110\xEAm n\xE0o con tai to c\u0169ng v\u1EC3nh tai l\xEAn r\u1ED3i
+      r\xEAn \u01B0 \u1EED. \xD4ng th\xEC gi\xE0, c\xF3 nghe th\u1EA5y g\xEC \u0111\xE2u."
+  - Key: q.dog_listener.2
+    Value: "Su\u1EF5t... H\xECnh nh\u01B0 c\xF3 ti\u1EBFng ch\xF3 con kh\xF3c!"
+  - Key: q.dog_listener.3
+    Value: "H\u1ECFi \xF4ng B\u1EA3y v\u1EC1 con tai to"
+  - Key: q.dog_listener.4
+    Value: "Nghe ti\u1EBFng k\xEAu, t\xECm ba con ch\xF3 con"
+  - Key: q.dog_listener.5
+    Value: "\xD4i tr\u1EDDi, ba \u0111\u1EE9a b\xE9 x\xEDu! L\u1EA1nh run h\u1EBFt
+      c\u1EA3 r\u1ED3i."
+  - Key: q.dog_listener.6
+    Value: "Con tai to n\u1EB1m \u1EE7 cho ch\xFAng n\xF3 ng\u1EE7 k\xECa. N\xF3
+      c\u0169ng t\u1EEBng b\u1ECB b\u1ECF l\u1EA1i trong th\xF9ng gi\u1EA5y nh\u01B0
+      v\u1EADy."
+  - Key: q.dog_listener.7
+    Value: "\xD4m b\u1EA7y ch\xF3 con v\u1EC1 cho \xF4ng B\u1EA3y"
+  - Key: q.dog_tracker.title
+    Value: "Ng\xF4i nh\xE0 c\u0169"
+  - Key: q.dog_tracker.note
+    Value: "\u0110i theo con \u0111eo t\xFAi v\u1EC1 n\u01A1i n\xF3 t\u1EEBng \u1EDF"
+  - Key: q.dog_tracker.1
+    Value: "C\u1EE9 v\xE0i h\xF4m con \u0111eo t\xFAi l\u1EA1i b\u1ECF \u0111i n\u1EEDa
+      ng\xE0y. \xD4ng theo kh\xF4ng k\u1ECBp."
+  - Key: q.dog_tracker.2
+    Value: "\u0110\u1EC3 ch\xE1u \u0111i theo xem n\xF3 \u0111i \u0111\xE2u."
+  - Key: q.dog_tracker.3
+    Value: "H\u1ECFi \xF4ng B\u1EA3y v\u1EC1 con \u0111eo t\xFAi"
+  - Key: q.dog_tracker.4
+    Value: "\u0110i theo con \u0111eo t\xFAi"
+  - Key: q.dog_tracker.5
+    Value: "Xem tr\u01B0\u1EDBc hi\xEAn nh\xE0 c\u0169 c\xF3 g\xEC"
+  - Key: q.dog_tracker.6
+    Value: "Nh\xE0 kho\xE1 c\u1EEDa l\xE2u r\u1ED3i. Ch\u1EC9 c\xF2n \u0111\xF4i
+      d\xE9p v\u1EDBi c\xE1i m\xF3c treo t\xFAi \u0111\u01B0a th\u01B0."
+  - Key: q.dog_tracker.7
+    Value: "Th\xEC ra m\xE0y v\u1EC1 \u0111\xE2y \u0111\u1EE3i ch\u1EE7 h\u1EA3?"
+  - Key: q.dog_tracker.8
+    Value: "D\xE9p c\u1EE7a b\xE1c \u0111\u01B0a th\u01B0 gi\xE0. B\xE1c theo con
+      ch\xE1u l\xEAn ph\u1ED1, c\u0103n h\u1ED9 kh\xF4ng cho nu\xF4i ch\xF3."
+  - Key: q.dog_tracker.9
+    Value: "N\xF3 \u0111eo c\xE1i t\xFAi l\xE0 \u0111\u1EC3 nh\u1EDB b\xE1c \u1EA5y
+      \u0111\xF3. \u0110\u1EC3 \u0111\xF4i d\xE9p c\u1EA1nh \u1ED5, ch\u1EAFc n\xF3
+      ng\u1EE7 ngon h\u01A1n."
+  - Key: q.dog_tracker.10
+    Value: "\u0110em \u0111\xF4i d\xE9p v\u1EC1 cho \xF4ng B\u1EA3y"
+  - Key: q.dog_alarm.title
+    Value: "K\u1EBB tr\u1ED9m chu\u1ED3ng g\xE0"
+  - Key: q.dog_alarm.note
+    Value: "Canh chu\u1ED3ng g\xE0 m\u1ED9t \u0111\xEAm c\xF9ng con \u0111eo chu\xF4ng"
+  - Key: q.dog_alarm.1
+    Value: "Ng\u01B0\u1EDDi ta tr\xE1ch con \u0111eo chu\xF4ng \u0111\xEAm n\xE0o
+      c\u0169ng s\u1EE7a \u1EA7m l\xEAn. M\xE0 g\xE0 trong x\xF3m th\xEC c\u1EE9
+      m\u1EA5t d\u1EA7n."
+  - Key: q.dog_alarm.2
+    Value: "Hay l\xE0 n\xF3 s\u1EE7a v\xEC c\xF3 tr\u1ED9m? T\u1ED1i nay ch\xE1u
+      canh chu\u1ED3ng g\xE0 v\u1EDBi n\xF3!"
+  - Key: q.dog_alarm.3
+    Value: "H\u1ECFi \xF4ng B\u1EA3y v\u1EC1 con \u0111eo chu\xF4ng"
+  - Key: q.dog_alarm.4
+    Value: "Canh chu\u1ED3ng g\xE0, \u0111u\u1ED5i k\u1EBB tr\u1ED9m \u0111i"
+  - Key: q.dog_alarm.5
+    Value: "L\xE0 con ch\u1ED3n \xF4ng \u01A1i! Con \u0111eo chu\xF4ng s\u1EE7a l\xE0
+      \u0111\u1EC3 b\xE1o tr\u1ED9m \u0111\xF3!"
+  - Key: q.dog_alarm.6
+    Value: "V\u1EADy m\xE0 c\u1EA3 x\xF3m la n\xF3 oan b\u1EA5y l\xE2u nay. L\u1EA1i
+      \u0111\xE2y, th\u01B0\u1EDFng cho m\xE0y kh\xFAc x\u01B0\u01A1ng!"
+  - Key: q.dog_alarm.7
+    Value: "K\u1EC3 cho \xF4ng B\u1EA3y nghe"
+  - Key: q.dog_sleeper.title
+    Value: "\u0110\xEAm n\xF3 \u0111i \u0111\xE2u"
+  - Key: q.dog_sleeper.note
+    Value: "L\u1EB7ng l\u1EBD \u0111i theo con m\xEA ng\u1EE7"
+  - Key: q.dog_sleeper.1
+    Value: "Con n\xE0y ng\u1EE7 t\u1EEB s\xE1ng t\u1EDBi chi\u1EC1u, g\u1ECDi c\u0169ng
+      kh\xF4ng d\u1EADy. M\xE0 \u0111\xEAm n\xE0o \u1ED5 c\u1EE7a n\xF3 c\u0169ng
+      tr\u1ED1ng tr\u01A1n!"
+  - Key: q.dog_sleeper.2
+    Value: "L\u1EA1 gh\xEA. T\u1ED1i nay ch\xE1u b\xE1m theo n\xF3, \u0111i th\u1EADt
+      kh\u1EBD."
+  - Key: q.dog_sleeper.3
+    Value: "H\u1ECFi \xF4ng B\u1EA3y v\u1EC1 con m\xEA ng\u1EE7"
+  - Key: q.dog_sleeper.4
+    Value: "B\xE1m theo con m\xEA ng\u1EE7, \u0111\u1EEBng l\u1EA1i s\xE1t qu\xE1"
+  - Key: q.dog_sleeper.5
+    Value: "Su\u1EF5t... \u0110\xEAm n\xE0o n\xF3 c\u0169ng ra \u0111\xE2y n\u1EB1m
+      canh thanh ch\u1EAFn."
+  - Key: q.dog_sleeper.6
+    Value: "H\u1EC5 c\xF3 ng\u01B0\u1EDDi \u0111i khuya m\xE0 t\xE0u s\u1EAFp t\u1EDBi
+      l\xE0 n\xF3 s\u1EE7a. Ba n\u0103m nay ch\u01B0a ai b\u1ECB sao, nh\u1EDD n\xF3
+      c\u1EA3 \u0111\u1EA5y."
+  - Key: q.dog_sleeper.7
+    Value: "H\u1ECFi b\xE1c tr\u01B0\u1EDFng ga"
+  - Key: q.dog_sleeper.8
+    Value: "Th\xEC ra v\u1EADy! \xD4ng c\u1EE9 m\u1EAFng n\xF3 l\u01B0\u1EDDi..."
+  - Key: q.dog_sleeper.9
+    Value: "T\u1EEB mai ban ng\xE0y kh\xF4ng ai \u0111\u01B0\u1EE3c \u0111\xE1nh
+      th\u1EE9c n\xF3 h\u1EBFt!"
+  - Key: q.dog_sleeper.10
+    Value: "V\u1EC1 k\u1EC3 cho \xF4ng B\u1EA3y"
+  - Key: q.dog_patrol.title
+    Value: "M\u1ED9t v\xF2ng quanh l\xE0ng"
+  - Key: q.dog_patrol.note
+    Value: "\u0110i tu\u1EA7n c\xF9ng \xF4ng B\u1EA3y v\xE0 con \u0111i tu\u1EA7n"
+  - Key: q.dog_patrol.1
+    Value: "Con n\xE0y s\xE1ng ba v\xF2ng, t\u1ED1i ba v\xF2ng, kh\xF4ng b\u1ECF
+      b\u1EEFa n\xE0o. \u0110i v\u1EDBi \xF4ng m\u1ED9t v\xF2ng cho bi\u1EBFt kh\xF4ng?"
+  - Key: q.dog_patrol.2
+    Value: "\u0110i ch\u1EE9 \xF4ng! Ch\xE1u c\u1EA7m \u0111\xE8n cho."
+  - Key: q.dog_patrol.3
+    Value: "H\u1ECFi \xF4ng B\u1EA3y v\u1EC1 con \u0111i tu\u1EA7n"
+  - Key: q.dog_patrol.4
+    Value: "\u0110i tu\u1EA7n c\xF9ng \xF4ng B\u1EA3y"
+  - Key: q.dog_patrol.5
+    Value: "H\u1ED3i c\xF2n g\xE1c ghi, t\u1ED1i n\xE0o \xF4ng c\u0169ng x\xE1ch
+      \u0111\xE8n \u0111i nh\u01B0 v\u1EA7y. L\xFAc \u0111\xF3 c\xF3 m\u1ED7i m\xECnh
+      \xF4ng."
+  - Key: q.dog_patrol.6
+    Value: "Gi\u1EDD c\xF3 n\xF3, c\xF3 ch\xE1u, vui h\u01A1n nhi\u1EC1u."
+  - Key: q.dog_patrol.7
+    Value: "N\xF3i chuy\u1EC7n v\u1EDBi \xF4ng B\u1EA3y"
+  - Key: q.dog_clever.title
+    Value: "C\xE1i b\u1EABy \u1EDF qu\xE1n m\u1EB9"
+  - Key: q.dog_clever.note
+    Value: "Ai \u0103n v\u1EE5ng b\xE1nh ba h\xF4m nay?"
+  - Key: q.dog_clever.1
+    Value: "Ba h\xF4m nay b\xE1nh tr\xEAn k\u1EC7 c\u1EE9 m\u1EA5t. S\xE1ng n\xE0o
+      m\u1EB9 c\u0169ng th\u1EA5y con \u0111eo tai nghe ng\u1ED3i ngay c\u1EA1nh
+      \u0111\xF3!"
+  - Key: q.dog_clever.2
+    Value: "Con kh\xF4n nh\u1EA5t b\u1EA7y m\xE0 l\u1EA1i \u0111i \u0103n v\u1EE5ng?
+      Con \u0111\u1EB7t b\u1EABy l\xE0 bi\u1EBFt li\u1EC1n."
+  - Key: q.dog_clever.3
+    Value: "H\u1ECFi m\u1EB9 chuy\u1EC7n m\u1EA5t b\xE1nh"
+  - Key: q.dog_clever.4
+    Value: "\u0110\u1EB7t ba c\xE1i b\u1EABy quanh qu\xE1n"
+  - Key: q.dog_clever.5
+    Value: "N\u1EA5p im b\xEAn g\u1ED1c c\xE2y ch\u1EDD k\u1EBB tr\u1ED9m"
+  - Key: q.dog_clever.6
+    Value: "N\xF3 k\xECa! B\u1EAFt l\u1EA5y!"
+  - Key: q.dog_clever.7
+    Value: "Th\xEC ra l\xE0 con ngh\xE9 nh\xE0 B\u1EDDm! V\u1EADy m\xE0 m\u1EB9 nghi
+      oan cho con ch\xF3."
+  - Key: q.dog_clever.8
+    Value: "N\xF3 ng\u1ED3i canh b\xE1nh gi\xFAp m\xECnh su\u1ED1t ba \u0111\xEAm
+      \u0111\xF3 m\u1EB9!"
+  - Key: q.dog_clever.9
+    Value: "D\u1EAFt th\u1EE7 ph\u1EA1m v\u1EC1 g\u1EB7p m\u1EB9"
+  - Key: q.job_tyre.title
+    Value: "\u0110ua l\u1ED1p xe"
+  - Key: q.job_tyre.note
+    Value: "L\u0103n l\u1ED1p quanh x\xF3m nam, n\xE9 \u1ED5 g\xE0"
+  - Key: q.job_tyre.1
+    Value: "T\u1EDB v\u1EDBi B\u1EDDm m\u1EDBi ki\u1EBFm \u0111\u01B0\u1EE3c ba c\xE1i
+      l\u1ED1p c\u0169. \u0110ua m\u1ED9t v\xF2ng kh\xF4ng?"
+  - Key: q.job_tyre.2
+    Value: "\u0110\u01B0\u1EDDng l\u1EAFm \u1ED5 g\xE0 l\u1EAFm nha, s\u1EE5p l\xE0
+      ch\u1EADm li\u1EC1n \u0111\xF3!"
+  - Key: q.job_tyre.3
+    Value: "T\u1EDBi g\u1EB7p T\xE8o \u1EDF b\xE3i b\xF3ng"
+  - Key: q.job_tyre.4
+    Value: "Tr\u1EDDi, c\u1EADu l\u0103n l\u1ED1p nhanh d\u1EEF v\u1EADy!"
+  - Key: q.job_tyre.5
+    Value: "L\u0103n l\u1ED1p v\u1EC1 \u0111\xEDch tr\u01B0\u1EDBc T\xE8o v\xE0 B\u1EDDm"
+  - Key: q.job_cricket.title
+    Value: "Ch\u1ECDi d\u1EBF"
+  - Key: q.job_cricket.note
+    Value: "Ch\u1EADp t\u1ED1i r\xF3n r\xE9n b\u1EAFt d\u1EBF, \u0111em ch\u1ECDi
+      v\u1EDBi d\u1EBF c\u1EE7a B\u1EDDm"
+  - Key: q.job_cricket.1
+    Value: "D\u1EBF c\u1EE7a t\u1EDB v\xF4 \u0111\u1ECBch x\xF3m n\xE0y. C\u1EADu
+      ki\u1EBFm \u0111\u01B0\u1EE3c con n\xE0o ra h\u1ED3n th\xEC \u0111em l\u1EA1i
+      \u0111\xE2y ch\u1ECDi!"
+  - Key: q.job_cricket.2
+    Value: "B\u1EAFt d\u1EBF ph\u1EA3i \u0111i r\xF3n r\xE9n, ch\u1EA1y l\xE0 n\xF3
+      im re r\u1ED3i chu\u1ED3n m\u1EA5t."
+  - Key: q.job_cricket.3
+    Value: "T\u1EDBi chu\u1ED3ng tr\xE2u g\u1EB7p B\u1EDDm"
+  - Key: q.job_cricket.4
+    Value: "R\xF3n r\xE9n b\u1EAFt ba con d\u1EBF"
+  - Key: q.job_cricket.5
+    Value: "Thua r\u1ED3i... D\u1EBF c\u1EE7a c\u1EADu l\xEC th\u1EADt! T\u1EB7ng
+      c\u1EADu c\xE1i bao di\xEAm \u0111\u1EC3 nu\xF4i n\xE8."
+  - Key: q.job_cricket.6
+    Value: "Ch\u1ECDi d\u1EBF v\u1EDBi B\u1EDDm: kh\u1EC1u th\u1EADt nhanh!"
+  - Key: q.job_candy.title
+    Value: "K\u1EB9o k\xE9o"
+  - Key: q.job_candy.note
+    Value: "Nh\u1EB7t lon, l\xF4ng v\u1ECBt quanh l\xE0ng \u0111\u1ED5i l\u1EA5y
+      k\u1EB9o"
+  - Key: q.job_candy.1
+    Value: "Anh T\xED \u01A1i, b\xE1c b\xE1n \u0111\u1ED3 ch\u01A1i c\xF3 k\u1EB9o
+      k\xE9o k\xECa! M\xE0 em h\u1EBFt ti\u1EC1n r\u1ED3i..."
+  - Key: q.job_candy.2
+    Value: "B\xE1c \u1EA5y \u0111\u1ED5i k\u1EB9o l\u1EA5y lon v\u1EDBi l\xF4ng v\u1ECBt
+      m\xE0. \u0110\u1EC3 anh \u0111i nh\u1EB7t!"
+  - Key: q.job_candy.3
+    Value: "T\u1EDBi g\u1EB7p b\xE9 Na"
+  - Key: q.job_candy.4
+    Value: "Nh\u1EB7t lon v\xE0 l\xF4ng v\u1ECBt"
+  - Key: q.job_candy.5
+    Value: "Nhi\u1EC1u lon d\u1EEF ta! \u0110\xE2y, b\xE1c k\xE9o cho m\u1ED9t c\xE2y
+      th\u1EADt d\xE0i."
+  - Key: q.job_candy.6
+    Value: "\u0110\u1ED5i l\u1EA5y k\u1EB9o k\xE9o"
+  - Key: q.job_candy.7
+    Value: "Ng\u1ECDt d\xEDnh c\u1EA3 r\u0103ng lu\xF4n! Anh T\xED \u0103n m\u1ED9t
+      n\u1EEDa nha."
+  - Key: q.job_candy.8
+    Value: "\u0110em k\u1EB9o cho b\xE9 Na"
+  - Key: q.job_shuttle.title
+    Value: "Qu\u1EA3 c\u1EA7u tr\xEAn m\xE1i \u0111\xECnh"
+  - Key: q.job_shuttle.note
+    Value: "N\xE9m d\xE9p cho c\u1EA7u r\u01A1i xu\u1ED1ng"
+  - Key: q.job_shuttle.1
+    Value: "\u0110\xE1 c\u1EA7u \u1EDF s\xE2n \u0111\xECnh, ba qu\u1EA3 m\u1EAFc
+      h\u1EBFt tr\xEAn m\xE1i r\u1ED3i! C\u1EADu n\xE9m d\xE9p gi\u1ECFi, l\u1EA5y
+      xu\u1ED1ng gi\xFAp t\u1EDB v\u1EDBi."
+  - Key: q.job_shuttle.2
+    Value: "T\u1EDBi g\u1EB7p T\xE8o \u1EDF b\xE3i b\xF3ng"
+  - Key: q.job_shuttle.3
+    Value: "N\xE9m d\xE9p v\xE0o ba qu\u1EA3 c\u1EA7u tr\xEAn m\xE1i \u0111\xECnh"
+  - Key: q.job_shuttle.4
+    Value: "\u0110\u1EE7 ba qu\u1EA3 lu\xF4n! M\xE1i \u0111\xECnh ch\u1EAFc c\xF2n
+      gi\u1EEF c\u1EA3 ch\u1EE5c \u0111\xF4i d\xE9p n\u1EEFa."
+  - Key: q.job_shuttle.5
+    Value: "\u0110em c\u1EA7u v\u1EC1 cho T\xE8o"
+  - Key: q.job_worm.title
+    Value: "\u0110\xE0o giun"
+  - Key: q.job_worm.note
+    Value: "\u0110\xE0o ch\u1ED7 \u0111\u1EA5t \u1EA9m, \u0111\u01B0\u1EE3c m\u1ED9t
+      g\xF3i m\u1ED3i c\xE2u"
+  - Key: q.job_worm.1
+    Value: "H\u1EBFt m\u1ED3i r\u1ED3i ch\xE1u \u01A1i! Ch\xE1u \u0111\xE0o gi\xFAp
+      ch\xFA \xEDt giun, ch\u1ED7 \u0111\u1EA5t n\xE0o \u1EA9m l\xE0 c\xF3."
+  - Key: q.job_worm.2
+    Value: "\u0110\u1EE9ng y\xEAn m\u1ED9t ch\u1ED7 m\xE0 \u0111\xE0o nha, ch\u1EA1y
+      l\u0103ng x\u0103ng l\xE0 n\xF3 chui m\u1EA5t."
+  - Key: q.job_worm.3
+    Value: "Ra b\u1EBFn g\u1EB7p ch\xFA T\u01B0"
+  - Key: q.job_worm.4
+    Value: "\u0110\u1EE9ng y\xEAn \u1EDF ch\u1ED7 \u0111\u1EA5t \u1EA9m \u0111\u1EC3
+      \u0111\xE0o giun"
+  - Key: q.job_worm.5
+    Value: "C\u1EA3 lon \u0111\u1EA7y! Chia cho ch\xE1u m\u1ED9t g\xF3i m\u1ED3i
+      ngon n\xE8."
+  - Key: q.job_worm.6
+    Value: "\u0110em giun v\u1EC1 cho ch\xFA T\u01B0"
+  - Key: q.job_water.title
+    Value: "G\xE1nh n\u01B0\u1EDBc gi\u1EBFng"
+  - Key: q.job_water.note
+    Value: "\u0110em n\u01B0\u1EDBc v\u1EC1 cho b\xE0 T\xE1m, ch\u1EA1y l\xE0 s\xE1nh
+      h\u1EBFt"
+  - Key: q.job_water.1
+    Value: "L\u01B0ng b\xE0 \u0111au qu\xE1, ch\xE1u g\xE1nh gi\xFAp b\xE0 hai chuy\u1EBFn
+      n\u01B0\u1EDBc gi\u1EBFng l\xE0ng nh\xE9."
+  - Key: q.job_water.2
+    Value: "\u0110i t\u1EEB t\u1EEB th\xF4i, ch\u1EA1y nhanh l\xE0 s\xE1nh h\u1EBFt
+      ra \u0111\u01B0\u1EDDng."
+  - Key: q.job_water.3
+    Value: "T\u1EDBi g\u1EB7p b\xE0 T\xE1m \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.job_water.4
+    Value: "Ra gi\u1EBFng l\xE0ng g\xE1nh n\u01B0\u1EDBc"
+  - Key: q.job_water.5
+    Value: "\u0110\u1EA7y \u1EAFp lu\xF4n! C\xF2n m\u1ED9t chuy\u1EBFn n\u1EEFa nha
+      ch\xE1u."
+  - Key: q.job_water.6
+    Value: "G\xE1nh n\u01B0\u1EDBc v\u1EC1 cho b\xE0 T\xE1m, \u0111i ch\u1EADm th\xF4i"
+  - Key: q.job_water.7
+    Value: "G\xE1nh th\xEAm m\u1ED9t chuy\u1EBFn n\u1EEFa"
+  - Key: q.job_water.8
+    Value: "C\u1EA3m \u01A1n ch\xE1u! Lu n\u01B0\u1EDBc \u0111\u1EA7y, b\xE0 n\u1EA5u
+      \u0111\u01B0\u1EE3c c\u1EA3 tu\u1EA7n."
+  - Key: q.job_water.9
+    Value: "G\xE1nh n\u01B0\u1EDBc v\u1EC1 cho b\xE0 T\xE1m, \u0111i ch\u1EADm th\xF4i"
+  - Key: q.job_calf.title
+    Value: "Con ngh\xE9 l\u1EA1c"
+  - Key: q.job_calf.note
+    Value: "Nghe ti\u1EBFng m\xF5 m\xE0 t\xECm"
+  - Key: q.job_calf.1
+    Value: "Con ngh\xE9 nh\xE0 t\u1EDB \u0111i \u0111\xE2u m\u1EA5t r\u1ED3i! C\u1ED5
+      n\xF3 c\xF3 \u0111eo m\xF5, c\u1EADu nghe ti\u1EBFng l\u1ED1c c\u1ED1c m\xE0
+      t\xECm gi\xFAp t\u1EDB."
+  - Key: q.job_calf.2
+    Value: "T\u1EDBi chu\u1ED3ng tr\xE2u g\u1EB7p B\u1EDDm"
+  - Key: q.job_calf.3
+    Value: "Nghe ti\u1EBFng m\xF5, t\xECm con ngh\xE9"
+  - Key: q.job_calf.4
+    Value: "D\u1EAFt con ngh\xE9 v\u1EC1 chu\u1ED3ng"
+  - Key: q.job_calf.5
+    Value: "Ngh\xE9 \u01A1i l\xE0 ngh\xE9! C\u1EA3m \u01A1n c\u1EADu, \u0111\u1EC3
+      t\u1EDB th\u1ED5i s\xE1o t\u1EB7ng m\u1ED9t b\xE0i."
+  - Key: q.job_calf.6
+    Value: "Tr\u1EA3 ngh\xE9 cho B\u1EDDm"
+  - Key: q.job_school.title
+    Value: "D\u1EAFt b\xE9 Na \u0111i h\u1ECDc"
+  - Key: q.job_school.note
+    Value: "\u0110i ch\u1EADm ch\u1EDD em, che cho em kh\u1ECFi s\u1EE3"
+  - Key: q.job_school.1
+    Value: "Anh T\xED d\u1EAFt em \u0111i h\u1ECDc v\u1EDBi! \u0110\u01B0\u1EDDng
+      qua ao c\xF3 \u0111\xE0n ng\u1ED7ng, em s\u1EE3 l\u1EAFm."
+  - Key: q.job_school.2
+    Value: "C\xF3 anh \u0111\xE2y. Em \u0111i s\xE1t ph\xEDa sau anh nha."
+  - Key: q.job_school.3
+    Value: "T\u1EDBi g\u1EB7p b\xE9 Na"
+  - Key: q.job_school.4
+    Value: "D\u1EAFt b\xE9 Na t\u1EDBi tr\u01B0\u1EDDng"
+  - Key: q.job_school.5
+    Value: "Na t\u1EDBi \u0111\xFAng gi\u1EDD qu\xE1! C\u1EA3m \u01A1n anh T\xED
+      nh\xE9."
+  - Key: q.job_school.6
+    Value: "C\xF2n em th\xEC sao, b\xE0i t\u1EADp l\xE0m xong ch\u01B0a?"
+  - Key: q.job_school.7
+    Value: "Ch\xE0o c\xF4 gi\xE1o"
+  - Key: q.job_birds.title
+    Value: "\u0110u\u1ED5i chim s\u1EBB"
+  - Key: q.job_birds.note
+    Value: "Gi\u1EEF s\xE2n th\xF3c trong 60 gi\xE2y"
+  - Key: q.job_birds.1
+    Value: "Th\xF3c nh\xE0 \xF4ng ph\u01A1i ngo\xE0i s\xE2n x\xF3m nam, chim s\u1EBB
+      s\xE0 xu\u1ED1ng \u0103n nh\u01B0 gi\u1EB7c. Ch\xE1u ra gi\u1EEF gi\xFAp \xF4ng
+      m\u1ED9t l\xE1t!"
+  - Key: q.job_birds.2
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.job_birds.3
+    Value: "\u0110u\u1ED5i chim s\u1EBB kh\u1ECFi s\xE2n th\xF3c"
+  - Key: q.job_birds.4
+    Value: "C\xF2n nguy\xEAn s\xE2n th\xF3c! Ch\xE1u canh c\xF2n gi\u1ECFi h\u01A1n
+      con b\xF9 nh\xECn c\u1EE7a \xF4ng."
+  - Key: q.job_birds.5
+    Value: "B\xE1o cho \xF4ng N\u0103m"
+  - Key: q.job_race.title
+    Value: "Ch\u1EA1y thi quanh l\xE0ng"
+  - Key: q.job_race.note
+    Value: "\u0110ua v\u1EDBi c\u1EA3 b\u1ECDn, t\u1EF1 ch\u1ECDn \u0111\u01B0\u1EDDng
+      t\u1EAFt"
+  - Key: q.job_race.1
+    Value: "C\u1EA3 b\u1ECDn t\u1EE5 t\u1EADp \u0111\u1EE7 r\u1ED3i! Ch\u1EA1y m\u1ED9t
+      v\xF2ng quanh l\xE0ng, ai v\u1EC1 tr\u01B0\u1EDBc \u0111\u01B0\u1EE3c c\xFAp."
+  - Key: q.job_race.2
+    Value: "Mu\u1ED1n ch\u1EA1y \u0111\u01B0\u1EDDng t\u1EAFt c\u0169ng \u0111\u01B0\u1EE3c,
+      mi\u1EC5n qua \u0111\u1EE7 c\xE1c m\u1ED1c."
+  - Key: q.job_race.3
+    Value: "T\u1EDBi g\u1EB7p T\xE8o \u1EDF b\xE3i b\xF3ng"
+  - Key: q.job_race.4
+    Value: "Nh\u1EA5t l\xE0ng lu\xF4n! C\xFAp h\u1ED9p s\u1EEFa l\xE0 c\u1EE7a c\u1EADu."
+  - Key: q.job_race.5
+    Value: "V\u1EC1 \u0111\xEDch tr\u01B0\u1EDBc c\u1EA3 b\u1ECDn"
+  - Key: q.job_fish.title
+    Value: "Thi c\xE2u v\u1EDBi ch\xFA T\u01B0"
+  - Key: q.job_fish.note
+    Value: "Ba ph\xFAt, ai c\xE2u \u0111\u01B0\u1EE3c nhi\u1EC1u h\u01A1n"
+  - Key: q.job_fish.1
+    Value: "Thi c\xE2u kh\xF4ng ch\xE1u? Ba ph\xFAt, ai nhi\u1EC1u c\xE1 h\u01A1n
+      th\xEC th\u1EAFng!"
+  - Key: q.job_fish.2
+    Value: "Ng\u1ED3i xu\u1ED1ng th\u1EA3 c\xE2u l\xE0 ch\xFA b\u1EA5m gi\u1EDD li\u1EC1n."
+  - Key: q.job_fish.3
+    Value: "Ra b\u1EBFn g\u1EB7p ch\xFA T\u01B0"
+  - Key: q.job_fish.4
+    Value: "Thua t\xE2m ph\u1EE5c kh\u1EA9u ph\u1EE5c! Mai m\u1ED1t ch\xFA ph\u1EA3i
+      g\u1ECDi ch\xE1u b\u1EB1ng th\u1EA7y."
+  - Key: q.job_fish.5
+    Value: "C\xE2u nhi\u1EC1u c\xE1 h\u01A1n ch\xFA T\u01B0"
+  - Key: q.fest_market.title
+    Value: "Phi\xEAn ch\u1EE3 T\u1EBFt"
+  - Key: q.fest_market.note
+    Value: "B\xE1n h\u1EBFt g\xE1nh rau c\u1EE7a m\u1EB9 tr\u01B0\u1EDBc tr\u01B0a"
+  - Key: q.fest_market.1
+    Value: "Ch\u1EE3 T\u1EBFt \u0111\xF4ng l\u1EAFm! Con g\xE1nh rau ra b\xE1n gi\xFAp
+      m\u1EB9, h\u1EBFt tr\u01B0\u1EDBc tr\u01B0a nh\xE9."
+  - Key: q.fest_market.2
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.fest_market.3
+    Value: "G\xE1nh rau ra ch\u1EE3"
+  - Key: q.fest_market.4
+    Value: "\u0110em rau t\u1EDBi t\u1EEBng ng\u01B0\u1EDDi mua"
+  - Key: q.fest_market.5
+    Value: "H\u1EBFt s\u1EA1ch r\u1ED3i h\u1EA3? Gi\u1ECFi qu\xE1! \u0110\xE2y, th\u01B0\u1EDFng
+      cho con c\xE1i b\xE1nh ch\u01B0ng."
+  - Key: q.fest_market.6
+    Value: "V\u1EC1 b\xE1o cho m\u1EB9"
+  - Key: q.fest_movie.title
+    Value: "Phim b\xE3i"
+  - Key: q.fest_movie.note
+    Value: "\u0110\u1EB7t d\xE9p gi\u1EEF ch\u1ED7 tr\u01B0\u1EDBc khi ng\u01B0\u1EDDi
+      ta t\u1EDBi"
+  - Key: q.fest_movie.1
+    Value: "T\u1ED1i nay \u0111o\xE0n chi\u1EBFu b\xF3ng v\u1EC1 l\xE0ng! Ch\xE1u
+      ch\u1EA1y ra s\xE2n \u0111\xECnh gi\u1EEF gi\xFAp n\u0103m ch\u1ED7, \u0111\u1EC3
+      d\xE9p l\xEAn chi\u1EBFu l\xE0 \u0111\u01B0\u1EE3c."
+  - Key: q.fest_movie.2
+    Value: "N\u0103m ch\u1ED7! Cho m\u1EB9, T\xE8o, Na, B\u1EDDm v\u1EDBi \xF4ng
+      lu\xF4n."
+  - Key: q.fest_movie.3
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.fest_movie.4
+    Value: "\u0110\u1EB7t d\xE9p gi\u1EEF n\u0103m ch\u1ED7 ng\u1ED3i"
+  - Key: q.fest_movie.5
+    Value: "Su\u1EF5t... phim b\u1EAFt \u0111\u1EA7u r\u1ED3i!"
+  - Key: q.fest_movie.6
+    Value: "C\u1EA3 l\xE0ng ng\u1ED3i chung m\u1ED9t t\u1EA5m chi\u1EBFu, vui qu\xE1
+      tr\u1EDDi!"
+  - Key: q.fest_movie.7
+    Value: "Ng\u1ED3i xu\u1ED1ng xem phim"
+  - Key: q.eat_serve.title
+    Value: "Ph\u1EE5 b\u01B0ng b\xEA"
+  - Key: q.eat_serve.note
+    Value: "90 gi\xE2y gi\u1EDD c\u01A1m"
+  - Key: q.eat_serve.1
+    Value: "B\u01B0ng \u0111\xFAng m\xF3n cho kh\xE1ch"
+  - Key: npc.me
+    Value: "M\u1EB9"
+  - Key: npc.bo
+    Value: "B\u1ED1"
+  - Key: npc.co_giao
+    Value: "C\xF4 gi\xE1o"
+  - Key: npc.do_choi
+    Value: "B\xE1c b\xE1n \u0111\u1ED3 ch\u01A1i"
+  - Key: npc.ba_nuoc
+    Value: "B\xE0 c\u1EE5 b\xE1n n\u01B0\u1EDBc"
+  - Key: npc.khach
+    Value: "Kh\xE1ch"
+  - Key: act.talk
+    Value: "N\xF3i chuy\u1EC7n"
+  - Key: act.hide
+    Value: "N\u1EA5p v\xE0o r\u01A1m"
+  - Key: act.crawl
+    Value: Chui qua
+  - Key: act.board
+    Value: "Xem b\u1EA3ng tin"
+  - Key: act.shop
+    Value: "Mua \u0111\u1ED3"
+  - Key: act.eat
+    Value: "Ph\u1EE5 m\u1EB9"
+  - Key: act.tv
+    Value: "Xem qu\u1EA3ng c\xE1o:\n{0} d\xE9p, {1} chu\u1ED1i"
+  - Key: act.poke
+    Value: "Kh\u1EC1u d\u1EBF!"
+  - Key: act.dogstory
+    Value: "Nghe chuy\u1EC7n"
+  - Key: act.dogcome
+    Value: "\u0110i c\xF9ng n\xE0o"
+  - Key: act.dogstay
+    Value: "V\u1EC1 s\xE2n nh\xE9"
+  - Key: act.tat_lon
+    Value: "T\u1EA1t lon"
+  - Key: act.o_an_quan
+    Value: "\xD4 \u0103n quan"
+  - Key: act.tha_dieu
+    Value: "Th\u1EA3 di\u1EC1u"
+  - Key: act.nhay_day
+    Value: "Nh\u1EA3y d\xE2y"
+  - Key: act.da_bong
+    Value: "\u0110\xE1 b\xF3ng"
+  - Key: quest.run
+    Value: "L\u1EA5y \u0111\u01B0\u1EE3c r\u1ED3i! Ch\u1EA1y mau!"
+  - Key: quest.need
+    Value: "C\xF2n thi\u1EBFu {0} {1}"
+  - Key: quest.slipper
+    Value: "H\u1EBFt d\xE9p r\u1ED3i, cho th\xEAm hai chi\u1EBFc n\xE8!"
+  - Key: quest.cancel
+    Value: "B\u1EA5m l\u1EA7n n\u1EEFa \u0111\u1EC3 b\u1ECF vi\u1EC7c n\xE0y"
+  - Key: quest.hours
+    Value: "T\u1ED1i, sau {0} gi\u1EDD h\xE3y t\u1EDBi nh\xE9"
+  - Key: quest.tray
+    Value: "M\u1EA5t m\u1ED9t m\xE2m r\u1ED3i! Quay l\u1EA1i l\u1EA5y m\xE2m kh\xE1c."
+  - Key: quest.duel
+    Value: "Kh\u1EC1u d\u1EBF th\u1EADt nhanh!"
+  - Key: race.go
+    Value: "CH\u1EA0Y!"
+  - Key: quest.fail.late
+    Value: "Tr\u1EC5 m\u1EA5t r\u1ED3i! L\xE0m l\u1EA1i n\xE0o."
+  - Key: quest.fail.cold
+    Value: "M\xF3n ngu\u1ED9i m\u1EA5t r\u1ED3i! L\u1EA5y ph\u1EA7n kh\xE1c th\xF4i."
+  - Key: quest.fail.spill
+    Value: "N\u01B0\u1EDBc s\xE1nh h\u1EBFt r\u1ED3i! \u0110i ch\u1EADm th\xF4i."
+  - Key: quest.fail.stolen
+    Value: "Ch\xF3 \u0103n v\u1EE5ng m\u1EA5t m\xF3n r\u1ED3i!"
+  - Key: quest.fail.birds
+    Value: "Chim \u0103n h\u1EBFt th\xF3c r\u1ED3i!"
+  - Key: quest.fail.weasel
+    Value: "Ch\u1ED3n b\u1EAFt m\u1EA5t g\xE0 r\u1ED3i!"
+  - Key: quest.fail.noise
+    Value: "\u1ED2n qu\xE1, d\u1EADy m\u1EA5t r\u1ED3i! \u0110i r\xF3n r\xE9n th\xF4i."
+  - Key: quest.fail.seen
+    Value: "B\u1ECB nh\xECn th\u1EA5y r\u1ED3i! Th\u1EED l\u1EA1i nh\xE9."
+  - Key: quest.fail.lost
+    Value: "L\u1EA1c m\u1EA5t r\u1ED3i! Theo s\xE1t h\u01A1n nh\xE9."
+  - Key: quest.fail.race
+    Value: "V\u1EC1 sau m\u1EA5t r\u1ED3i! \u0110ua l\u1EA1i n\xE0o."
+  - Key: quest.fail.fish
+    Value: "Ch\xFA T\u01B0 c\xE2u \u0111\u01B0\u1EE3c nhi\u1EC1u h\u01A1n r\u1ED3i!
+      Thi l\u1EA1i nh\xE9."
+  - Key: quest.fail.game
+    Value: "Thua m\u1EA5t r\u1ED3i! Ch\u01A1i l\u1EA1i v\xE1n n\u1EEFa."
+  - Key: quest.fail.serve
+    Value: "Ch\u01B0a \u0111\u1EE7 kh\xE1ch r\u1ED3i! L\xE0m l\u1EA1i m\u1ED9t l\u01B0\u1EE3t
+      nh\xE9."
+  - Key: quest.fail.bitten
+    Value: "B\u1ECB c\u1EAFn m\u1EA5t r\u1ED3i, l\xE0m l\u1EA1i t\u1EEB \u0111\u1EA7u
+      b\u01B0\u1EDBc n\xE0y nh\xE9."
+  - Key: quest.fail.duel
+    Value: "D\u1EBF nh\xE0 m\xECnh ch\u1EA1y m\u1EA5t r\u1ED3i! Th\u1EED l\u1EA1i
+      n\xE0o."
+  - Key: mission.help
+    Value: "Gi\xFAp b\xE0 con \u1EDF b\u1EA3ng tin \u0111\u1EC3 c\xF3 ng\u01B0\u1EDDi
+      tin m\xECnh ({0}/{1})"
+  - Key: over.revived
+    Value: "\u0110\u1EE9ng d\u1EADy ch\u1EA1y ti\u1EBFp n\xE0o!"
+  - Key: say.found1
+    Value: "\xD4i, b\u1ECB t\xECm th\u1EA5y r\u1ED3i!"
+  - Key: say.found2
+    Value: "Hi hi, gi\u1ECFi gh\xEA!"
+  - Key: say.found3
+    Value: "Sao bi\u1EBFt t\u1EDB \u1EDF \u0111\xE2y?"
+  - Key: say.scared
+    Value: "Em s\u1EE3 l\u1EAFm, anh \u0111u\u1ED5i n\xF3 \u0111i!"
+  - Key: say.wait
+    Value: "\u0110\u1EE3i v\u1EDBi, nhanh qu\xE1!"
+  - Key: say.caught
+    Value: "N\xE0y, \u0111\u1EE9ng l\u1EA1i!"
+  - Key: say.hole
+    Value: "Ui, \u1ED5 g\xE0!"
+  - Key: say.cry.cho_con
+    Value: "\u1EB2ng... \u1EB3ng..."
+  - Key: say.cry.nghe
+    Value: "L\u1ED1c c\u1ED1c... ng\u1ECD!"
+  - Key: hide.seen
+    Value: "N\xF3 th\u1EA5y m\u1EA5t r\u1ED3i, tr\u1ED1n kh\xF4ng k\u1ECBp!"
+  - Key: feel.dodge
+    Value: "H\xFA h\u1ED3n!"
+  - Key: feel.escape
+    Value: "Ph\xF9... tho\xE1t r\u1ED3i!"
+  - Key: hurt.ngong
+    Value: "B\u1ECB ng\u1ED7ng m\u1ED5 r\u1ED3i!"
+  - Key: hurt.ga_choi
+    Value: "B\u1ECB g\xE0 ch\u1ECDi \u0111\xE1 r\u1ED3i!"
+  - Key: hurt.trau
+    Value: "B\u1ECB tr\xE2u h\xFAc ng\xE3 l\u0103n quay!"
+  - Key: hurt.ong
+    Value: "B\u1ECB ong \u0111\u1ED1t, ch\u1EA1y ra n\u01B0\u1EDBc mau!"
+  - Key: chaser.ngong
+    Value: "\u0111\xE0n ng\u1ED7ng"
+  - Key: chaser.ga_choi
+    Value: "con g\xE0 ch\u1ECDi"
+  - Key: chaser.trau
+    Value: "con tr\xE2u"
+  - Key: chaser.ong
+    Value: "t\u1ED5 ong"
+  - Key: bag.Slipper
+    Value: "d\xE9p"
+  - Key: bag.Banana
+    Value: "chu\u1ED1i"
+  - Key: bag.Fish
+    Value: "c\xE1 nh\u1ECF"
+  - Key: bag.BigFish
+    Value: "c\xE1 to"
+  - Key: bag.HarvestedRice
+    Value: "b\xF3 l\xFAa"
+  - Key: bag.HarvestedCabbage
+    Value: "b\u1EAFp c\u1EA3i"
+  - Key: bag.HarvestedPumpkin
+    Value: "b\xED ng\xF4"
+  - Key: bag.SuperFishingBait
+    Value: "g\xF3i m\u1ED3i"
+  - Key: bag.Bone
+    Value: "kh\xFAc x\u01B0\u01A1ng"
+  - Key: bag.RattleDrum
+    Value: "tr\u1ED1ng b\u1ECFi"
+  - Key: fish.nibble
+    Value: "Phao nh\u1EA5p nh\xE1y, khoan gi\u1EADt!"
+  - Key: fish.bite.now
+    Value: "PHAO CH\xCCM! GI\u1EACT NGAY!"
+  - Key: fish.pull
+    Value: "Gi\u1EADt"
+  - Key: fish.hold
+    Value: "Gi\u1EEF"
+  - Key: fish.stop
+    Value: "Thu c\u1EA7n"
+  - Key: fish.tug.pull
+    Value: "C\xE1 m\u1EC7t r\u1ED3i: gi\u1EEF n\xFAt \u0111\u1EC3 k\xE9o!"
+  - Key: fish.tug.let
+    Value: "C\xE1 \u0111ang gi\xE3y: th\u1EA3 n\xFAt ra!"
+  - Key: fish.haul
+    Value: "K\xE9o v\xE0o b\u1EDD"
+  - Key: fish.strain
+    Value: "D\xE2y c\u0103ng"
+  - Key: fish.early
+    Value: "Gi\u1EADt s\u1EDBm qu\xE1, c\xE1 ch\u1EA1y m\u1EA5t!"
+  - Key: fish.late
+    Value: "Ch\u1EADm tay r\u1ED3i, c\xE1 nh\u1EA3 m\u1ED3i!"
+  - Key: fish.broke
+    Value: "\u0110\u1EE9t d\xE2y r\u1ED3i! C\xE1 gi\xE3y th\xEC th\u1EA3 n\xFAt ra
+      nh\xE9."
+  - Key: fish.bait
+    Value: "M\u1ED3i"
+  - Key: fish.bait.casts
+    Value: "C\xF2n {0}"
+  - Key: fish.bait.on
+    Value: "\u0110\xE3 m\xF3c m\u1ED3i si\xEAu \u0111\u1EC9nh: 5 l\u01B0\u1EE3t,
+      c\xE1 c\u1EAFn nhanh g\u1EA5p \u0111\xF4i"
+  - Key: fish.bait.none
+    Value: "H\u1EBFt m\u1ED3i r\u1ED3i, ra ch\u1EE3 mua th\xEAm nh\xE9"
+  - Key: fish.bait.got
+    Value: "Nh\u1EADn \u0111\u01B0\u1EE3c m\u1ED9t g\xF3i m\u1ED3i si\xEAu \u0111\u1EC9nh!"
+  - Key: fish.bait.ad
+    Value: "Xem qu\u1EA3ng c\xE1o:\n1 g\xF3i m\u1ED3i"
+  - Key: offer.rod
+    Value: "C\xF3 C\u1EA7n c\xE2u si\xEAu c\u1EA5p th\xEC c\xE1 to kh\xF4ng \u0111\u1EE9t
+      d\xE2y \u0111\u01B0\u1EE3c \u0111\xE2u!"
+  - Key: fish.ro
+    Value: "C\xE1 r\xF4"
+  - Key: fish.diec
+    Value: "C\xE1 di\u1EBFc"
+  - Key: fish.longtong
+    Value: "C\xE1 l\xF2ng tong"
+  - Key: fish.chach
+    Value: "C\xE1 ch\u1EA1ch"
+  - Key: fish.chep
+    Value: "C\xE1 ch\xE9p"
+  - Key: fish.loc
+    Value: "C\xE1 l\xF3c"
+  - Key: fish.tre
+    Value: "C\xE1 tr\xEA"
+  - Key: fish.chepvang
+    Value: "C\xE1 ch\xE9p v\xE0ng"
+  - Key: fish.co
+    Value: "C\xE1 c\u1EDD"
+  - Key: fish.luon
+    Value: "L\u01B0\u01A1n \u0111\xEAm"
+  - Key: shop.owned
+    Value: "\u0110\xE3 c\xF3"
+  - Key: shop.enough
+    Value: "C\xF3 m\u1ED9t c\xE1i l\xE0 \u0111\u1EE7 r\u1ED3i ch\xE1u \u01A1i!"
+  - Key: note.slipper
+    Value: "N\xE9m tr\xFAng th\xEC ch\xF3 cho\xE1ng m\u1ED9t l\xFAc."
+  - Key: note.banana
+    Value: "Th\u1EA3 sau l\u01B0ng, ch\xF3 gi\u1EABm ph\u1EA3i l\xE0 tr\u01B0\u1EE3t."
+  - Key: note.bone
+    Value: "N\xE9m ra, ch\xF3 d\u1EEBng l\u1EA1i g\u1EB7m."
+  - Key: note.drum
+    Value: "N\xE9m ra ch\u1ED7 kh\xE1c, ch\xF3 ch\u1EA1y theo ti\u1EBFng tr\u1ED1ng."
+  - Key: note.bait
+    Value: "C\xE1 c\u1EAFn nhanh g\u1EA5p \u0111\xF4i, d\u1EC5 g\u1EB7p c\xE1 hi\u1EBFm.
+      5 l\u01B0\u1EE3t."
+  - Key: note.rod
+    Value: "D\xE2y dai, c\xE1 to m\u1EA5y c\u0169ng k\xE9o l\xEAn."
+  - Key: note.seed
+    Value: "Gieo \u1EDF ru\u1ED9ng nh\xE0 T\xED, nh\u1EDB t\u01B0\u1EDBi n\u01B0\u1EDBc."
+  - Key: note.water
+    Value: "T\u01B0\u1EDBi m\u1ED9t l\u1EA7n th\xEC c\xE2y m\u1EDBi l\u1EDBn."
+  - Key: note.crop
+    Value: "\u0110em v\u1EC1 cho m\u1EB9 n\u1EA5u, ho\u1EB7c b\xE1n."
+  - Key: farm.ripe
+    Value: "C\xE2y ch\xEDn h\u1EBFt r\u1ED3i, g\u1EB7t th\xF4i!"
+  - Key: farm.ad
+    Value: "Xem qu\u1EA3ng c\xE1o:\nch\xEDn ngay"
+  - Key: ad.none
+    Value: "Ch\u01B0a c\xF3 qu\u1EA3ng c\xE1o, l\xE1t n\u1EEFa th\u1EED l\u1EA1i
+      nh\xE9"
+  - Key: ad.revive
+    Value: "Xem qu\u1EA3ng c\xE1o: \u0111\u1EE9ng d\u1EADy"
+  - Key: ad.double
+    Value: "Xem qu\u1EA3ng c\xE1o: x2 ti\u1EC1n"
+  - Key: ad.jobs
+    Value: "Xem qu\u1EA3ng c\xE1o: \u0111\u1ED5i vi\u1EC7c"
+  - Key: tv.gift
+    Value: "B\xE0 c\u1EE5 cho {0} chi\u1EBFc d\xE9p v\xE0 {1} qu\u1EA3 chu\u1ED1i!"
+  - Key: board.title
+    Value: "B\u1EA2NG TIN"
+  - Key: board.count
+    Value: "\u0110\xE3 gi\xFAp {0} vi\u1EC7c"
+  - Key: board.busy
+    Value: "\u0110ang d\u1EDF vi\u1EC7c kh\xE1c, l\xE0m xong \u0111\xE3 nh\xE9"
+  - Key: board.take
+    Value: "Nh\u1EADn vi\u1EC7c"
+  - Key: board.from
+    Value: "Ng\u01B0\u1EDDi nh\u1EDD"
+  - Key: done.title
+    Value: "XONG VI\u1EC6C!"
+  - Key: done.star1
+    Value: "L\xE0m xong"
+  - Key: done.star2
+    Value: "Kh\xF4ng b\u1ECB b\u1EAFt"
+  - Key: done.star3
+    Value: "\u0110\xFAng gi\u1EDD"
+  - Key: done.memory
+    Value: "K\u1EF7 ni\u1EC7m m\u1EDBi"
+  - Key: done.next
+    Value: "Ti\u1EBFp t\u1EE5c"
+  - Key: gen.talk
+    Value: "T\u1EDBi g\u1EB7p {0}"
+  - Key: gen.back
+    Value: "Quay l\u1EA1i g\u1EB7p {0}"
+  - Key: gen.pick
+    Value: "L\u1EA5y {0}"
+  - Key: gen.bring
+    Value: "\u0110em {0} t\u1EDBi cho {1}"
+  - Key: gen.return
+    Value: "\u0110em {0} v\u1EC1 cho {1}"
+  - Key: gen.give
+    Value: "\u0110em \u0111\u1EE7 {0} {1} t\u1EDBi"
+  - Key: gen.trail
+    Value: "L\u1EA7n theo d\u1EA5u ch\xE2n"
+  - Key: gen.fetch.title
+    Value: "L\u1EA5y \u0111\u1ED3 gi\xFAp"
+  - Key: gen.fetch.note
+    Value: "C\xF3 con th\xFA d\u1EEF \u0111ang canh m\xF3n \u0111\u1ED3"
+  - Key: gen.fetch.say
+    Value: "Ch\xE1u l\u1EA5y gi\xFAp {0} v\u1EDBi. Coi ch\u1EEBng {1} \u0111ang canh
+      \u1EDF \u0111\xF3 nha!"
+  - Key: gen.deliver.title
+    Value: "Giao \u0111\u1ED3 \u0111\xFAng gi\u1EDD"
+  - Key: gen.deliver.note
+    Value: "Ch\u1EA1y sang x\xF3m b\xEAn cho k\u1ECBp gi\u1EDD"
+  - Key: gen.deliver.say
+    Value: "Ch\xE1u \u0111em {0} t\u1EDBi cho {1} gi\xFAp v\u1EDBi, ng\u01B0\u1EDDi
+      ta \u0111ang \u0111\u1EE3i \u0111\xF3!"
+  - Key: gen.lost.title
+    Value: "T\xECm \u0111\u1ED3 r\u01A1i"
+  - Key: gen.lost.note
+    Value: "D\u1EA5u ch\xE2n l\u1EA1 c\xF2n in tr\xEAn \u0111\u1EA5t"
+  - Key: gen.lost.say
+    Value: "Con g\xEC tha m\u1EA5t {0} r\u1ED3i. C\xF2n d\u1EA5u ch\xE2n kia k\xECa!"
+  - Key: gen.catch.title
+    Value: "G\xE0 x\u1ED5ng chu\u1ED3ng"
+  - Key: gen.catch.note
+    Value: "B\u1EAFt l\u1EA1i \u0111\u1EE7 s\u1ED1 g\xE0"
+  - Key: gen.catch.say
+    Value: "{0} con g\xE0 x\u1ED5ng chu\u1ED3ng r\u1ED3i, b\u1EAFt gi\xFAp v\u1EDBi
+      ch\xE1u \u01A1i!"
+  - Key: gen.catch.do
+    Value: "B\u1EAFt g\xE0"
+  - Key: gen.fish.title
+    Value: "N\u1ED3i canh chua"
+  - Key: gen.fish.note
+    Value: "C\xE2u \u0111\u1EE7 c\xE1 \u0111em v\u1EC1"
+  - Key: gen.fish.say
+    Value: "Nh\xE0 n\u1EA5u canh chua m\xE0 thi\u1EBFu {0} con c\xE1. Ch\xE1u c\xE2u
+      gi\xFAp nha!"
+  - Key: gen.bigfish.say
+    Value: "Nh\xE0 c\xF3 kh\xE1ch qu\xFD, ch\xE1u c\xE2u gi\xFAp m\u1ED9t con c\xE1
+      to nha!"
+  - Key: gen.crop.title
+    Value: "Tr\u1ED3ng gi\xFAp m\u1ED9t v\u1EE5"
+  - Key: gen.crop.note
+    Value: "\u0110em n\xF4ng s\u1EA3n t\u1EDBi t\u1EADn nh\xE0"
+  - Key: gen.crop.say
+    Value: "C\xF4 c\u1EA7n {0} {1}. Ch\xE1u c\xF3 th\xEC \u0111\u1EC3 l\u1EA1i cho
+      c\xF4 nha!"
+  - Key: gen.collect.title
+    Value: "Nh\u1EB7t gi\xFAp v\u1EDBi"
+  - Key: gen.collect.note
+    Value: "Gi\xF3 th\u1ED5i \u0111\u1ED3 bay kh\u1EAFp s\xE2n"
+  - Key: gen.collect.say
+    Value: "Gi\xF3 to qu\xE1, bay m\u1EA5t {0} m\xF3n {1} r\u1ED3i. Nh\u1EB7t gi\xFAp
+      v\u1EDBi!"
+  - Key: gen.collect.do
+    Value: "Nh\u1EB7t {0}"
+  - Key: gen.hide.title
+    Value: "Tr\u1ED1n t\xECm"
+  - Key: gen.hide.note
+    Value: "N\u0103m \u0111\u1EE9a b\u1EA1n \u0111ang n\u1EA5p quanh l\xE0ng"
+  - Key: gen.hide.do
+    Value: "T\xECm \u0111\u1EE7 n\u0103m \u0111\u1EE9a b\u1EA1n"
+  - Key: gen.thanks.1
+    Value: "C\u1EA3m \u01A1n ch\xE1u nhi\u1EC1u nha!"
+  - Key: gen.thanks.2
+    Value: "Gi\u1ECFi qu\xE1, c\xF3 ch\xE1u \u0111\u1EE1 h\u1EB3n!"
+  - Key: gen.thanks.3
+    Value: "Nhanh gh\xEA! C\u1EA7m l\u1EA5y \xEDt ti\u1EC1n \u0103n qu\xE0 n\xE8."
+  - Key: thing.non
+    Value: "c\xE1i n\xF3n l\xE1"
+  - Key: thing.gio
+    Value: "gi\u1ECF rau"
+  - Key: thing.cap
+    Value: "c\u1EB7p l\u1ED3ng c\u01A1m"
+  - Key: thing.dai
+    Value: "c\xE1i \u0111\xE0i"
+  - Key: thing.sach
+    Value: "c\xE1i c\u1EB7p s\xE1ch"
+  - Key: thing.xo
+    Value: "\u0111\xF4i x\xF4 n\u01B0\u1EDBc"
+  - Key: thing.trong
+    Value: "c\xE1i tr\u1ED1ng b\u1ECFi"
+  - Key: thing.den
+    Value: "c\xE1i \u0111\xE8n d\u1EA7u"
+  - Key: thing.banh
+    Value: "h\u1ED9p b\xE1nh quy"
+  - Key: thing.thu
+    Value: "l\xE1 th\u01B0"
+  - Key: thing.ghe
+    Value: "c\xE1i gh\u1EBF g\u1ED7"
+  - Key: thing.choi
+    Value: "c\xE2y ch\u1ED5i r\u01A1m"
+  - Key: chapter.next
+    Value: "M\u1EB9 nh\u1EAFn: gh\xE9 qu\xE1n c\xF3 vi\u1EC7c nh\u1EDD con"
+  - Key: chapter.end.title
+    Value: "B\u1ED0 V\u1EC0 R\u1ED2I!"
+  - Key: chapter.end.text
+    Value: "Chuy\u1EBFn t\xE0u n\u0103m gi\u1EDD \u0111\u01B0a b\u1ED1 v\u1EC1. C\u1EA3
+      l\xE0ng ch\u1EA1y ra ga, b\u1EA3y con ch\xF3 ch\u1EA1y theo sau, v\u1EABy \u0111u\xF4i
+      t\xEDt m\xF9. T\u1ED1i \u0111\xF3 qu\xE1n c\u1EE7a m\u1EB9 s\xE1ng \u0111\xE8n
+      t\u1EDBi khuya."
+  - Key: photo.save
+    Value: "L\u01B0u \u1EA3nh"
+  - Key: photo.saved
+    Value: "\u0110\xE3 l\u01B0u \u1EA3nh v\xE0o th\u01B0 vi\u1EC7n c\u1EE7a m\xE1y"
+  - Key: photo.saved.app
+    Value: "\u0110\xE3 l\u01B0u \u1EA3nh v\xE0o th\u01B0 m\u1EE5c c\u1EE7a game"
+  - Key: letter.close
+    Value: "G\u1EA5p th\u01B0 l\u1EA1i"
+  - Key: dog.bye
+    Value: "N\xF3 ch\u1EA1y v\u1EC1 s\xE2n \xF4ng B\u1EA3y r\u1ED3i"
+  - Key: dog.warn
+    Value: "G\xE2u! C\xF3 con t\u1EDBi k\xECa!"
+  - Key: dog.did.Leader
+    Value: "Con \u0111\u1EA7u \u0111\xE0n g\u1EA7m m\u1ED9t ti\u1EBFng, k\u1EBB r\u01B0\u1EE3t
+      b\u1ECF ch\u1EA1y!"
+  - Key: dog.did.Patrol
+    Value: "Con \u0111i tu\u1EA7n ch\u1EB7n \u0111\u01B0\u1EDDng, ch\u1EA1y mau!"
+  - Key: dog.did.Sleeper
+    Value: "Con m\xEA ng\u1EE7 nh\xE0o ra \u0111\u1EE1 cho T\xED!"
+  - Key: dog.help.Leader
+    Value: "Con \u0111\u1EA7u \u0111\xE0n \u0111i c\xF9ng: do\u1EA1 th\xFA d\u1EEF
+      b\u1ECF ch\u1EA1y"
+  - Key: dog.help.Listener
+    Value: "Con tai to \u0111i c\xF9ng: nghe ra xu r\u01A1i"
+  - Key: dog.help.Tracker
+    Value: "Con \u0111eo t\xFAi \u0111i c\xF9ng: ch\u1EA1y tr\u01B0\u1EDBc d\u1EABn
+      \u0111\u01B0\u1EDDng"
+  - Key: dog.help.Alarm
+    Value: "Con \u0111eo chu\xF4ng \u0111i c\xF9ng: s\u1EE7a b\xE1o c\xF3 th\xFA
+      d\u1EEF"
+  - Key: dog.help.Sleeper
+    Value: "Con m\xEA ng\u1EE7 \u0111i c\xF9ng: \u0111\u1EE1 cho m\u1ED9t l\u1EA7n
+      b\u1ECB b\u1EAFt"
+  - Key: dog.help.Patrol
+    Value: "Con \u0111i tu\u1EA7n \u0111i c\xF9ng: ch\u1EB7n \u0111\u01B0\u1EDDng
+      k\u1EBB r\u01B0\u1EE3t"
+  - Key: dog.help.Clever
+    Value: "Con \u0111eo tai nghe \u0111i c\xF9ng: nh\u1EB7t l\u1EA1i d\xE9p \u0111\xE3
+      n\xE9m"
+  - Key: book.title
+    Value: "S\u1ED4 K\u1EF6 NI\u1EC6M"
+  - Key: book.new
+    Value: "D\xE1n v\xE0o s\u1ED5 k\u1EF7 ni\u1EC7m"
+  - Key: book.intin
+    Value: "S\u1ED5 \u0111\u1EA7y r\u1ED3i, c\u1EA5t v\xE0o h\u1ED9p b\xE1nh quy"
+  - Key: book.missing
+    Value: "Ch\u01B0a t\xECm th\u1EA5y"
+  - Key: book.page
+    Value: "\u0110\xE3 d\xE1n {0}/{1}"
+  - Key: book.tin
+    Value: "Trong h\u1ED9p b\xE1nh quy: {0} m\xF3n \u0111ang ch\u1EDD ch\u1ED7 d\xE1n"
+  - Key: book.tin.empty
+    Value: "H\u1ED9p b\xE1nh quy \u0111ang tr\u1ED1ng"
+  - Key: book.offer.title
+    Value: "H\u1EBET CH\u1ED6 D\xC1N R\u1ED2I!"
+  - Key: book.offer
+    Value: "Th\xEAm m\u1ED9t quy\u1EC3n \u0111\u1EC3 d\xE1n ti\u1EBFp m\u01B0\u1EDDi
+      s\xE1u k\u1EF7 ni\u1EC7m n\u1EEFa nh\xE9?"
+  - Key: book.offer.tin
+    Value: "{0} k\u1EF7 ni\u1EC7m \u0111ang n\u1EB1m trong h\u1ED9p b\xE1nh quy.
+      Th\xEAm m\u1ED9t quy\u1EC3n \u0111\u1EC3 d\xE1n ch\xFAng v\xE0o nh\xE9?"
+  - Key: book.offer.or
+    Value: "ho\u1EB7c"
+  - Key: book.later
+    Value: "\u0110\u1EC3 sau"
+  - Key: eat.title
+    Value: "QU\xC1N C\u1EE6A M\u1EB8"
+  - Key: eat.stock
+    Value: "Nguy\xEAn li\u1EC7u T\xED \u0111em v\u1EC1: {0} ph\u1EA7n"
+  - Key: eat.give
+    Value: "\u0110\u01B0a m\u1EB9 {0} ph\u1EA7n"
+  - Key: eat.give.none
+    Value: "T\xFAi ch\u01B0a c\xF3 g\xEC n\u1EA5u \u0111\u01B0\u1EE3c"
+  - Key: eat.deliver
+    Value: "\u0110i giao h\xE0ng"
+  - Key: eat.deliver.note
+    Value: "\u0110em m\xF3n n\xF3ng t\u1EDBi t\u1EADn nh\xE0, coi ch\u1EEBng ch\xF3
+      xin \u0103n!"
+  - Key: eat.serve
+    Value: "Ph\u1EE5 b\u01B0ng b\xEA"
+  - Key: eat.serve.note
+    Value: "90 gi\xE2y: b\u01B0ng \u0111\xFAng m\xF3n t\u1EDBi \u0111\xFAng b\xE0n"
+  - Key: eat.upgrade
+    Value: "S\u1EAFm \u0111\u1ED3 cho qu\xE1n"
+  - Key: eat.note
+    Value: "C\xF3 l\xFAa, c\u1EA3i, b\xED, c\xE1 th\xEC \u0111em v\u1EC1 cho m\u1EB9
+      n\u1EA5u: kh\xE1ch tr\u1EA3 th\xEAm m\u1ED9t n\u1EEDa."
+  - Key: eat.closed
+    Value: "Tr\u1EA3 qu\u1EA3 b\xF3ng cho T\xE8o xong r\u1ED3i h\xE3y ph\u1EE5 m\u1EB9
+      nha"
+  - Key: eat.deliver.title
+    Value: "Giao h\xE0ng cho m\u1EB9"
+  - Key: eat.deliver.pick
+    Value: "T\u1EDBi qu\u1EA7y l\u1EA5y m\xF3n"
+  - Key: eat.deliver.do
+    Value: "\u0110em {0} t\u1EDBi cho {1}"
+  - Key: eat.thanks.1
+    Value: "C\xF2n n\xF3ng h\u1ED5i! C\u1EA3m \u01A1n ch\xE1u nha."
+  - Key: eat.thanks.2
+    Value: "Th\u01A1m qu\xE1 tr\u1EDDi, m\u1EB9 ch\xE1u n\u1EA5u ngon thi\u1EC7t!"
+  - Key: eat.thanks.3
+    Value: "Ch\xF3 c\xF3 r\u01B0\u1EE3t kh\xF4ng ch\xE1u? Gi\u1ECFi gh\xEA!"
+  - Key: eat.thanks.4
+    Value: "Mai nh\u1EDB \u0111em cho b\xE1c ph\u1EA7n n\u1EEFa nghen!"
+  - Key: serve.start
+    Value: "L\u1EA5y m\xF3n \u1EDF qu\u1EA7y, b\u01B0ng \u0111\xFAng b\xE0n \u0111ang
+      g\u1ECDi!"
+  - Key: serve.left
+    Value: "Kh\xE1ch ch\u1EDD l\xE2u qu\xE1, v\u1EC1 m\u1EA5t r\u1ED3i!"
+  - Key: serve.do
+    Value: "B\u01B0ng m\xF3n cho kh\xE1ch"
+  - Key: dish.chao_ca
+    Value: "ch\xE1o c\xE1"
+  - Key: dish.com_rang
+    Value: "c\u01A1m rang c\u1EA3i"
+  - Key: dish.canh_bi
+    Value: "canh b\xED"
+  - Key: dish.che_bi
+    Value: "ch\xE8 b\xED \u0111\u1ECF"
+  - Key: event.kem.start
+    Value: "Leng keng! Xe kem ch\u1EA1y qua k\xECa!"
+  - Key: event.kem.do
+    Value: "\u0110u\u1ED5i theo xe kem"
+  - Key: event.kem.win
+    Value: "\u0110\u1ED5i d\xE9p c\u0169 l\u1EA5y que kem: ch\u1EA1y nhanh m\u1ED9t
+      ph\xFAt!"
+  - Key: event.kem.lose
+    Value: "Xe kem \u0111i m\u1EA5t r\u1ED3i"
+  - Key: event.ga.start
+    Value: "G\xE0 x\u1ED5ng chu\u1ED3ng r\u1ED3i, b\u1EAFt l\u1EA1i mau!"
+  - Key: event.ga.do
+    Value: "B\u1EAFt g\xE0"
+  - Key: event.ga.win
+    Value: "B\u1EAFt \u0111\u1EE7 g\xE0 r\u1ED3i, gi\u1ECFi qu\xE1!"
+  - Key: event.ga.lose
+    Value: "M\u1EA5y con g\xE0 ch\u1EA1y m\u1EA5t ti\xEAu"
+  - Key: event.mua.start
+    Value: "M\u01B0a r\u1ED3i! Ch\u1EA1y ra gom th\xF3c!"
+  - Key: event.mua.do
+    Value: "Gom th\xF3c"
+  - Key: event.mua.win
+    Value: "Gom k\u1ECBp h\u1EBFt th\xF3c r\u1ED3i!"
+  - Key: event.mua.lose
+    Value: "Th\xF3c \u01B0\u1EDBt m\u1EA5t m\u1ED9t \xEDt r\u1ED3i"
+  - Key: event.dieu.start
+    Value: "Di\u1EC1u ai \u0111\u1EE9t d\xE2y k\xECa, ch\u1EA1y theo mau!"
+  - Key: event.dieu.do
+    Value: "Ch\u1EA1y theo con di\u1EC1u"
+  - Key: event.dieu.win
+    Value: "Nh\u1EB7t \u0111\u01B0\u1EE3c con di\u1EC1u r\u1ED3i!"
+  - Key: event.dieu.lose
+    Value: "Gi\xF3 cu\u1ED1n con di\u1EC1u \u0111i m\u1EA5t"
+  - Key: event.tau.start
+    Value: "T\xE0u s\u1EAFp qua, ra ga v\u1EABy tay \u0111i!"
+  - Key: event.tau.do
+    Value: "Ra ga v\u1EABy t\xE0u"
+  - Key: event.tau.wave
+    Value: "T\xE0u \u01A1i! \u01A0i t\xE0u!"
+  - Key: event.tau.win
+    Value: "C\xF3 ng\u01B0\u1EDDi v\u1EABy l\u1EA1i, th\u1EA3 xu\u1ED1ng qu\u1EA3
+      chu\u1ED1i!"
+  - Key: event.tau.lose
+    Value: "T\xE0u ch\u1EA1y qua m\u1EA5t r\u1ED3i"
+  - Key: game.start
+    Value: "Ch\u01A1i"
+  - Key: game.again
+    Value: "Ch\u01A1i l\u1EA1i"
+  - Key: game.exit
+    Value: "Th\xF4i"
+  - Key: game.result
+    Value: "\u0110i\u1EC3m: {0}     K\u1EF7 l\u1EE5c: {1}"
+  - Key: game.slippers
+    Value: "C\xF2n {0} chi\u1EBFc d\xE9p"
+  - Key: game.shots
+    Value: "C\xF2n {0} qu\u1EA3"
+  - Key: game.lives
+    Value: "C\xF2n {0} l\u1EA7n v\u1EA5p"
+  - Key: game.double
+    Value: "Bu\u1ED5i chi\u1EC1u: th\u01B0\u1EDFng g\u1EA5p \u0111\xF4i"
+  - Key: game.can.title
+    Value: "T\u1EA0T LON"
+  - Key: game.can.how
+    Value: "B\u1EA5m N\xE9m khi kim n\u1EB1m trong v\xF9ng xanh.\nM\u1ED7i l\u01B0\u1EE3t
+      ch\u1ED3ng lon \u0111\u1EE9ng xa th\xEAm."
+  - Key: game.can.do
+    Value: "N\xE9m!"
+  - Key: game.quan.title
+    Value: "\xD4 \u0102N QUAN"
+  - Key: game.quan.how
+    Value: "Ch\u1ECDn m\u1ED9t \xF4 b\xEAn m\xECnh r\u1ED3i ch\u1ECDn h\u01B0\u1EDBng
+      r\u1EA3i.\nH\u1EBFt s\u1ECFi m\xE0 c\xE1ch m\u1ED9t \xF4 tr\u1ED1ng th\xEC
+      \u0103n \xF4 k\u1EBF ti\u1EBFp."
+  - Key: game.quan.you
+    Value: "T\u1EDBi l\u01B0\u1EE3t b\u1EA1n: ch\u1ECDn m\u1ED9t \xF4"
+  - Key: game.quan.rival
+    Value: "\xD4ng N\u0103m \u0111ang ngh\u0129..."
+  - Key: game.quan.over
+    Value: "H\u1EBFt quan, t\xE0n d\xE2n, thu qu\xE2n k\xE9o v\u1EC1!"
+  - Key: game.kite.title
+    Value: "TH\u1EA2 DI\u1EC0U"
+  - Key: game.kite.how
+    Value: "Gi\u1EEF b\xEAn tr\xE1i ho\u1EB7c b\xEAn ph\u1EA3i \u0111\u1EC3 l\xE1i
+      di\u1EC1u.\nTr\xE1nh chim v\xE0 c\u1ED9t \u0111i\u1EC7n, bay qua v\xF2ng \u0111\u1EC3
+      th\xEAm \u0111i\u1EC3m."
+  - Key: game.kite.info
+    Value: "{0} m     {1}     c\xF2n {2} l\u01B0\u1EE3t"
+  - Key: game.kite.hit
+    Value: "Ui, v\u01B0\u1EDBng r\u1ED3i!"
+  - Key: game.kite.snap
+    Value: "\u0110\u1EE9t d\xE2y m\u1EA5t r\u1ED3i!"
+  - Key: game.rope.title
+    Value: "NH\u1EA2Y D\xC2Y"
+  - Key: game.rope.how
+    Value: "B\u1EA5m Nh\u1EA3y l\xFAc d\xE2y s\u1EAFp qu\xE9t xu\u1ED1ng ch\xE2n.\nD\xE2y
+      quay nhanh d\u1EA7n \u0111\xF3!"
+  - Key: game.rope.do
+    Value: "Nh\u1EA3y!"
+  - Key: game.ball.title
+    Value: "\u0110\xC1 B\xD3NG"
+  - Key: game.ball.how
+    Value: "V\xF2ng ng\u1EAFm ch\u1EA1y qua l\u1EA1i tr\u01B0\u1EDBc khung th\xE0nh.\nB\u1EA5m
+      S\xFAt khi T\xE8o \u0111\u1EE9ng xa v\xF2ng ng\u1EAFm."
+  - Key: game.ball.do
+    Value: "S\xFAt!"
+  - Key: toy.title
+    Value: "B\xC1C B\xC1N \u0110\u1ED2 CH\u01A0I"
+  - Key: shop.got
+    Value: "\u0110\xE3 c\xF3: {0}"
+  - Key: shop.wear
+    Value: "M\u1EB7c v\xE0o"
+  - Key: shop.takeoff
+    Value: "C\u1EA5t \u0111i"
+  - Key: shop.use
+    Value: "D\xF9ng"
+  - Key: shop.place
+    Value: "B\xE0y ra"
+  - Key: shop.store
+    Value: "C\u1EA5t \u0111i"
+  - Key: shop.open
+    Value: "M\u1EDF s\u1ED5"
+  - Key: shop.restore
+    Value: "Kh\xF4i ph\u1EE5c \u0111\u1ED3 \u0111\xE3 mua"
+  - Key: shop.owned.mark
+    Value: "C\u1EE7a T\xED"
+  - Key: shop.tab.Book
+    Value: "S\u1ED5 k\u1EF7 ni\u1EC7m"
+  - Key: shop.tab.Eatery
+    Value: "Qu\xE1n c\u1EE7a m\u1EB9"
+  - Key: shop.tab.Yard
+    Value: "S\xE2n nh\xE0 T\xED"
+  - Key: shop.tab.Outfit
+    Value: "Qu\u1EA7n \xE1o"
+  - Key: shop.tab.Slipper
+    Value: "Ki\u1EC3u d\xE9p"
+  - Key: shop.tab.Fishing
+    Value: "C\xE2u c\xE1"
+  - Key: shop.tab.Festival
+    Value: "\u0110\u1ED3 l\u1EC5 h\u1ED9i"
+  - Key: shop.tab.Special
+    Value: "\u0110\u1EB7c bi\u1EC7t"
+  - Key: iap.test
+    Value: "MUA TH\u1EEC\n{0}\nGi\xE1: {1}\n\u0110\xE2y l\xE0 b\u1EA3n ch\u1EA1y
+      th\u1EED, kh\xF4ng tr\u1EEB ti\u1EC1n th\u1EADt."
+  - Key: iap.test.yes
+    Value: "Mua th\u1EED"
+  - Key: iap.test.no
+    Value: "Th\xF4i"
+  - Key: iap.soon
+    Value: "M\xF3n n\xE0y s\u1EAFp m\u1EDF b\xE1n"
+  - Key: iap.cancel
+    Value: "\u0110\xE3 hu\u1EF7 mua"
+  - Key: iap.fail
+    Value: "Mua ch\u01B0a \u0111\u01B0\u1EE3c, th\u1EED l\u1EA1i sau nh\xE9"
+  - Key: iap.none
+    Value: "M\xF3n n\xE0y ch\u01B0a c\xF3 tr\xEAn c\u1EEDa h\xE0ng"
+  - Key: iap.invalid
+    Value: "Bi\xEAn nh\u1EADn kh\xF4ng h\u1EE3p l\u1EC7"
+  - Key: iap.offline
+    Value: "Ch\u01B0a k\u1EBFt n\u1ED1i \u0111\u01B0\u1EE3c c\u1EEDa h\xE0ng, ki\u1EC3m
+      tra m\u1EA1ng nh\xE9"
+  - Key: iap.wait
+    Value: "\u0110ang ch\u1EDD thanh to\xE1n, xong s\u1EBD t\u1EF1 nh\u1EADn \u0111\u1ED3"
+  - Key: iap.restored
+    Value: "\u0110\xE3 kh\xF4i ph\u1EE5c {0} m\xF3n"
+  - Key: season.title
+    Value: "S\u1ED4 M\xD9A"
+  - Key: season.points
+    Value: '{0}/{1} sao'
+  - Key: season.days
+    Value: "C\xF2n {0} ng\xE0y"
+  - Key: season.tier
+    Value: "S\u1ED5 m\xF9a c\xF3 qu\xE0 m\u1EDBi!"
+  - Key: season.needpass
+    Value: "H\xE0ng d\u01B0\u1EDBi d\xE0nh cho ng\u01B0\u1EDDi c\xF3 S\u1ED5 m\xF9a"
+  - Key: season.free
+    Value: "Qu\xE0 th\u01B0\u1EDDng"
+  - Key: season.paid
+    Value: "Qu\xE0 S\u1ED5 m\xF9a"
+  - Key: season.how
+    Value: "M\u1ED7i ng\xF4i sao c\u1EE7a vi\u1EC7c v\xE0 tr\xF2 ch\u01A1i l\xE0
+      m\u1ED9t \u0111i\u1EC3m."
+  - Key: season.buy
+    Value: "Mua S\u1ED5 m\xF9a"
+  - Key: gift.money
+    Value: '{0} xu'
+  - Key: gift.slipper
+    Value: "{0} d\xE9p"
+  - Key: gift.banana
+    Value: "{0} chu\u1ED1i"
+  - Key: gift.bait
+    Value: "{0} g\xF3i m\u1ED3i"
+  - Key: gift.bone
+    Value: "{0} kh\xFAc x\u01B0\u01A1ng"
+  - Key: gift.drum
+    Value: "{0} tr\u1ED1ng b\u1ECFi"
+  - Key: gift.item
+    Value: "Qu\xE0 ri\xEAng"
+  - Key: friend.gift
+    Value: "Ch\xE1u gi\xFAp nhi\u1EC1u qu\xE1, c\u1EA7m l\u1EA5y m\xF3n qu\xE0 n\xE0y
+      nha!"
+  - Key: talk.hello
+    Value: "Ch\xE0o T\xED! \u0110i \u0111\xE2u \u0111\xF3 ch\xE1u?"
+  - Key: news.kem
+    Value: "N\xE3y ch\xE1u \u0111u\u1ED5i theo xe kem h\u1EA3? Ch\u1EA1y nhanh gh\xEA!"
+  - Key: news.ga
+    Value: "G\xE0 nh\xE0 ai x\u1ED5ng chu\u1ED3ng m\xE0 k\xEAu quang qu\xE1c v\u1EADy?"
+  - Key: news.mua
+    Value: "M\u01B0a ho\xE0i, \xE1o ph\u01A1i ba h\xF4m ch\u01B0a kh\xF4."
+  - Key: news.dieu
+    Value: "H\u1ED3i n\xE3y c\xF3 con di\u1EC1u bay ngang m\xE1i nh\xE0 b\xE1c \u0111\xF3."
+  - Key: news.tau
+    Value: "Nghe ti\u1EBFng c\xF2i t\xE0u l\xE0 l\u1EA1i nh\u1EDB ng\u01B0\u1EDDi
+      \u0111i xa."
+  - Key: news.game
+    Value: "B\u1ECDn tr\u1EBB k\u1EC3 ch\xE1u ch\u01A1i gi\u1ECFi l\u1EAFm h\u1EA3?"
+  - Key: news.chapter
+    Value: "Nghe n\xF3i b\u1ED1 ch\xE1u m\u1EDBi g\u1EEDi th\u01B0 v\u1EC1 h\u1EA3?"
+  - Key: news.dog
+    Value: "B\u1EA7y ch\xF3 nh\xE0 \xF4ng B\u1EA3y m\u1EBFn ch\xE1u gh\xEA ta!"
+  - Key: news.job
+    Value: "C\u1EA3 l\xE0ng \u0111ang khen th\u1EB1ng T\xED ch\u1ECBu kh\xF3 \u0111\xF3!"
+  - Key: news.tet
+    Value: "T\u1EBFt t\u1EDBi n\u01A1i r\u1ED3i, nh\xE0 ch\xE1u g\xF3i b\xE1nh ch\u01B0ng
+      ch\u01B0a?"
+  - Key: news.trungthu
+    Value: "R\u1EB1m n\xE0y nh\u1EDB ra g\u1ED1c \u0111a ph\xE1 c\u1ED7 nha!"
+  - Key: news.dogs
+    Value: "Nghe n\xF3i h\xF4m qua ch\xE1u b\u1ECB ch\xF3 \xF4ng B\u1EA3y r\u01B0\u1EE3t
+      h\u1EA3?"
+  - Key: news.peace
+    Value: "T\u1EEB h\xF4m \xF4ng B\u1EA3y m\u1EDF c\u1ED5ng, l\xE0ng m\xECnh vui
+      h\u1EB3n l\xEAn."
+  - Key: news.sang1
+    Value: "S\xE1ng nay ch\u1EE3 r\u1EBB l\u1EAFm, \u0111i mua g\xEC th\xEC \u0111i
+      s\u1EDBm."
+  - Key: news.sang2
+    Value: "G\xE0 g\xE1y c\xE1i l\xE0 b\xE1c d\u1EADy r\u1ED3i."
+  - Key: news.sang3
+    Value: "\u0110i h\u1ECDc ch\u01B0a T\xED? Tr\u1EC5 gi\u1EDD b\xE2y gi\u1EDD!"
+  - Key: news.trua1
+    Value: "Tr\u01B0a n\u1EAFng v\u1EA7y, ch\xF3 c\u0169ng n\u1EB1m lim dim."
+  - Key: news.trua2
+    Value: "Tr\u01B0a r\u1ED3i sao kh\xF4ng ng\u1EE7, coi ch\u1EEBng m\u1EB9 la."
+  - Key: news.trua3
+    Value: "Ve k\xEAu \u0111i\u1EBFc c\u1EA3 tai!"
+  - Key: news.chieu1
+    Value: "Chi\u1EC1u r\u1ED3i, b\u1ECDn tr\u1EBB \u0111ang ch\u01A1i ngo\xE0i s\xE2n
+      \u0111\xECnh \u0111\xF3."
+  - Key: news.chieu2
+    Value: "Gi\xF3 n\xE0y th\u1EA3 di\u1EC1u l\xE0 nh\u1EA5t."
+  - Key: news.chieu3
+    Value: "Chi\u1EC1u nay ch\u01A1i tr\xF2 g\xEC c\u0169ng \u0111\u01B0\u1EE3c th\u01B0\u1EDFng
+      g\u1EA5p \u0111\xF4i \u0111\xF3."
+  - Key: news.toi1
+    Value: "T\u1ED1i nay c\u1EA3 x\xF3m xem k\xE9 tivi \u1EDF qu\xE1n n\u01B0\u1EDBc."
+  - Key: news.toi2
+    Value: "\u0110om \u0111\xF3m nhi\u1EC1u gh\xEA, \u0111\u1EB9p qu\xE1!"
+  - Key: news.toi3
+    Value: "T\u1ED1i ra b\u1EBFn c\xE2u, c\xF3 khi g\u1EB7p \u0111\u01B0\u1EE3c con
+      l\u01B0\u01A1n."
+  - Key: talk.tam.1
+    Value: "B\xE0 qu\xE9t ho\xE0i m\xE0 l\xE1 \u0111a r\u1EE5ng ho\xE0i."
+  - Key: talk.tam.2
+    Value: "H\u1ED3i nh\u1ECF m\u1EB9 ch\xE1u c\u0169ng ngh\u1ECBch y nh\u01B0 ch\xE1u."
+  - Key: talk.nam.1
+    Value: "Bi\u1EBFt ch\u01A1i \xF4 \u0103n quan kh\xF4ng? Ng\u1ED3i xu\u1ED1ng
+      \u0111\xE2y m\u1ED9t v\xE1n!"
+  - Key: talk.nam.2
+    Value: "\u0110i n\u01B0\u1EDBc n\xE0o c\u0169ng ph\u1EA3i ngh\u0129 t\u1EDBi
+      ba n\u01B0\u1EDBc sau."
+  - Key: talk.tu.1
+    Value: "Phao nh\u1EA5p nh\xE1y l\xE0 c\xE1 m\u1EDBi r\u1EC9a th\xF4i, ch\xECm
+      h\u1EB3n m\u1EDBi gi\u1EADt."
+  - Key: talk.tu.2
+    Value: "C\xE1 to gi\xE3y th\xEC nh\u1EA3 d\xE2y, n\xF3 m\u1EC7t th\xEC k\xE9o."
+  - Key: talk.ga.1
+    Value: "Chuy\u1EBFn n\u0103m gi\u1EDD h\xF4m n\xE0o c\u0169ng \u0111\xF4ng."
+  - Key: talk.ga.2
+    Value: "Th\u1EA5y thanh ch\u1EAFn h\u1EA1 xu\u1ED1ng l\xE0 ph\u1EA3i \u0111\u1EE9ng
+      l\u1EA1i nha ch\xE1u."
+  - Key: talk.yta.1
+    Value: "Ch\xF3 nh\xE0 \xF4ng B\u1EA3y ti\xEAm ph\xF2ng \u0111\u1EE7 r\u1ED3i,
+      ch\xE1u y\xEAn t\xE2m."
+  - Key: talk.yta.2
+    Value: "Ch\u1EA1y nh\u1EA3y th\xEC nh\u1EDB u\u1ED1ng n\u01B0\u1EDBc nhi\u1EC1u
+      v\xE0o nh\xE9."
+  - Key: talk.co_giao.1
+    Value: "B\xE0i t\u1EADp v\u1EC1 nh\xE0 l\xE0m ch\u01B0a em?"
+  - Key: talk.co_giao.2
+    Value: "\u0110\u1ECDc s\xE1ch m\u1ED7i ng\xE0y m\u1ED9t trang th\xF4i c\u0169ng
+      \u0111\u01B0\u1EE3c."
+  - Key: talk.teo.1
+    Value: "Chi\u1EC1u ra b\xE3i \u0111\xE1 b\xF3ng kh\xF4ng? T\u1EDB b\u1EAFt g\xF4n
+      cho!"
+  - Key: talk.teo.2
+    Value: "L\u1EA7n n\xE0y t\u1EDB kh\xF4ng \u0111\u1EC3 thua \u0111\xE2u!"
+  - Key: talk.na.1
+    Value: "Di\u1EC1u c\u1EE7a em bay cao nh\u1EA5t l\xE0ng lu\xF4n!"
+  - Key: talk.na.2
+    Value: "Anh T\xED \u01A1i, mai d\u1EAFt em \u0111i h\u1ECDc nha!"
+  - Key: talk.bom.1
+    Value: "Tr\xE2u nh\xE0 t\u1EDB ch\u1EC9 nghe ti\u1EBFng s\xE1o th\xF4i."
+  - Key: talk.bom.2
+    Value: "T\u1ED1i t\u1ED1i ra \u0111\xE2y b\u1EAFt d\u1EBF vui l\u1EAFm!"
+  - Key: talk.bay.1
+    Value: "C\u1ED5ng nh\xE0 \xF4ng kh\xF4ng kho\xE1 \u0111\xE2u, ch\xE1u c\u1EE9
+      v\xE0o ch\u01A1i."
+  - Key: talk.bay.2
+    Value: "B\u1EA3y \u0111\u1EE9a n\xF3 nh\u1EAFc ch\xE1u su\u1ED1t \u0111\xF3!"
+  - Key: talk.bo.1
+    Value: "V\u1EC1 nh\xE0 r\u1ED3i, nghe ti\u1EBFng ch\xF3 s\u1EE7a c\u0169ng th\u1EA5y
+      vui."
+  - Key: talk.bo.2
+    Value: "L\u1EDBn qu\xE1 r\u1ED3i! Mai hai b\u1ED1 con \u0111i c\xE2u nh\xE9."
+  - Key: talk.ba_nuoc.1
+    Value: "U\u1ED1ng mi\u1EBFng n\u01B0\u1EDBc ch\xE8 cho m\xE1t \u0111\xE3 ch\xE1u."
+  - Key: talk.ba_nuoc.2
+    Value: "T\u1ED1i nh\u1EDB ra \u0111\xE2y xem k\xE9 tivi nha."
+  - Key: talk.kem.1
+    Value: "Kem \u0111\xE2y! D\xE9p \u0111\u1EE9t c\u0169ng \u0111\u1ED5i \u0111\u01B0\u1EE3c
+      kem!"
+  - Key: talk.kem.2
+    Value: "Nghe ti\u1EBFng chu\xF4ng leng keng th\xEC ch\u1EA1y theo nha!"
+  - Key: talk.quet.1
+    Value: "\u0110i nh\u1EB9 th\xF4i, b\xE0 m\u1EDBi qu\xE9t xong \u0111\xF3."
+  - Key: talk.quet.2
+    Value: "L\xE1 kh\xF4 gom l\u1EA1i n\u01B0\u1EDBng khoai l\xE0 ngon nh\u1EA5t."
+  - Key: talk.nhay.1
+    Value: "M\u1ED9t, hai, ba... nh\u1EA3y v\xF4 \u0111i!"
+  - Key: talk.nhay.2
+    Value: "T\u1EDB nh\u1EA3y \u0111\u01B0\u1EE3c n\u0103m ch\u1EE5c c\xE1i li\u1EC1n
+      \u0111\xF3!"
+  - Key: talk.cho.1
+    Value: "Rau m\u1EDBi h\xE1i, c\xF2n \u0111\u1ECDng s\u01B0\u01A1ng n\xE8 ch\xE1u."
+  - Key: talk.cho.2
+    Value: "B\xE1n h\u1EBFt g\xE1nh n\xE0y l\xE0 v\u1EC1 n\u1EA5u c\u01A1m."
+  - Key: talk.bong.1
+    Value: "Chuy\u1EC1n \u0111\xE2y! Chuy\u1EC1n \u0111\xE2y!"
+  - Key: talk.bong.2
+    Value: "\u0110\xE1 m\u1EA1nh l\xE0 bay v\xF4 s\xE2n \xF4ng B\u1EA3y n\u1EEFa
+      \u0111\xF3!"
+  - Key: talk.thoc.1
+    Value: "Th\xF3c ph\u01A1i ba n\u1EAFng l\xE0 gi\xF2n."
+  - Key: talk.thoc.2
+    Value: "Th\u1EA5y m\xE2y \u0111en l\xE0 ph\u1EA3i ch\u1EA1y ra gom li\u1EC1n."
+  - Key: talk.cau.1
+    Value: "Su\u1EF5t... c\xE1 \u0111ang t\u1EDBi."
+  - Key: talk.cau.2
+    Value: "C\xE2u c\xE1 l\xE0 ph\u1EA3i l\xEC, ch\xE1u \u1EA1."
+  - Key: talk.cuoc.1
+    Value: "\u0110\u1EA5t n\xE0y tr\u1ED3ng c\u1EA3i l\xE0 nh\u1EA5t."
+  - Key: talk.cuoc.2
+    Value: "Nh\u1ED5 c\u1ECF c\u1EA3 bu\u1ED5i, l\u01B0ng mu\u1ED1n g\xE3y lu\xF4n."
+  - Key: talk.hoc.1
+    Value: "T\u1EE5i em h\xE1t hay kh\xF4ng anh T\xED?"
+  - Key: talk.hoc.2
+    Value: "C\xF4 gi\xE1o s\u1EAFp ra k\xECa, \u0111\u1EE9ng ngay ng\u1EAFn!"
+  - Key: talk.khach.1
+    Value: "Ch\u1EDD t\xE0u l\xE2u m\xE0 gi\xF3 m\xE1t n\xEAn c\u0169ng \u0111\u1EE1."
+  - Key: talk.khach.2
+    Value: "T\xF4i \u0111i th\u0103m con g\xE1i, mang cho n\xF3 \xEDt tr\u1EE9ng."
+  - Key: talk.gach.1
+    Value: "G\u1EA1ch m\u1EDBi ra l\xF2, n\xF3ng l\u1EAFm, \u0111\u1EEBng ch\u1EA1m
+      v\xE0o!"
+  - Key: talk.gach.2
+    Value: "G\xE1nh ch\u1EE5c vi\xEAn n\xE0y l\xE0 \u0111\u1EE7 x\xE2y c\xE1i b\u1EBFp."
+  - Key: talk.xe.1
+    Value: "N\xE9 ra n\xE9 ra, xe c\u1ED3ng k\u1EC1nh l\u1EAFm ch\xE1u!"
+  - Key: talk.xe.2
+    Value: "Ch\u1EDF chuy\u1EBFn n\xE0y xong l\xE0 \u0111i u\u1ED1ng tr\xE0 \u0111\xE1."
+  - Key: secret.1
+    Value: "H\u1ED3i tr\u1EBB \xF4ng B\u1EA3y g\xE1c ghi ngo\xE0i ga. T\u1ED1i n\xE0o
+      \xF4ng c\u0169ng \u0111\u1EC3 d\xE0nh n\u1EEDa ph\u1EA7n c\u01A1m cho m\u1EA5y
+      con ch\xF3 hoang."
+  - Key: secret.2
+    Value: "Con \u0111\u1EA7u \u0111\xE0n l\xE0 con t\u1EDBi tr\u01B0\u1EDBc nh\u1EA5t.
+      N\xF3 ng\u1ED3i \u0111\u1EE3i ch\u1EE7 \u1EDF s\xE2n ga ba th\xE1ng tr\u1EDDi,
+      m\u01B0a c\u0169ng kh\xF4ng ch\u1ECBu \u0111i."
+  - Key: secret.3
+    Value: "C\xF3 \u0111\xEAm con m\xEA ng\u1EE7 s\u1EE7a ran c\u1EA3 x\xF3m, nh\u1EDD
+      v\u1EADy m\u1EDBi k\xE9o k\u1ECBp ng\u01B0\u1EDDi k\u1EB9t tr\xEAn \u0111\u01B0\u1EDDng
+      ray ra."
+  - Key: secret.4
+    Value: "Ba con nh\u1ECF th\xEC n\u1EB1m trong c\xE1i th\xF9ng gi\u1EA5y b\u1ECF
+      l\u1EA1i tr\xEAn toa cu\u1ED1i. \xD4ng B\u1EA3y \xF4m v\xE0o l\xF2ng s\u01B0\u1EDFi
+      su\u1ED1t \u0111\xEAm."
+  - Key: secret.5
+    Value: "C\xE1i tai nghe l\xE0 c\u1EE7a c\u1EADu \xDAt nh\xE0 \xF4ng B\u1EA3y
+      \u0111\u1EC3 l\u1EA1i tr\u01B0\u1EDBc khi \u0111i xa. Con kh\xF4n nh\u1EA5t
+      \u0111\xF2i \u0111eo cho b\u1EB1ng \u0111\u01B0\u1EE3c."
+  - Key: secret.6
+    Value: "\xD4ng B\u1EA3y n\xF3i: b\u1EA3y con ch\xF3 l\xE0 b\u1EA3y ng\xE0y trong
+      tu\u1EA7n, ng\xE0y n\xE0o v\u1EC1 c\u0169ng c\xF3 \u0111\u1EE9a ra c\u1ED5ng
+      \u0111\xF3n."
+  - Key: gen.herd.title
+    Value: "L\xF9a v\u1ECBt v\u1EC1 chu\u1ED3ng"
+  - Key: gen.herd.note
+    Value: "\u0110\xE0n v\u1ECBt \u0111i ch\u01A1i qu\xEAn \u0111\u01B0\u1EDDng v\u1EC1"
+  - Key: gen.herd.say
+    Value: "{0} con v\u1ECBt \u0111i ch\u01A1i ch\u01B0a ch\u1ECBu v\u1EC1! Ch\xE1u
+      l\xF9a gi\xFAp v\u1EC1 chu\u1ED3ng c\u1EA1nh ao sen nha."
+  - Key: gen.herd.do
+    Value: "L\xF9a v\u1ECBt v\u1EC1 chu\u1ED3ng c\u1EA1nh ao sen"
+  - Key: gen.fruit.title
+    Value: "H\xE1i xo\xE0i gi\xFAp"
+  - Key: gen.fruit.note
+    Value: "N\xE9m d\xE9p cho xo\xE0i ch\xEDn r\u1EE5ng xu\u1ED1ng"
+  - Key: gen.fruit.name
+    Value: "xo\xE0i"
+  - Key: gen.fruit.say
+    Value: "Xo\xE0i ch\xEDn c\xE2y m\xE0 cao qu\xE1, v\u1EDBi kh\xF4ng t\u1EDBi.
+      Ch\xE1u n\xE9m d\xE9p gi\u1ECFi, l\u1EA5y gi\xFAp {0} qu\u1EA3 nha!"
+  - Key: gen.fruit.do
+    Value: "N\xE9m d\xE9p cho xo\xE0i r\u1EE5ng"
+  - Key: gen.game.title
+    Value: "Th\xE1ch \u0111\u1EA5u"
+  - Key: gen.game.note
+    Value: "C\xF3 ng\u01B0\u1EDDi th\xE1ch T\xED m\u1ED9t v\xE1n"
+  - Key: gen.game.say
+    Value: "Nghe n\xF3i ch\xE1u ch\u01A1i {0} gi\u1ECFi l\u1EAFm? \u0110\u01B0\u1EE3c
+      hai sao th\xEC ta m\u1EDBi tin!"
+  - Key: gen.game.do
+    Value: "\u0110\u01B0\u1EE3c hai sao: {0}"
+  - Key: gen.game.win
+    Value: "Ch\u1ECBu thua! \u0110\xFAng l\xE0 danh b\u1EA5t h\u01B0 truy\u1EC1n."
+  - Key: shop.empty
+    Value: "\u0110\u1ED3 T\u1EBFt v\xE0 Trung thu ch\u1EC9 b\xE1n khi t\u1EDBi m\xF9a,
+      ch\xE1u quay l\u1EA1i sau nha!"
+  - Key: hurt.lose
+    Value: "R\u01A1i m\u1EA5t {0} xu."
+  - Key: quest.fail.ngong
+    Value: "B\u1ECB ng\u1ED7ng m\u1ED5 r\u1ED3i! Th\u1EED l\u1EA1i \u0111o\u1EA1n
+      n\xE0y nh\xE9."
+  - Key: quest.fail.ga_choi
+    Value: "B\u1ECB g\xE0 ch\u1ECDi \u0111\xE1 r\u1ED3i! Th\u1EED l\u1EA1i \u0111o\u1EA1n
+      n\xE0y nh\xE9."
+  - Key: quest.fail.trau
+    Value: "B\u1ECB tr\xE2u h\xFAc ng\xE3 r\u1ED3i! Th\u1EED l\u1EA1i \u0111o\u1EA1n
+      n\xE0y nh\xE9."
+  - Key: quest.fail.ong
+    Value: "B\u1ECB ong \u0111\u1ED1t r\u1ED3i! Th\u1EED l\u1EA1i \u0111o\u1EA1n
+      n\xE0y nh\xE9."
+  - Key: done.extra
+    Value: +{0} {1}
+  - Key: offer.table
+    Value: "Kh\xE1ch \u0111\xF4ng qu\xE1, h\u1EBFt ch\u1ED7 ng\u1ED3i! S\u1EAFm th\xEAm
+      b\xE0n cho qu\xE1n nh\xE9."
+  - Key: offer.shop
+    Value: "B\xE1c b\xE1n \u0111\u1ED3 ch\u01A1i \u1EDF g\u1ED1c \u0111a c\xF3 nhi\u1EC1u
+      m\xF3n hay l\u1EAFm!"
+  - Key: mem_tet_visit
+    Value: "Phong bao l\xEC x\xEC"
+  - Key: mem_tet_visit.text
+    Value: "M\u1EB9 b\u1EA3o \u0111\u1EC3 m\u1EB9 gi\u1EEF cho. T\u1EDBi gi\u1EDD
+      m\u1EB9 v\u1EABn gi\u1EEF."
+  - Key: mem_tet_visit.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin m\xF9ng 1 t\u1EDBi m\xF9ng
+      3"
+  - Key: mem_moon_parade
+    Value: "\u0110\xE8n \xF4ng sao"
+  - Key: mem_moon_parade.text
+    Value: "Gi\u1EA5y b\xF3ng k\xEDnh \u0111\u1ECF, m\u1ED9t ng\u1ECDn n\u1EBFn,
+      c\u1EA3 con \u0111\u01B0\u1EDDng s\xE1ng l\xEAn."
+  - Key: mem_moon_parade.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin d\u1ECBp Trung thu"
+  - Key: mem_summer_lotus
+    Value: "B\xF4ng sen s\u1EDBm mai"
+  - Key: mem_summer_lotus.text
+    Value: "C\u1EA7m v\u1EC1 t\u1EDBi nh\xE0, tay v\u1EABn c\xF2n th\u01A1m."
+  - Key: mem_summer_lotus.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin m\xF9a h\xE8"
+  - Key: mem_rain_boat
+    Value: "Thuy\u1EC1n gi\u1EA5y"
+  - Key: mem_rain_boat.text
+    Value: "X\xE9 m\u1ED9t t\u1EDD v\u1EDF c\u0169 l\xE0 c\xF3 c\u1EA3 m\u1ED9t h\u1EA1m
+      \u0111\u1ED9i."
+  - Key: mem_rain_boat.hint
+    Value: "C\xF3 vi\u1EC7c n\xE0y tr\xEAn b\u1EA3ng tin m\xF9a m\u01B0a"
+  - Key: q.tet_visit.title
+    Value: "Ch\xFAc T\u1EBFt t\u1EEBng nh\xE0"
+  - Key: q.tet_visit.note
+    Value: "\u0110i ch\xFAc T\u1EBFt b\xE0 con, nh\u1EDB khoanh tay"
+  - Key: q.tet_visit.1
+    Value: "T\u1EBFt r\u1ED3i, con \u0111i ch\xFAc T\u1EBFt b\xE0 con nh\xE9. Nh\u1EDB
+      khoanh tay, n\xF3i cho r\xF5 r\xE0ng!"
+  - Key: q.tet_visit.2
+    Value: "D\u1EA1! Con thu\u1ED9c h\u1EBFt c\xE2u ch\xFAc r\u1ED3i."
+  - Key: q.tet_visit.3
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.tet_visit.4
+    Value: "Ch\xE1u ch\xFAc \xF4ng s\u1ED1ng l\xE2u tr\u0103m tu\u1ED5i \u1EA1!"
+  - Key: q.tet_visit.5
+    Value: "Ha ha, ngoan qu\xE1! L\xEC x\xEC cho ch\xE1u ch\xF3ng l\u1EDBn n\xE8."
+  - Key: q.tet_visit.6
+    Value: "Ch\xFAc T\u1EBFt \xF4ng N\u0103m"
+  - Key: q.tet_visit.7
+    Value: "Ch\xE1u ch\xFAc c\xF4 n\u0103m m\u1EDBi kho\u1EBB m\u1EA1nh, kh\xF4ng
+      ph\u1EA3i ti\xEAm cho ai h\u1EBFt!"
+  - Key: q.tet_visit.8
+    Value: "Th\u1EBF th\xEC n\u0103m nay ch\xE1u \u0111\u1EEBng \u0111\u1EC3 ch\xF3
+      c\u1EAFn n\u1EEFa nh\xE9! L\xEC x\xEC \u0111\xE2y."
+  - Key: q.tet_visit.9
+    Value: "Ch\xFAc T\u1EBFt c\xF4 y t\xE1"
+  - Key: q.tet_visit.10
+    Value: "Ch\xE1u ch\xFAc b\xE0 \u0103n ngon, ng\u1EE7 ngon, l\u01B0ng h\u1EBFt
+      \u0111au \u1EA1!"
+  - Key: q.tet_visit.11
+    Value: "Kh\xE9o mi\u1EC7ng gh\xEA! C\u1EA7m l\u1EA5y, th\xEAm mi\u1EBFng m\u1EE9t
+      d\u1EEBa n\u1EEFa n\xE8."
+  - Key: q.tet_visit.12
+    Value: "Ch\xFAc T\u1EBFt b\xE0 T\xE1m"
+  - Key: q.tet_visit.13
+    Value: "Em ch\xFAc c\xF4 n\u0103m m\u1EDBi vui v\u1EBB, l\u1EDBp m\xECnh ai c\u0169ng
+      \u0111i\u1EC3m m\u01B0\u1EDDi \u1EA1!"
+  - Key: q.tet_visit.14
+    Value: "C\u1EA3 em n\u1EEFa \u0111\u1EA5y nh\xE9! \u0110\xE2y, l\xEC x\xEC k\xE8m
+      m\u1ED9t quy\u1EC3n v\u1EDF."
+  - Key: q.tet_visit.15
+    Value: "Ch\xFAc T\u1EBFt c\xF4 gi\xE1o"
+  - Key: q.tet_visit.16
+    Value: "\u0110\u01B0\u1EE3c nhi\u1EC1u phong bao th\u1EBF? \u0110\u01B0a \u0111\xE2y
+      m\u1EB9 gi\u1EEF cho, l\u1EDBn m\u1EB9 tr\u1EA3."
+  - Key: q.tet_visit.17
+    Value: "N\u0103m n\xE0o m\u1EB9 c\u0169ng n\xF3i v\u1EADy h\u1EBFt \xE1!"
+  - Key: q.tet_visit.18
+    Value: "V\u1EC1 khoe v\u1EDBi m\u1EB9"
+  - Key: q.tet_cake.title
+    Value: "N\u1ED3i b\xE1nh ch\u01B0ng"
+  - Key: q.tet_cake.note
+    Value: "V\xE1c n\u1EBFp cho b\xE0 T\xE1m r\u1ED3i th\u1EE9c canh l\u1EEDa"
+  - Key: q.tet_cake.1
+    Value: "T\u1ED1i nay b\xE0 n\u1EA5u n\u1ED3i b\xE1nh ch\u01B0ng cho c\u1EA3 x\xF3m!
+      N\u1EBFp b\xE0 g\u1EEDi b\xEAn \xF4ng N\u0103m, ch\xE1u v\xE1c v\u1EC1 gi\xFAp
+      b\xE0 nh\xE9."
+  - Key: q.tet_cake.2
+    Value: "T\u1EDBi g\u1EB7p b\xE0 T\xE1m \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.tet_cake.3
+    Value: "N\u1EBFp th\u01A1m m\u1EDBi g\u1EB7t \u0111\xF3. N\u1EB7ng nha, \xF4m
+      cho ch\u1EAFc!"
+  - Key: q.tet_cake.4
+    Value: "Ra g\u1ED1c \u0111a l\u1EA5y bao n\u1EBFp"
+  - Key: q.tet_cake.5
+    Value: "Gi\u1ECFi qu\xE1! B\xE1nh g\xF3i xong h\u1EBFt r\u1ED3i, gi\u1EDD nh\xF3m
+      l\u1EEDa th\xF4i."
+  - Key: q.tet_cake.6
+    Value: "V\xE1c bao n\u1EBFp v\u1EC1 cho b\xE0 T\xE1m"
+  - Key: q.tet_cake.7
+    Value: "Ng\xE0y x\u01B0a b\u1ED1 ch\xE1u c\u0169ng ng\u1ED3i \u0111\xE2y canh
+      l\u1EEDa, ng\u1EE7 g\u1EADt ch\xE1y c\u1EA3 \u1ED1ng qu\u1EA7n."
+  - Key: q.tet_cake.8
+    Value: "Th\u1EADt h\u1EA3 b\xE0? Ch\xE1u ph\u1EA3i k\u1EC3 cho m\u1EB9 nghe m\u1EDBi
+      \u0111\u01B0\u1EE3c!"
+  - Key: q.tet_cake.9
+    Value: "Ng\u1ED3i canh n\u1ED3i b\xE1nh v\u1EDBi b\xE0 T\xE1m"
+  - Key: q.tet_cake.10
+    Value: "B\xE1nh c\xF2n n\xF3ng h\u1ED5i! \u0110\u1EC3 d\xE0nh m\u1ED9t c\xE1i
+      c\xFAng \xF4ng b\xE0 \u0111\xE3, r\u1ED3i m\xECnh \u0103n."
+  - Key: q.tet_cake.11
+    Value: "\u0110em b\xE1nh n\xF3ng v\u1EC1 cho m\u1EB9, coi ch\u1EEBng ch\xF3"
+  - Key: q.moon_parade.title
+    Value: "R\u01B0\u1EDBc \u0111\xE8n \xF4ng sao"
+  - Key: q.moon_parade.note
+    Value: "D\u1EABn c\u1EA3 b\u1ECDn r\u01B0\u1EDBc \u0111\xE8n quanh l\xE0ng"
+  - Key: q.moon_parade.1
+    Value: "Anh T\xED \u01A1i, r\u1EB1m r\u1ED3i! Ai c\u0169ng c\xF3 \u0111\xE8n
+      \xF4ng sao h\u1EBFt, anh d\u1EABn t\u1EE5i em \u0111i r\u01B0\u1EDBc \u0111\xE8n
+      \u0111i!"
+  - Key: q.moon_parade.2
+    Value: "\u0110i s\xE1t v\xE0o nha, \u0111\u1EEBng \u0111\u1EC3 gi\xF3 th\u1ED5i
+      t\u1EAFt n\u1EBFn!"
+  - Key: q.moon_parade.3
+    Value: "T\u1EDBi g\u1EB7p b\xE9 Na"
+  - Key: q.moon_parade.4
+    Value: "\u0110\xE8n c\u1EE7a t\u1EDB s\xE1ng nh\u1EA5t x\xF3m!"
+  - Key: q.moon_parade.5
+    Value: "C\u1EE7a em m\u1EDBi s\xE1ng nh\u1EA5t! Mai m\xECnh \u0111i n\u1EEFa
+      nha anh T\xED."
+  - Key: q.moon_parade.6
+    Value: "D\u1EABn c\u1EA3 b\u1ECDn \u0111i r\u01B0\u1EDBc \u0111\xE8n"
+  - Key: q.moon_feast.title
+    Value: "Ph\xE1 c\u1ED7 d\u01B0\u1EDBi tr\u0103ng"
+  - Key: q.moon_feast.note
+    Value: "\u0110em b\xE1nh v\u1EC1 g\u1ED1c \u0111a, b\xE0y \u0111\xE8n r\u1ED3i
+      ph\xE1 c\u1ED7"
+  - Key: q.moon_feast.1
+    Value: "\u0110\xEAm nay c\u1EA3 x\xF3m ph\xE1 c\u1ED7 d\u01B0\u1EDBi g\u1ED1c
+      \u0111a. M\u1EB9 ch\xE1u l\xE0m b\xE1nh xong r\u1ED3i, ch\xE1u ch\u1EA1y v\u1EC1
+      l\u1EA5y gi\xFAp \xF4ng!"
+  - Key: q.moon_feast.2
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.moon_feast.3
+    Value: "B\xE1nh m\u1EDBi ra l\xF2 \u0111\xF3! \u0110i c\u1EA9n th\u1EADn, m\u1EA5y
+      con ch\xF3 th\xEDnh m\u0169i l\u1EAFm."
+  - Key: q.moon_feast.4
+    Value: "V\u1EC1 qu\xE1n l\u1EA5y b\xE1nh trung thu"
+  - Key: q.moon_feast.5
+    Value: "Th\u01A1m n\u1EE9c m\u0169i! Gi\u1EDD ch\xE1u b\xE0y \u0111\xE8n quanh
+      g\u1ED1c \u0111a cho s\xE1ng nh\xE9."
+  - Key: q.moon_feast.6
+    Value: "\u0110em b\xE1nh v\u1EC1 g\u1ED1c \u0111a, \u0111\u1EEBng \u0111\u1EC3
+      ch\xF3 \u0103n v\u1EE5ng"
+  - Key: q.moon_feast.7
+    Value: "B\xE0y n\u0103m chi\u1EBFc \u0111\xE8n quanh g\u1ED1c \u0111a"
+  - Key: q.moon_feast.8
+    Value: "Tr\u0103ng to nh\u01B0 c\xE1i m\xE2m k\xECa!"
+  - Key: q.moon_feast.9
+    Value: "\u0102n \u0111i m\u1EA5y \u0111\u1EE9a, nh\u1EDB \u0111\u1EC3 ph\u1EA7n
+      ch\xFA Cu\u1ED9i m\u1ED9t mi\u1EBFng nh\xE9."
+  - Key: q.moon_feast.10
+    Value: "Ng\u1ED3i v\xE0o m\xE2m c\u1ED7 v\u1EDBi c\u1EA3 b\u1ECDn"
+  - Key: q.summer_lotus.title
+    Value: "H\xE1i sen"
+  - Key: q.summer_lotus.note
+    Value: "H\xE1i sen v\u1EC1 cho \xF4ng N\u0103m \u01B0\u1EDBp tr\xE0"
+  - Key: q.summer_lotus.1
+    Value: "Sen ngo\xE0i b\u1EBFn c\xE2u n\u1EDF r\u1ED9 r\u1ED3i. Ch\xE1u h\xE1i
+      gi\xFAp \xF4ng n\u0103m b\xF4ng v\u1EC1 \u01B0\u1EDBp tr\xE0 nh\xE9!"
+  - Key: q.summer_lotus.2
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.summer_lotus.3
+    Value: "Ra b\u1EBFn c\xE2u h\xE1i n\u0103m b\xF4ng sen"
+  - Key: q.summer_lotus.4
+    Value: "Th\u01A1m c\u1EA3 g\u1ED1c \u0111a! Ng\u1ED3i xu\u1ED1ng \u0111\xE2y,
+      \xF4ng pha cho m\u1ED9t ch\xE9n tr\xE0 sen."
+  - Key: q.summer_lotus.5
+    Value: "\u0110\u1EAFng qu\xE1 \xF4ng \u01A1i... \u1EE6a, m\xE0 \u0111\u1EAFng
+      xong l\u1EA1i th\u1EA5y ng\u1ECDt!"
+  - Key: q.summer_lotus.6
+    Value: "\u0110em sen v\u1EC1 cho \xF4ng N\u0103m"
+  - Key: q.harvest_run.title
+    Value: "V\xE1c th\xF3c ch\u1EA1y m\u01B0a"
+  - Key: q.harvest_run.note
+    Value: "M\xE2y \u0111en k\xE9o t\u1EDBi, v\xE1c th\xF3c v\xE0o hi\xEAn"
+  - Key: q.harvest_run.1
+    Value: "M\xE2y \u0111en k\xE9o t\u1EDBi r\u1ED3i T\xED \u01A1i! Th\xF3c nh\xE0
+      t\u1EDB c\xF2n ph\u01A1i ngo\xE0i s\xE2n x\xF3m nam, v\xE1c v\xE0o hi\xEAn
+      gi\xFAp t\u1EDB v\u1EDBi!"
+  - Key: q.harvest_run.2
+    Value: "T\u1EDBi chu\u1ED3ng tr\xE2u g\u1EB7p B\u1EDDm"
+  - Key: q.harvest_run.3
+    Value: "V\xE1c th\xF3c t\u1EEB s\xE2n v\xE0o hi\xEAn nh\xE0"
+  - Key: q.harvest_run.4
+    Value: "K\u1ECBp r\u1ED3i! \u01AF\u1EDBt m\u1ED9t h\u1EA1t th\xF4i l\xE0 b\u1ED1
+      t\u1EDB la c\u1EA3 tu\u1EA7n."
+  - Key: q.harvest_run.5
+    Value: "B\xE1o cho B\u1EDDm"
+  - Key: q.rain_boat.title
+    Value: "Thuy\u1EC1n gi\u1EA5y"
+  - Key: q.rain_boat.note
+    Value: "Tr\u1EDDi m\u01B0a, th\u1EA3 thuy\u1EC1n gi\u1EA5y xu\u1ED1ng su\u1ED1i"
+  - Key: q.rain_boat.1
+    Value: "M\u01B0a r\u1ED3i anh T\xED \u01A1i! Em g\u1EA5p ba chi\u1EBFc thuy\u1EC1n
+      gi\u1EA5y n\xE8. Em ch\u1EA1y ra c\u1EA7u g\u1ED7 g\u1EA7n ga tr\u01B0\u1EDBc
+      nha!"
+  - Key: q.rain_boat.2
+    Value: "T\u1EDBi g\u1EB7p b\xE9 Na"
+  - Key: q.rain_boat.3
+    Value: "\u0110\u1EE9ng tr\xEAn c\u1EA7u th\u1EA3 ba chi\u1EBFc thuy\u1EC1n"
+  - Key: q.rain_boat.4
+    Value: "Chi\u1EBFc c\u1EE7a em tr\xF4i nhanh nh\u1EA5t k\xECa! N\xF3 s\u1EBD
+      ra t\u1EDBi bi\u1EC3n lu\xF4n \xE1."
+  - Key: q.rain_boat.5
+    Value: "V\u1EC1 th\xF4i, \u01B0\u1EDBt h\u1EBFt r\u1ED3i! M\u1EB9 m\xE0 th\u1EA5y
+      l\xE0 m\u1EAFng cho coi."
+  - Key: say.parade1
+    Value: "\u0110i nhanh k\u1EBBo t\u1EAFt n\u1EBFn!"
+  - Key: say.parade2
+    Value: "C\u1EA3 l\xE0ng s\xE1ng tr\u01B0ng lu\xF4n!"
+  - Key: say.parade3
+    Value: "Ch\u1EDD em v\u1EDBi!"
+  - Key: news.he
+    Value: "Sen ngo\xE0i b\u1EBFn n\u1EDF r\u1ED9, \u0111\u1EE9ng xa \u0111\xE3 th\u1EA5y
+      th\u01A1m."
+  - Key: news.gat
+    Value: "\u0110ang m\xF9a g\u1EB7t, s\xE2n n\xE0o c\u0169ng v\xE0ng th\xF3c."
+  - Key: q.rain_boat.6
+    Value: "\u0110\u1EE9ng xem thuy\u1EC1n tr\xF4i"
+  - Key: fish.busy
+    Value: "\u0110ang \xF4m \u0111\u1ED3, \u0111em tr\u1EA3 xong r\u1ED3i h\xE3y
+      c\xE2u!"
+  - Key: ad.notice
+    Value: "Gi\u1EA3i lao m\u1ED9t ch\xFAt nh\xE9!\nC\xF3 qu\u1EA3ng c\xE1o ng\u1EAFn"
+  - Key: ad.off
+    Value: "Kh\xF4ng mu\u1ED1n qu\u1EA3ng c\xE1o t\u1EF1 hi\u1EC7n n\u1EEFa? {0}"
+  - Key: item.ao_tet
+    Value: "\xC1o T\u1EBFt m\u1EB9 may"
+  - Key: item.ao_tet.note
+    Value: "M\u1EB9 th\u1EE9c c\u1EA3 \u0111\xEAm kh\xE2u t\u1EEBng n\xFAt"
+  - Key: holiday.tet_tay
+    Value: "T\u1EBFt T\xE2y"
+  - Key: holiday.tet_tay.note
+    Value: "T\u1EBFt T\xE2y!\nTreo l\u1ECBch m\u1EDBi, vi\u1EBFt thi\u1EC7p t\u1EB7ng
+      c\xF4 gi\xE1o."
+  - Key: holiday.ong_tao
+    Value: "Ti\u1EC5n \xF4ng T\xE1o"
+  - Key: holiday.ong_tao.note
+    Value: "Ti\u1EC5n \xF4ng T\xE1o v\u1EC1 tr\u1EDDi.\nTh\u1EA3 c\xE1 ch\xE9p cho
+      \xF4ng c\u01B0\u1EE1i n\xE0o!"
+  - Key: holiday.tet_truoc
+    Value: "S\u1EAFm T\u1EBFt"
+  - Key: holiday.tet_truoc.note
+    Value: "S\u1EAFm T\u1EBFt th\xF4i!\nCh\u1EE3 T\u1EBFt, c\xE2y n\xEAu, b\xE1nh
+      ch\u01B0ng, \xE1o m\u1EDBi."
+  - Key: holiday.giao_thua
+    Value: "Giao th\u1EEBa"
+  - Key: holiday.giao_thua.note
+    Value: "\u0110\xEAm nay giao th\u1EEBa!\nRa g\u1ED1c \u0111a xem tivi, \u0111\xF3n
+      ph\xE1o hoa."
+  - Key: holiday.mung
+    Value: "M\xF9ng 1 T\u1EBFt"
+  - Key: holiday.mung.note
+    Value: "Ch\xFAc m\u1EEBng n\u0103m m\u1EDBi!\nCh\xE0o ai ng\u01B0\u1EDDi \u0111\xF3
+      l\xEC x\xEC."
+  - Key: holiday.hoi_lang
+    Value: "H\u1ED9i l\xE0ng"
+  - Key: holiday.hoi_lang.note
+    Value: "H\u1ED9i l\xE0ng m\u1EDF r\u1ED3i!\nM\xFAa l\xE2n, thi t\xE0i \u1EDF
+      s\xE2n \u0111\xECnh."
+  - Key: holiday.ram_gieng
+    Value: "R\u1EB1m th\xE1ng Gi\xEAng"
+  - Key: holiday.ram_gieng.note
+    Value: "R\u1EB1m th\xE1ng Gi\xEAng.\nB\xE0 T\xE1m n\u1EA5u ch\xE8 tr\xF4i n\u01B0\u1EDBc."
+  - Key: holiday.gio_to
+    Value: "Gi\u1ED7 T\u1ED5 H\xF9ng V\u01B0\u01A1ng"
+  - Key: holiday.gio_to.note
+    Value: "Gi\u1ED7 T\u1ED5 H\xF9ng V\u01B0\u01A1ng.\nD\xE2ng b\xE1nh ch\u01B0ng,
+      b\xE1nh gi\u1EA7y l\xEAn \u0111\xECnh."
+  - Key: holiday.thieu_nhi
+    Value: "T\u1EBFt Thi\u1EBFu nhi"
+  - Key: holiday.thieu_nhi.note
+    Value: "Ng\xE0y c\u1EE7a c\xE1c em nh\u1ECF!\nH\xF4m nay c\xF4 gi\xE1o \u0111\xE3i
+      kem."
+  - Key: holiday.doan_ngo
+    Value: "T\u1EBFt \u0110oan Ng\u1ECD"
+  - Key: holiday.doan_ngo.note
+    Value: "T\u1EBFt \u0110oan Ng\u1ECD.\nH\xE1i l\xE1 thu\u1ED1c, \u0103n c\u01A1m
+      r\u01B0\u1EE3u gi\u1EBFt s\xE2u b\u1ECD."
+  - Key: holiday.vu_lan
+    Value: Vu Lan
+  - Key: holiday.vu_lan.note
+    Value: "M\xF9a Vu Lan.\nC\xE0i m\u1ED9t b\xF4ng h\u1ED3ng l\xEAn \xE1o m\u1EB9."
+  - Key: holiday.quoc_khanh
+    Value: "Qu\u1ED1c kh\xE1nh"
+  - Key: holiday.quoc_khanh.note
+    Value: "Qu\u1ED1c kh\xE1nh 2/9.\nTreo c\u1EDD \u0111\u1ECF kh\u1EAFp x\xF3m!"
+  - Key: holiday.ram_trung_thu
+    Value: Trung thu
+  - Key: holiday.ram_trung_thu.note
+    Value: "R\u1EB1m th\xE1ng T\xE1m!\nR\u01B0\u1EDBc \u0111\xE8n r\u1ED3i ph\xE1
+      c\u1ED7 d\u01B0\u1EDBi g\u1ED1c \u0111a."
+  - Key: holiday.nha_giao
+    Value: "Ng\xE0y Nh\xE0 gi\xE1o"
+  - Key: holiday.nha_giao.note
+    Value: "Ng\xE0y Nh\xE0 gi\xE1o Vi\u1EC7t Nam.\nH\xE1i hoa t\u1EB7ng c\xF4 th\xF4i!"
+  - Key: cal.m1
+    Value: "TH\xC1NG 1"
+  - Key: cal.lm1
+    Value: "th\xE1ng Gi\xEAng"
+  - Key: cal.m2
+    Value: "TH\xC1NG 2"
+  - Key: cal.lm2
+    Value: "th\xE1ng Hai"
+  - Key: cal.m3
+    Value: "TH\xC1NG 3"
+  - Key: cal.lm3
+    Value: "th\xE1ng Ba"
+  - Key: cal.m4
+    Value: "TH\xC1NG 4"
+  - Key: cal.lm4
+    Value: "th\xE1ng T\u01B0"
+  - Key: cal.m5
+    Value: "TH\xC1NG 5"
+  - Key: cal.lm5
+    Value: "th\xE1ng N\u0103m"
+  - Key: cal.m6
+    Value: "TH\xC1NG 6"
+  - Key: cal.lm6
+    Value: "th\xE1ng S\xE1u"
+  - Key: cal.m7
+    Value: "TH\xC1NG 7"
+  - Key: cal.lm7
+    Value: "th\xE1ng B\u1EA3y"
+  - Key: cal.m8
+    Value: "TH\xC1NG 8"
+  - Key: cal.lm8
+    Value: "th\xE1ng T\xE1m"
+  - Key: cal.m9
+    Value: "TH\xC1NG 9"
+  - Key: cal.lm9
+    Value: "th\xE1ng Ch\xEDn"
+  - Key: cal.m10
+    Value: "TH\xC1NG 10"
+  - Key: cal.lm10
+    Value: "th\xE1ng M\u01B0\u1EDDi"
+  - Key: cal.m11
+    Value: "TH\xC1NG 11"
+  - Key: cal.lm11
+    Value: "th\xE1ng M\u01B0\u1EDDi M\u1ED9t"
+  - Key: cal.m12
+    Value: "TH\xC1NG 12"
+  - Key: cal.lm12
+    Value: "th\xE1ng Ch\u1EA1p"
+  - Key: cal.w0
+    Value: "CH\u1EE6 NH\u1EACT"
+  - Key: cal.w1
+    Value: "TH\u1EE8 HAI"
+  - Key: cal.w2
+    Value: "TH\u1EE8 BA"
+  - Key: cal.w3
+    Value: "TH\u1EE8 T\u01AF"
+  - Key: cal.w4
+    Value: "TH\u1EE8 N\u0102M"
+  - Key: cal.w5
+    Value: "TH\u1EE8 S\xC1U"
+  - Key: cal.w6
+    Value: "TH\u1EE8 B\u1EA2Y"
+  - Key: cal.title
+    Value: "CU\u1ED0N L\u1ECACH"
+  - Key: cal.next
+    Value: "Nh\u1EEFng ng\xE0y vui s\u1EAFp t\u1EDBi"
+  - Key: cal.short
+    Value: Th {0}
+  - Key: cal.lunar
+    Value: '{0} {1}'
+  - Key: cal.lunar.first
+    Value: "M\xF9ng {0}"
+  - Key: cal.lunar.day
+    Value: '{0}'
+  - Key: cal.leap
+    Value: "(nhu\u1EADn)"
+  - Key: cal.today
+    Value: "H\xF4m nay!"
+  - Key: cal.tomorrow
+    Value: "{0}/{1}, ng\xE0y mai"
+  - Key: cal.left
+    Value: "{0}/{1}, c\xF2n {2} ng\xE0y"
+  - Key: lixi.1
+    Value: "Hay \u0103n ch\xF3ng l\u1EDBn nghe ch\xE1u! T\u1EDD n\u0103m tr\u0103m
+      m\u1EDBi c\u1EE9ng n\xE8."
+  - Key: lixi.2
+    Value: "N\u0103m m\u1EDBi h\u1ECDc gi\u1ECFi, b\u1EDBt ch\u1ECDc ch\xF3 nha!"
+  - Key: lixi.3
+    Value: "Ch\xFAc ch\xE1u n\u0103m m\u1EDBi vui nh\u01B0 t\u1EBFt quanh n\u0103m!"
+  - Key: lixi.4
+    Value: "C\u1EE7a ch\xE1u \u0111\xE2y, c\u1EA5t k\u1EF9 k\u1EBBo m\u1EB9 gi\u1EEF
+      h\u1ED9 \u0111\xF3!"
+  - Key: lixi.got
+    Value: "L\xEC x\xEC: +{0} xu"
+  - Key: say.lion1
+    Value: "T\xF9ng t\xF9ng x\xE8ng! L\xE2n t\u1EDBi r\u1ED3i!"
+  - Key: say.lion2
+    Value: "N\xE9 ra cho l\xE2n m\xFAa!"
+  - Key: say.lion3
+    Value: "L\xE2n \u01A1i, l\xEC x\xEC n\xE8!"
+  - Key: news.tet_tay1
+    Value: "T\u1EBFt T\xE2y r\u1ED3i, nh\xE0 ch\xE1u thay l\u1ECBch m\u1EDBi ch\u01B0a?"
+  - Key: news.tet_tay2
+    Value: "M\u1EA5y b\u1EEFa n\u1EEFa t\u1EDBi T\u1EBFt ta m\u1EDBi vui."
+  - Key: news.ong_tao1
+    Value: "Nh\u1EDB th\u1EA3 c\xE1 cho \xF4ng T\xE1o k\u1ECBp v\u1EC1 tr\u1EDDi
+      nghe."
+  - Key: news.ong_tao2
+    Value: "\xD4ng T\xE1o s\u1EAFp k\u1EC3 t\u1ED9i m\u1EA5y \u0111\u1EE9a ngh\u1ECBch
+      \u0111\xF3!"
+  - Key: news.tet_truoc1
+    Value: "Ch\u1EE3 T\u1EBFt \u0111\xF4ng ngh\u1EB9t, chen mu\u1ED1n r\u1EDBt d\xE9p."
+  - Key: news.tet_truoc2
+    Value: "Nh\xE0 n\xE0o c\u0169ng th\u01A1m m\xF9i b\xE1nh ch\u01B0ng."
+  - Key: news.tet_truoc3
+    Value: "D\u1ECDn nh\xE0 m\u1EC7t qu\xE1, m\xE0 vui."
+  - Key: news.giao_thua1
+    Value: "T\u1ED1i nay ra g\u1ED1c \u0111a coi tivi chung nghe!"
+  - Key: news.giao_thua2
+    Value: "\u0110\xEAm giao th\u1EEBa \u0111\u1EEBng ng\u1EE7 qu\xEAn nha ch\xE1u."
+  - Key: news.mung1
+    Value: "Ch\xFAc m\u1EEBng n\u0103m m\u1EDBi!"
+  - Key: news.mung2
+    Value: "M\xF9ng m\u1ED9t nh\u1EDB n\xF3i l\u1EDDi hay nghe ch\xE1u."
+  - Key: news.mung3
+    Value: "V\xF4 nh\xE0 \u0103n mi\u1EBFng m\u1EE9t d\u1EEBa \u0111\xE3!"
+  - Key: news.hoi_lang1
+    Value: "H\u1ED9i l\xE0ng m\u1EDF r\u1ED3i, ra s\xE2n \u0111\xECnh coi m\xFAa
+      l\xE2n!"
+  - Key: news.hoi_lang2
+    Value: "Ti\u1EBFng tr\u1ED1ng l\xE2n nghe l\xE0 ch\xE2n mu\u1ED1n ch\u1EA1y."
+  - Key: news.ram_gieng1
+    Value: "C\xFAng c\u1EA3 n\u0103m kh\xF4ng b\u1EB1ng r\u1EB1m th\xE1ng Gi\xEAng."
+  - Key: news.ram_gieng2
+    Value: "Ch\xE8 tr\xF4i n\u01B0\u1EDBc b\xE0 T\xE1m n\u1EA5u l\xE0 s\u1ED1 m\u1ED9t."
+  - Key: news.gio_to1
+    Value: "D\xF9 \u0111i \u0111\xE2u c\u0169ng nh\u1EDB ng\xE0y Gi\u1ED7 T\u1ED5
+      nghe ch\xE1u."
+  - Key: news.gio_to2
+    Value: "B\xE1nh gi\u1EA7y n\u0103m nay d\u1EBBo l\u1EAFm."
+  - Key: news.thieu_nhi1
+    Value: "H\xF4m nay con n\xEDt l\xE0 nh\u1EA5t!"
+  - Key: news.thieu_nhi2
+    Value: "Nghe n\xF3i c\xF4 gi\xE1o \u0111\xE3i kem c\u1EA3 l\u1EDBp."
+  - Key: news.doan_ngo1
+    Value: "\u0102n c\u01A1m r\u01B0\u1EE3u ch\u01B0a? Cho s\xE2u b\u1ECD say h\u1EBFt!"
+  - Key: news.doan_ngo2
+    Value: "\u0110\xFAng tr\u01B0a h\xE1i l\xE1 thu\u1ED1c m\u1EDBi t\u1ED1t."
+  - Key: news.vu_lan1
+    Value: "C\xF2n m\u1EB9 l\xE0 c\xF2n t\u1EA5t c\u1EA3, nh\u1EDB nghe ch\xE1u."
+  - Key: news.vu_lan2
+    Value: "B\u1EEFa nay v\u1EC1 ph\u1EE5 m\u1EB9 s\u1EDBm \u0111i ch\xE1u."
+  - Key: news.quoc_khanh1
+    Value: "C\u1EDD \u0111\u1ECF kh\u1EAFp x\xF3m, nh\xECn l\xE0 th\u1EA5y vui."
+  - Key: news.quoc_khanh2
+    Value: "Tivi s\xE1ng nay chi\u1EBFu l\u1EC5 l\u1EDBn l\u1EAFm."
+  - Key: news.ram_trung_thu1
+    Value: "Tr\u0103ng r\u1EB1m tr\xF2n v\xE0nh v\u1EA1nh k\xECa!"
+  - Key: news.ram_trung_thu2
+    Value: "R\u1EB1m n\xE0y nh\u1EDB ra g\u1ED1c \u0111a ph\xE1 c\u1ED7 nha!"
+  - Key: news.nha_giao1
+    Value: "\u0110i th\u0103m c\xF4 gi\xE1o ch\u01B0a ch\xE1u?"
+  - Key: news.nha_giao2
+    Value: "H\u1ED3i \u0111\xF3 b\xE1c c\u0169ng h\xE1i hoa d\u1EA1i t\u1EB7ng th\u1EA7y."
+  - Key: q.newyear_card.title
+    Value: "Thi\u1EC7p \u0111\u1EA7u n\u0103m"
+  - Key: q.newyear_card.note
+    Value: "Treo l\u1ECBch m\u1EDBi, t\u1EB7ng thi\u1EC7p cho c\xF4 gi\xE1o v\xE0
+      b\u1EA1n b\xE8"
+  - Key: q.newyear_card.1
+    Value: "T\u1EBFt T\xE2y r\u1ED3i anh T\xED! Em v\u1EBD m\u1EA5y t\u1EA5m thi\u1EC7p
+      n\xE8, anh \u0111i t\u1EB7ng gi\xFAp em nha!"
+  - Key: q.newyear_card.2
+    Value: "\u1EEA! S\u1EB5n anh xu\u1ED1ng ch\u1EE3 mua cu\u1ED1n l\u1ECBch m\u1EDBi
+      cho m\u1EB9 lu\xF4n."
+  - Key: q.newyear_card.3
+    Value: "T\u1EDBi g\u1EB7p b\xE9 Na"
+  - Key: q.newyear_card.4
+    Value: "Ra ch\u1EE3 l\u1EA5y cu\u1ED1n l\u1ECBch bloc m\u1EDBi"
+  - Key: q.newyear_card.5
+    Value: "L\u1ECBch m\u1EDBi d\xE0y c\u1ED9p! M\u1ED7i s\xE1ng con x\xE9 m\u1ED9t
+      t\u1EDD nh\xE9."
+  - Key: q.newyear_card.6
+    Value: "Con x\xE9 lu\xF4n c\u1EA3 th\xE1ng cho mau t\u1EDBi T\u1EBFt ta \u0111\u01B0\u1EE3c
+      kh\xF4ng m\u1EB9?"
+  - Key: q.newyear_card.7
+    Value: "\u0110em l\u1ECBch v\u1EC1 treo trong qu\xE1n"
+  - Key: q.newyear_card.8
+    Value: "Hai con \xE9n \u0111\u1EB9p qu\xE1! C\xF4 s\u1EBD d\xE1n \u1EDF g\xF3c
+      l\u1EDBp cho c\u1EA3 n\u0103m vui."
+  - Key: q.newyear_card.9
+    Value: "T\u1EB7ng thi\u1EC7p cho c\xF4 gi\xE1o"
+  - Key: q.newyear_card.10
+    Value: "\u1EE6a, t\u1EB7ng t\u1EDB h\u1EA3? \u0110\u1EC3 t\u1EDB c\u1EA5t chung
+      v\u1EDBi bi ve!"
+  - Key: q.newyear_card.11
+    Value: "T\u1EB7ng thi\u1EC7p cho T\xE8o"
+  - Key: q.ong_tao.title
+    Value: "Ti\u1EC5n \xF4ng T\xE1o"
+  - Key: q.ong_tao.note
+    Value: "Th\u1EA3 ba con c\xE1 ch\xE9p cho \xF4ng T\xE1o v\u1EC1 tr\u1EDDi"
+  - Key: q.ong_tao.1
+    Value: "T\u1EDBi ng\xE0y ti\u1EC5n \xF4ng T\xE1o v\u1EC1 tr\u1EDDi r\u1ED3i.
+      Con ra ch\u1EE3 mua ba con c\xE1 ch\xE9p, th\u1EA3 xu\u1ED1ng n\u01B0\u1EDBc
+      cho \xF4ng c\u01B0\u1EE1i nh\xE9!"
+  - Key: q.ong_tao.2
+    Value: "\xD4ng T\xE1o c\xF3 k\u1EC3 t\u1ED9i con v\u1EDBi Ng\u1ECDc Ho\xE0ng
+      kh\xF4ng m\u1EB9?"
+  - Key: q.ong_tao.3
+    Value: "Th\xEC t\u1EEB gi\u1EDD t\u1EDBi t\u1ED1i r\xE1ng ngoan v\xE0o!"
+  - Key: q.ong_tao.4
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.ong_tao.5
+    Value: "Ra ch\u1EE3 mua ba con c\xE1 ch\xE9p"
+  - Key: q.ong_tao.6
+    Value: "\u0110\u1EE9ng tr\xEAn c\u1EA7u th\u1EA3 ba con c\xE1"
+  - Key: q.ong_tao.7
+    Value: "\xD4ng T\xE1o \u01A1i, nh\u1EDB n\xF3i t\u1ED1t cho con nghe \xF4ng!"
+  - Key: q.ong_tao.8
+    Value: "C\xF2n v\u1EE5 ch\u1ECDc ch\xF3 nh\xE0 \xF4ng B\u1EA3y th\xEC... \xF4ng
+      b\u1ECF qua nha."
+  - Key: q.ong_tao.9
+    Value: "Nh\xECn c\xE1 b\u01A1i xa d\u1EA7n"
+  - Key: q.tet_pole.title
+    Value: "D\u1EF1ng c\xE2y n\xEAu"
+  - Key: q.tet_pole.note
+    Value: "V\xE1c tre v\u1EC1 g\u1ED1c \u0111a d\u1EF1ng n\xEAu \u0111\xF3n T\u1EBFt"
+  - Key: q.tet_pole.1
+    Value: "C\xE2y n\xEAu n\u0103m nay \xF4ng giao cho ch\xE1u! B\u1EE5i tre tr\xEAn
+      \u0111\u01B0\u1EDDng ra b\u1EBFn c\xF3 c\xE2y th\u1EB3ng l\u1EAFm, ch\xE1u
+      v\xE1c v\u1EC1 \u0111\xE2y nh\xE9."
+  - Key: q.tet_pole.2
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.tet_pole.3
+    Value: "Ra b\u1EE5i tre l\u1EA5y tre"
+  - Key: q.tet_pole.4
+    Value: "V\xE1c tre v\u1EC1 g\u1ED1c \u0111a"
+  - Key: q.tet_pole.5
+    Value: "\u0110\u1EE9ng y\xEAn \u0111\xE0o l\u1ED7 ch\xF4n n\xEAu"
+  - Key: q.tet_pole.6
+    Value: "Cao v\xFAt! C\xF3 c\xE2y n\xEAu l\xEAn l\xE0 th\u1EA5y T\u1EBFt li\u1EC1n."
+  - Key: q.tet_pole.7
+    Value: "Ma qu\u1EF7 nh\xECn th\u1EA5y l\xE0 ch\u1EA1y d\xE0i h\u1EA3 \xF4ng?"
+  - Key: q.tet_pole.8
+    Value: "\u0110\u1EE9ng ng\u1EAFm c\xE2y n\xEAu"
+  - Key: q.tet_shirt.title
+    Value: "\xC1o m\u1EDBi"
+  - Key: q.tet_shirt.note
+    Value: "\u0110em \xE1o T\u1EBFt t\u1EDBi cho ba \u0111\u1EE9a b\u1EA1n"
+  - Key: q.tet_shirt.1
+    Value: "M\u1EB9 may xong \xE1o T\u1EBFt cho con v\u1EDBi ba \u0111\u1EE9a b\u1EA1n
+      r\u1ED3i. Con \u0111em t\u1EDBi cho t\u1EE5i n\xF3 k\u1ECBp m\u1EB7c nh\xE9!"
+  - Key: q.tet_shirt.2
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.tet_shirt.3
+    Value: "\u0110\u1ECF r\u1EF1c lu\xF4n! M\u1ED3ng m\u1ED9t em m\u1EB7c \u0111i
+      khoe c\u1EA3 x\xF3m."
+  - Key: q.tet_shirt.4
+    Value: "\u0110em \xE1o cho b\xE9 Na"
+  - Key: q.tet_shirt.5
+    Value: "M\u1EB7c \xE1o n\xE0y \u0111\xE1 b\xF3ng \u0111\u01B0\u1EE3c kh\xF4ng
+      ta?"
+  - Key: q.tet_shirt.6
+    Value: "\u0110\u1EEBng! M\u1EB9 t\u1EDB kh\xE2u c\u1EA3 \u0111\xEAm \u0111\xF3."
+  - Key: q.tet_shirt.7
+    Value: "\u0110em \xE1o cho T\xE8o"
+  - Key: q.tet_shirt.8
+    Value: "V\u1EEBa in! T\u1EDB s\u1EBD c\u1EA5t k\u1EF9, kh\xF4ng cho con tr\xE2u
+      li\u1EBFm \u0111\xE2u."
+  - Key: q.tet_shirt.9
+    Value: "\u0110em \xE1o cho B\u1EDDm"
+  - Key: q.tet_shirt.10
+    Value: "C\xF2n c\xE1i n\xE0y c\u1EE7a con. M\u1ED3ng m\u1ED9t m\u1EDBi \u0111\u01B0\u1EE3c
+      m\u1EB7c \u0111\xF3 nha!"
+  - Key: q.tet_shirt.11
+    Value: "D\u1EA1... con ch\u1EC9 m\u1EB7c th\u1EED m\u1ED9t t\xED th\xF4i m\xE0!"
+  - Key: q.tet_shirt.12
+    Value: "V\u1EC1 qu\xE1n v\u1EDBi m\u1EB9"
+  - Key: q.tet_eve.title
+    Value: "\u0110\xEAm giao th\u1EEBa"
+  - Key: q.tet_eve.note
+    Value: "M\u1EDDi c\u1EA3 x\xF3m ra g\u1ED1c \u0111a xem tivi, \u0111\xF3n ph\xE1o
+      hoa"
+  - Key: q.tet_eve.1
+    Value: "\u0110\xEAm nay giao th\u1EEBa! Con \u0111i m\u1EDDi b\xE0 con ra g\u1ED1c
+      \u0111a xem tivi chung cho vui nh\xE9."
+  - Key: q.tet_eve.2
+    Value: "Gh\xE9 qu\xE1n g\u1EB7p m\u1EB9"
+  - Key: q.tet_eve.3
+    Value: "B\xE0 ra li\u1EC1n! \u0110\u1EC3 b\xE0 \u0111em theo \u0111\u0129a m\u1EE9t
+      g\u1EEBng."
+  - Key: q.tet_eve.4
+    Value: "M\u1EDDi b\xE0 T\xE1m"
+  - Key: q.tet_eve.5
+    Value: "C\xF4 tr\u1EF1c xong l\xE0 ra. Gi\u1EEF ch\u1ED7 cho c\xF4 nh\xE9!"
+  - Key: q.tet_eve.6
+    Value: "M\u1EDDi c\xF4 y t\xE1"
+  - Key: q.tet_eve.7
+    Value: "\u0110i ch\u1EE9! N\u0103m ngo\xE1i t\u1EDB ng\u1EE7 qu\xEAn, n\u0103m
+      nay th\u1EC1 th\u1EE9c lu\xF4n."
+  - Key: q.tet_eve.8
+    Value: "R\u1EE7 T\xE8o"
+  - Key: q.tet_eve.9
+    Value: "S\u1EAFp t\u1EDBi gi\u1EDD r\u1ED3i! \u0110\u1EBFm ng\u01B0\u1EE3c \u0111i
+      m\u1EA5y \u0111\u1EE9a!"
+  - Key: q.tet_eve.10
+    Value: "N\u0103m... b\u1ED1n... ba... hai... m\u1ED9t!"
+  - Key: q.tet_eve.11
+    Value: "Ng\u1ED3i xem tivi v\u1EDBi c\u1EA3 x\xF3m"
+  - Key: q.tet_eve.12
+    Value: "Ch\xFAc m\u1EEBng n\u0103m m\u1EDBi!"
+  - Key: q.tet_eve.13
+    Value: "N\u0103m m\u1EDBi ai c\u0169ng kho\u1EBB, ch\xF3 c\u0169ng hi\u1EC1n!"
+  - Key: q.tet_eve.14
+    Value: "\u0110\xF3n ph\xE1o hoa"
+  - Key: pic.giao_thua
+    Value: "GIAO TH\u1EEAA"
+  - Key: pic.giao_thua.text
+    Value: "M\u1ED9t chi\u1EBFc tivi nh\u1ECF, m\u1ED9t t\u1EA5m chi\u1EBFu r\u1ED9ng,
+      c\u1EA3 x\xF3m ng\u1ED3i s\xE1t v\xE0o nhau. Ngo\xE0i kia ph\xE1o hoa c\u1EE7a
+      t\u1EC9nh n\u1EDF li ti, trong n\xE0y ai c\u0169ng c\u01B0\u1EDDi. Ch\xFAc
+      b\u1EA1n n\u0103m m\u1EDBi b\xECnh an!"
+  - Key: q.tet_first.title
+    Value: "X\xF4ng \u0111\u1EA5t"
+  - Key: q.tet_first.note
+    Value: "T\u1EDBi tr\u01B0\u1EDBc kh\xE1ch \u0111\u1EC3 \u0111em may m\u1EAFn
+      v\xE0o nh\xE0"
+  - Key: q.tet_first.1
+    Value: "Ch\xE1u ngoan, v\xEDa l\xE0nh, \u0111i x\xF4ng \u0111\u1EA5t cho m\u1EA5y
+      nh\xE0 gi\xFAp b\xE0! Ph\u1EA3i t\u1EDBi tr\u01B0\u1EDBc khi kh\xE1ch kh\xE1c
+      gh\xE9 \u0111\xF3."
+  - Key: q.tet_first.2
+    Value: "T\u1EDBi g\u1EB7p b\xE0 T\xE1m \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.tet_first.3
+    Value: "T\xED x\xF4ng \u0111\u1EA5t h\u1EA3? N\u0103m nay tr\u1EA1m x\xE1 ch\u1EAFc
+      v\u1EAFng ng\u01B0\u1EDDi b\u1EC7nh l\u1EAFm \u0111\xE2y!"
+  - Key: q.tet_first.4
+    Value: "Ch\u1EA1y t\u1EDBi tr\u1EA1m x\xE1 tr\u01B0\u1EDBc khi c\xF3 kh\xE1ch"
+  - Key: q.tet_first.5
+    Value: "T\xED t\u1EDBi \u0111\u1EA7u ti\xEAn! Con tr\xE2u nh\xE0 t\u1EDB n\u0103m
+      nay \u0111\u1EBB ngh\xE9 ch\u1EAFc lu\xF4n."
+  - Key: q.tet_first.6
+    Value: "Ch\u1EA1y t\u1EDBi chu\u1ED3ng tr\xE2u nh\xE0 B\u1EDDm"
+  - Key: q.tet_first.7
+    Value: "Ga c\xF3 ng\u01B0\u1EDDi x\xF4ng \u0111\u1EA5t! N\u0103m nay t\xE0u n\xE0o
+      c\u0169ng \u0111\xFAng gi\u1EDD cho coi."
+  - Key: q.tet_first.8
+    Value: "Ch\xE1u ch\xFAc b\xE1c n\u0103m m\u1EDBi th\u1ED5i c\xF2i kho\u1EBB!"
+  - Key: q.tet_first.9
+    Value: "Ch\u1EA1y ra ga x\xF4ng \u0111\u1EA5t cho b\xE1c tr\u01B0\u1EDFng ga"
+  - Key: q.lion_dance.title
+    Value: "M\xFAa l\xE2n"
+  - Key: q.lion_dance.note
+    Value: "C\u1EA7m c\u1EDD d\u1EABn \u0111\u1ED9i l\xE2n \u0111i kh\u1EAFp l\xE0ng"
+  - Key: q.lion_dance.1
+    Value: "\u0110\u1ED9i l\xE2n x\xF3m m\xECnh thi\u1EBFu ng\u01B0\u1EDDi c\u1EA7m
+      c\u1EDD! C\u1EADu \u0111i tr\u01B0\u1EDBc d\u1EABn \u0111\u01B0\u1EDDng, t\u1EDB
+      v\u1EDBi th\u1EB1ng S\u1EEDu m\xFAa theo sau."
+  - Key: q.lion_dance.2
+    Value: "\u0110\u1EC3 t\u1EDB! \u0110i h\u1EBFt m\u1ED9t v\xF2ng l\xE0ng lu\xF4n."
+  - Key: q.lion_dance.3
+    Value: "T\u1EDBi g\u1EB7p T\xE8o \u1EDF b\xE3i b\xF3ng"
+  - Key: q.lion_dance.4
+    Value: "M\xFAa \u0111\u1EB9p qu\xE1! L\xE2n v\xF4 s\xE2n \u0111\xECnh l\xE0 c\u1EA3
+      l\xE0ng g\u1EB7p h\xEAn."
+  - Key: q.lion_dance.5
+    Value: "Ph\xF9... B\xEAn trong n\xF3ng nh\u01B0 c\xE1i l\xF2 b\xE1nh ch\u01B0ng!"
+  - Key: q.lion_dance.6
+    Value: "D\u1EABn \u0111\u1ED9i l\xE2n \u0111i quanh l\xE0ng"
+  - Key: q.village_fair.title
+    Value: "Thi t\xE0i h\u1ED9i l\xE0ng"
+  - Key: q.village_fair.note
+    Value: "Th\u1EAFng ba tr\xF2 \u0111\u1EC3 nh\u1EADn gi\u1EA3i c\u1EE7a l\xE0ng"
+  - Key: q.village_fair.1
+    Value: "H\u1ED9i l\xE0ng n\u0103m nay c\xF3 ba tr\xF2: t\u1EA1t lon, \u0111\xE1
+      b\xF3ng, nh\u1EA3y d\xE2y. Ch\xE1u th\u1EAFng c\u1EA3 ba th\xEC gi\u1EA3i nh\u1EA5t
+      l\xE0 c\u1EE7a ch\xE1u!"
+  - Key: q.village_fair.2
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.village_fair.3
+    Value: "Thi t\u1EA1t lon \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.village_fair.4
+    Value: "Thi nh\u1EA3y d\xE2y d\u01B0\u1EDBi g\u1ED1c \u0111a"
+  - Key: q.village_fair.5
+    Value: "Thi s\xFAt b\xF3ng v\u1EDBi T\xE8o"
+  - Key: q.village_fair.6
+    Value: "Nh\u1EA5t c\u1EA3 ba tr\xF2! L\xE0ng th\u01B0\u1EDFng cho ch\xE1u \u0111\xE2y,
+      nh\u1EDB chia k\u1EB9o cho m\u1EA5y \u0111\u1EE9a nh\u1ECF."
+  - Key: q.village_fair.7
+    Value: "Nh\u1EADn gi\u1EA3i c\u1EE7a l\xE0ng"
+  - Key: q.first_moon.title
+    Value: "Ch\xE8 tr\xF4i n\u01B0\u1EDBc"
+  - Key: q.first_moon.note
+    Value: "B\u01B0ng ch\xE8 m\u1EDDi b\xE0 con, \u0111i kh\xE9o k\u1EBBo s\xE1nh"
+  - Key: q.first_moon.1
+    Value: "R\u1EB1m th\xE1ng Gi\xEAng b\xE0 n\u1EA5u ch\xE8 tr\xF4i n\u01B0\u1EDBc.
+      Ch\xE1u b\u01B0ng m\u1EDDi b\xE0 con gi\xFAp b\xE0, \u0111i t\u1EEB t\u1EEB
+      k\u1EBBo s\xE1nh h\u1EBFt \u0111\u01B0\u1EDDng!"
+  - Key: q.first_moon.2
+    Value: "T\u1EDBi g\u1EB7p b\xE0 T\xE1m \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.first_moon.3
+    Value: "Ng\u1ECDt m\xE0 th\u01A1m m\xF9i g\u1EEBng. \u0102n ch\xE8 n\xE0y l\xE0
+      c\u1EA3 n\u0103m tr\xF4i ch\u1EA3y!"
+  - Key: q.first_moon.4
+    Value: "B\u01B0ng ch\xE8 m\u1EDDi \xF4ng N\u0103m"
+  - Key: q.first_moon.5
+    Value: "C\xF2n m\u1ED9t b\xE1t n\u1EEFa cho c\xF4 y t\xE1, b\u01B0ng cho kh\xE9o
+      nha."
+  - Key: q.first_moon.6
+    Value: "Quay l\u1EA1i l\u1EA5y th\xEAm m\u1ED9t b\xE1t"
+  - Key: q.first_moon.7
+    Value: "C\xF4 tr\u1EF1c c\u1EA3 ng\xE0y ch\u01B0a \u0103n g\xEC, c\u1EA3m \u01A1n
+      ch\xE1u v\u1EDBi b\xE0 nhi\u1EC1u l\u1EAFm!"
+  - Key: q.first_moon.8
+    Value: "B\u01B0ng ch\xE8 m\u1EDDi c\xF4 y t\xE1"
+  - Key: q.hung_king.title
+    Value: "B\xE1nh ch\u01B0ng, b\xE1nh gi\u1EA7y"
+  - Key: q.hung_king.note
+    Value: "\u0110em b\xE1nh vu\xF4ng, b\xE1nh tr\xF2n d\xE2ng l\xEAn \u0111\xECnh"
+  - Key: q.hung_king.1
+    Value: "Ng\xE0y x\u01B0a ho\xE0ng t\u1EED Lang Li\xEAu ngh\xE8o l\u1EAFm, ch\u1EC9
+      c\xF3 g\u1EA1o n\u1EBFp. Ch\xE0ng l\xE0m b\xE1nh vu\xF4ng t\u01B0\u1EE3ng \u0111\u1EA5t,
+      b\xE1nh tr\xF2n t\u01B0\u1EE3ng tr\u1EDDi, v\u1EADy m\xE0 \u0111\u01B0\u1EE3c
+      vua truy\u1EC1n ng\xF4i."
+  - Key: q.hung_king.2
+    Value: "M\u1EB9 ch\xE1u l\xE0m s\u1EB5n c\u1EA3 hai th\u1EE9 r\u1ED3i, ch\xE1u
+      \u0111em d\xE2ng l\xEAn \u0111\xECnh gi\xFAp \xF4ng."
+  - Key: q.hung_king.3
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.hung_king.4
+    Value: "B\xE1nh ch\u01B0ng tr\u01B0\u1EDBc nh\xE9. Ch\xF3 \u0111\xE1nh h\u01A1i
+      th\u1EA5y l\xE0 ch\u1EA1y theo \u0111\xF3!"
+  - Key: q.hung_king.5
+    Value: "V\u1EC1 qu\xE1n l\u1EA5y b\xE1nh"
+  - Key: q.hung_king.6
+    Value: "\u0110em b\xE1nh ch\u01B0ng l\xEAn \u0111\xECnh"
+  - Key: q.hung_king.7
+    Value: "V\u1EC1 qu\xE1n l\u1EA5y b\xE1nh gi\u1EA7y"
+  - Key: q.hung_king.8
+    Value: "Ch\xE1u k\xEDnh c\xE1c vua H\xF9ng \u1EA1!"
+  - Key: q.hung_king.9
+    Value: "Tr\u1EDDi tr\xF2n \u0111\u1EA5t vu\xF4ng \u0111\u1EE7 c\u1EA3. C\xE1c
+      vua H\xF9ng ch\u1EAFc vui l\u1EAFm."
+  - Key: q.hung_king.10
+    Value: "\u0110em b\xE1nh gi\u1EA7y l\xEAn \u0111\xECnh"
+  - Key: q.children_day.title
+    Value: "Kem ng\xE0y 1/6"
+  - Key: q.children_day.note
+    Value: "\u0110em kem t\u1EDBi cho ba \u0111\u1EE9a b\u1EA1n k\u1EBBo ch\u1EA3y
+      h\u1EBFt"
+  - Key: q.children_day.1
+    Value: "H\xF4m nay l\xE0 ng\xE0y c\u1EE7a c\xE1c em! C\xF4 mua kem cho c\u1EA3
+      b\u1ECDn \u0111\xE2y, em \u0111em t\u1EDBi cho c\xE1c b\u1EA1n nhanh k\u1EBBo
+      ch\u1EA3y nh\xE9."
+  - Key: q.children_day.2
+    Value: "C\xF4 \u01A1i, c\xF3 ph\u1EA7n em kh\xF4ng c\xF4?"
+  - Key: q.children_day.3
+    Value: "T\u1EDBi tr\u01B0\u1EDDng g\u1EB7p c\xF4 gi\xE1o"
+  - Key: q.children_day.4
+    Value: "C\xF2n nguy\xEAn c\xE2y lu\xF4n! Em \u0103n v\u1ECB d\u1EEBa nha."
+  - Key: q.children_day.5
+    Value: "\u0110em kem cho b\xE9 Na k\u1EBBo ch\u1EA3y"
+  - Key: q.children_day.6
+    Value: "M\xE1t r\u01B0\u1EE3i! Ng\xE0y n\xE0o c\u0169ng 1/6 th\xEC s\u01B0\u1EDBng
+      ha."
+  - Key: q.children_day.7
+    Value: "\u0110em kem cho T\xE8o"
+  - Key: q.children_day.8
+    Value: "C\u1EADu ch\u1EA1y c\u1EA3 l\xE0ng m\xE0 kem ch\u01B0a ch\u1EA3y, t\xE0i
+      gh\xEA!"
+  - Key: q.children_day.9
+    Value: "C\xF2n c\xE2y cu\u1ED1i l\xE0 c\u1EE7a t\u1EDB... \u01A0, ch\u1EA3y h\u1EBFt
+      r\u1ED3i!"
+  - Key: q.children_day.10
+    Value: "\u0110em kem cho B\u1EDDm"
+  - Key: q.doan_ngo.title
+    Value: "Gi\u1EBFt s\xE2u b\u1ECD"
+  - Key: q.doan_ngo.note
+    Value: "\u0110\xFAng tr\u01B0a h\xE1i l\xE1 thu\u1ED1c, \u0111em c\u01A1m r\u01B0\u1EE3u
+      v\u1EC1 cho m\u1EB9"
+  - Key: q.doan_ngo.1
+    Value: "M\xF9ng n\u0103m th\xE1ng n\u0103m, l\xE1 h\xE1i \u0111\xFAng tr\u01B0a
+      l\xE0m thu\u1ED1c t\u1ED1t nh\u1EA5t. Ch\xE1u h\xE1i gi\xFAp b\xE0 s\xE1u n\u1EAFm
+      nh\xE9!"
+  - Key: q.doan_ngo.2
+    Value: "T\u1EDBi g\u1EB7p b\xE0 T\xE1m \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.doan_ngo.3
+    Value: "H\xE1i s\xE1u n\u1EAFm l\xE1 thu\u1ED1c quanh \u0111\xECnh"
+  - Key: q.doan_ngo.4
+    Value: "Th\u01A1m m\xF9i l\xE1 m\xF9ng n\u0103m! \u0110\xE2y, c\u01A1m r\u01B0\u1EE3u
+      v\u1EDBi m\u1EADn, ch\xE1u \u0111em v\u1EC1 cho m\u1EB9."
+  - Key: q.doan_ngo.5
+    Value: "\u0110em l\xE1 v\u1EC1 cho b\xE0 T\xE1m"
+  - Key: q.doan_ngo.6
+    Value: "\u0102n m\u1ED9t ch\xE9n cho s\xE2u b\u1ECD trong b\u1EE5ng say l\u1EED
+      \u0111\u1EEB!"
+  - Key: q.doan_ngo.7
+    Value: "\u1EE6a m\u1EB9, sao con c\u0169ng th\u1EA5y... l\xE2ng l\xE2ng."
+  - Key: q.doan_ngo.8
+    Value: "\u0110em c\u01A1m r\u01B0\u1EE3u v\u1EC1 cho m\u1EB9"
+  - Key: q.vu_lan.title
+    Value: "B\xF4ng h\u1ED3ng c\xE0i \xE1o"
+  - Key: q.vu_lan.note
+    Value: "H\xE1i h\u1ED3ng, c\xE0i l\xEAn \xE1o ng\u01B0\u1EDDi m\xECnh th\u01B0\u01A1ng"
+  - Key: q.vu_lan.1
+    Value: "Vu Lan, ai c\xF2n m\u1EB9 th\xEC c\xE0i hoa \u0111\u1ECF, ai m\u1EB9
+      m\u1EA5t r\u1ED3i th\xEC c\xE0i hoa tr\u1EAFng. Ch\xE1u h\xE1i gi\xFAp b\xE0
+      m\u1EA5y b\xF4ng nh\xE9."
+  - Key: q.vu_lan.2
+    Value: "T\u1EDBi g\u1EB7p b\xE0 T\xE1m \u1EDF s\xE2n \u0111\xECnh"
+  - Key: q.vu_lan.3
+    Value: "H\xE1i n\u0103m b\xF4ng h\u1ED3ng trong l\xE0ng"
+  - Key: q.vu_lan.4
+    Value: "M\u1EB9 \xF4ng m\u1EA5t l\xE2u r\u1ED3i... C\u1EA3m \u01A1n ch\xE1u \u0111\xE3
+      nh\u1EDB."
+  - Key: q.vu_lan.5
+    Value: "Ch\xE1u c\xF2n m\u1EB9, v\u1EC1 v\u1EDBi m\u1EB9 \u0111i. B\xF4ng \u0111\u1ECF
+      \u0111\xF3 l\xE0 qu\xFD nh\u1EA5t."
+  - Key: q.vu_lan.6
+    Value: "T\u1EB7ng \xF4ng N\u0103m b\xF4ng h\u1ED3ng tr\u1EAFng"
+  - Key: q.vu_lan.7
+    Value: "Con c\xE0i hoa cho m\u1EB9 nha. Con... con th\u01B0\u01A1ng m\u1EB9!"
+  - Key: q.vu_lan.8
+    Value: "C\xE1i th\u1EB1ng n\xE0y... kh\xF3i b\u1EBFp cay m\u1EAFt m\u1EB9 qu\xE1."
+  - Key: q.vu_lan.9
+    Value: "C\xE0i b\xF4ng h\u1ED3ng \u0111\u1ECF cho m\u1EB9"
+  - Key: q.national_day.title
+    Value: "Treo c\u1EDD"
+  - Key: q.national_day.note
+    Value: "Treo c\u1EDD \u0111\u1ECF tr\u01B0\u1EDBc c\u1EEDa b\u1EA3y nh\xE0"
+  - Key: q.national_day.1
+    Value: "Mai m\u1ED1t Qu\u1ED1c kh\xE1nh, nh\xE0 n\xE0o c\u0169ng ph\u1EA3i c\xF3
+      c\u1EDD. M\u1EA5y nh\xE0 x\xF3m b\u1EAFc to\xE0n ng\u01B0\u1EDDi gi\xE0, ch\xE1u
+      treo gi\xFAp \xF4ng nh\xE9!"
+  - Key: q.national_day.2
+    Value: "T\u1EDBi g\u1EB7p \xF4ng N\u0103m \u1EDF g\u1ED1c \u0111a"
+  - Key: q.national_day.3
+    Value: "Treo c\u1EDD tr\u01B0\u1EDBc c\u1EEDa b\u1EA3y nh\xE0 x\xF3m b\u1EAFc"
+  - Key: q.national_day.4
+    Value: "\u0110\u1ECF r\u1EF1c c\u1EA3 x\xF3m! Nh\xECn l\xE1 c\u1EDD bay l\xE0
+      th\u1EA5y th\u01B0\u01A1ng qu\xEA m\xECnh."
+  - Key: q.national_day.5
+    Value: "B\xE1o cho \xF4ng N\u0103m"
+  - Key: q.teacher_day.title
+    Value: "Hoa t\u1EB7ng c\xF4"
+  - Key: q.teacher_day.note
+    Value: "H\xE1i hoa b\xF3 l\u1EA1i t\u1EB7ng c\xF4 gi\xE1o"
+  - Key: q.teacher_day.1
+    Value: "Anh T\xED, h\xF4m nay ng\xE0y Nh\xE0 gi\xE1o \u0111\xF3! M\xECnh h\xE1i
+      hoa t\u1EB7ng c\xF4 \u0111i anh."
+  - Key: q.teacher_day.2
+    Value: "\u0110\u1EC3 anh h\xE1i. L\u1EA7n n\xE0y nh\u1EA5t \u0111\u1ECBnh kh\xF4ng
+      ng\u1EAFt nh\u1EA7m hoa nh\xE0 \xF4ng B\u1EA3y."
+  - Key: q.teacher_day.3
+    Value: "T\u1EDBi g\u1EB7p b\xE9 Na"
+  - Key: q.teacher_day.4
+    Value: "H\xE1i n\u0103m b\xF4ng hoa trong l\xE0ng"
+  - Key: q.teacher_day.5
+    Value: "T\u1EE5i em ch\xFAc c\xF4 lu\xF4n vui, lu\xF4n kho\u1EBB, v\xE0... b\u1EDBt
+      giao b\xE0i t\u1EADp \u1EA1!"
+  - Key: q.teacher_day.6
+    Value: "C\u1EA3m \u01A1n em! B\xF3 hoa \u0111\u1EB9p nh\u1EA5t c\xF4 t\u1EEBng
+      nh\u1EADn. C\xF2n b\xE0i t\u1EADp th\xEC... mai n\u1ED9p nh\xE9."
+  - Key: q.teacher_day.7
+    Value: "\u0110em b\xF3 hoa t\u1EB7ng c\xF4 gi\xE1o"
+  - Key: cal.now
+    Value: "\u0110ang vui!"
+  - Key: lixi.5
+    Value: "T\u1EDD m\u1ED9t ngh\xECn m\u1EDBi tinh, \u0111\u1EC3 d\xE0nh mua v\u1EDF
+      nghe ch\xE1u!"
+  - Key: set.privacy
+    Value: "Quy\u1EC1n ri\xEAng t\u01B0"
+  - Key: set.adchoices
+    Value: "Ch\u1ECDn qu\u1EA3ng c\xE1o"
+  - Key: set.adchoices.fail
+    Value: "Ch\u01B0a m\u1EDF \u0111\u01B0\u1EE3c, th\u1EED l\u1EA1i khi c\xF3 m\u1EA1ng
+      nh\xE9!"

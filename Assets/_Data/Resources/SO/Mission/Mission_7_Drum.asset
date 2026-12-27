@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891fff5c448e77645ab57322d531937a, type: 3}
+  m_Name: Mission_7_Drum
+  m_EditorClassIdentifier: 
+  Id: drum
+  ItemNameKey: item.drum
+  ItemSprite: {fileID: 8865382406686211392, guid: a115108119f0bdc448a0e8f2ad6853dd,
+    type: 3}
+  ItemHeight: 1.25
+  ItemPosition: {x: 42.6, y: 32.5}
+  OwnerNameKey: npc.tam
+  OwnerPortrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  OwnerPosition: {x: -0.6, y: 36.1}
+  TalkRadius: 3.4
+  IsAutoIntro: 0
+  Intro:
+  - SpeakerKey: npc.tam
+    Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m7.in1
+  - SpeakerKey: npc.tam
+    Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m7.in2
+  - SpeakerKey: npc.ti
+    Portrait: {fileID: -7242045927925296298, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 1
+    TextKey: m7.in3
+  - SpeakerKey: npc.tam
+    Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m7.in4
+  Outro:
+  - SpeakerKey: npc.tam
+    Portrait: {fileID: 4325620459608078120, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m7.out1
+  - SpeakerKey: npc.yta
+    Portrait: {fileID: -7587890327650776131, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+      type: 3}
+    IsPlayer: 0
+    TextKey: m7.out2
+  Guards:
+  - Type: 6
+    Center: {x: 38.8, y: 34}
+    Radius: 2.6
+  - Type: 0
+    Center: {x: 36.6, y: 29.8}
+    Radius: 2.6
+  - Type: 3
+    Center: {x: 32.4, y: 31.4}
+    Radius: 2.4
+  - Type: 5
+    Center: {x: 27.2, y: 26.4}
+    Radius: 3
+  - Type: 2
+    Center: {x: 32.6, y: 35}
+    Radius: 1.8
+  - Type: 1
+    Center: {x: 26.6, y: 29.4}
+    Radius: 2.8
+  - Type: 4
+    Center: {x: 43.6, y: 29.4}
+    Radius: 1.4
+  DogSpeedScale: 0.75
+  LeashScale: 0.75
+  TheftAlertRange: 11
+  MaxAttackers: 2
+  AttackInterval: 1.4
+  RewardMoney: 500
+  RewardSlipper: 3
+  RewardBanana: 3

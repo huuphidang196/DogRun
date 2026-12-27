@@ -59,6 +59,13 @@ public class DogAlertAbility : DogAbilityBase
         Vector2 alarmPosition =
             this.DogObjCtrl.transform.position;
 
+        // Bản mới: chỉ đúng chỗ player đang đứng
+        if (this.DogObjCtrl.DogConfig.AlarmPlayerPosition &&
+            this.DogObjCtrl.DogInputData.Target != null)
+        {
+            alarmPosition = this.DogObjCtrl.DogInputData.Target.position;
+        }
+
         DogAlertSystem.BroadcastAlert(this.DogObjCtrl, alarmPosition);
 
         this._HasAlerted = true;

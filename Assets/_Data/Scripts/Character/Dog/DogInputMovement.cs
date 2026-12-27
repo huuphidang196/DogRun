@@ -84,6 +84,60 @@ public class DogInputMovement : ObjInputMovement
     {
         this._Output_Velocity = new Vector2(speed, 0f);
     }
+
+    // =========================================================
+    // SPRINT: chạy nước rút một lúc thì mệt, chậm lại rồi hồi sức
+    // =========================================================
+
+    [Header("Sprint (Debug)")]
+    [SerializeField] private float _Stamina;
+    [SerializeField] private bool _IsTired;
+    public bool IsTired => this._IsTired;
+
+    public bool HasSprint => this.TryGetDogConfig(out DogConfigSO config) && config.SprintSpeed > 0f;
+
+    /// <summary>
+    /// Tốc độ đuổi ngay lúc này. SO không khai báo nước rút thì luôn là SpeedChase.
+    /// </summary>
+    public virtual float GetChaseSpeed()
+    {
+        if (!this.TryGetDogConfig(out DogConfigSO config)) return DEFAULT_SPEED_CHASE;
+        if (config.SprintSpeed <= 0f) return config.SpeedChase;
+
+        return (this._IsTired ? config.TiredSpeed : config.SprintSpeed) * DogYard.SpeedScale;
+    }
+
+    protected override void ResetValue()
+    {
+        base.ResetValue();
+
+        this._IsTired = false;
+        this._Stamina = float.MaxValue;
+    }
+
+    protected virtual void Update()
+    {
+        if (this.DogObjCtrl == null || this.DogObjCtrl.DogConfig == null) return;
+
+        DogConfigSO config = this.DogObjCtrl.DogConfig;
+        if (config.SprintSpeed <= 0f) return;
+
+        this._Stamina = Mathf.Min(this._Stamina, config.SprintTime);
+
+        bool isChasing = this.DogObjCtrl.DogBrain.CurrentState == DogState.Chase ||
+                         this.DogObjCtrl.DogBrain.CurrentState == DogState.Attack;
+
+        if (isChasing && !this._IsTired)
+        {
+            this._Stamina -= Time.deltaTime;
+            if (this._Stamina <= 0f) this._IsTired = true;
+            return;
+        }
+
+        this._Stamina += Time.deltaTime * config.SprintTime / Mathf.Max(0.1f, config.TiredTime);
+        if (this._Stamina >= config.SprintTime) this._IsTired = false;
+    }
+
     public override Vector2 OutputMovement()
     {
         return this._Output_Velocity;// * this.DogObjCtrl.DogMovementNavigation.Rigidbody2D.velocity;

@@ -18,6 +18,10 @@ public class PlayerCtrl : ObjCtrl
     [SerializeField] protected PlayerWallet _PlayerWallet;
     public PlayerWallet PlayerWallet => this._PlayerWallet;
 
+    // Scene cũ chưa gắn thì để trống: bị chó vồ cũng không sao
+    [SerializeField] protected PlayerReceiver _PlayerReceiver;
+    public PlayerReceiver PlayerReceiver => this._PlayerReceiver;
+
     protected override void Awake()
     {
         base.Awake();
@@ -33,6 +37,14 @@ public class PlayerCtrl : ObjCtrl
         this.LoadPlayerInventory();
         this.LoadPlayerActionManager();
         this.LoadPlayerWallet();
+        this.LoadPlayerReceiver();
+    }
+
+    protected virtual void LoadPlayerReceiver()
+    {
+        if (this._PlayerReceiver != null) return;
+
+        this._PlayerReceiver = GetComponentInChildren<PlayerReceiver>();
     }
 
     protected virtual void LoadPlayerWallet()

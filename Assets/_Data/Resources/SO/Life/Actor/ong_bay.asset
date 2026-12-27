@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4983225c769f54c48b3e4d3ce69eb5b3, type: 3}
+  m_Name: ong_bay
+  m_EditorClassIdentifier: 
+  Id: ong_bay
+  Idle:
+  - {fileID: 3988560655088162250, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: -9191279565099519475, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 3988560655088162250, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: -9191279565099519475, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 6259889306848601651, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: -9191279565099519475, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 3988560655088162250, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 1424112194149810221, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  IdleRate: 1.5
+  Move:
+  - {fileID: 6300882138511710691, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: -781438899596359218, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: -3022068202422530884, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  - {fileID: 8695663810330251563, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  MoveRate: 7.5
+  MoveSpeed: 3.6
+  Special:
+  - {fileID: 6259889306848601651, guid: 407a0a4694344a34e88da700280a73cd, type: 3}
+  SpecialRate: 2
+  Height: 2.3777778
+  Shadow: {x: 1.4, y: 0.42000002}
+  Animator: {fileID: 0}

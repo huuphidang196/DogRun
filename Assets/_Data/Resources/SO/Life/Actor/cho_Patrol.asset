@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4983225c769f54c48b3e4d3ce69eb5b3, type: 3}
+  m_Name: cho_Patrol
+  m_EditorClassIdentifier: 
+  Id: cho_Patrol
+  Idle:
+  - {fileID: 435796563483634689, guid: ae289cdbe1112fe4a82c950e9cc8ad1a, type: 3}
+  IdleRate: 2
+  Move: []
+  MoveRate: 10
+  MoveSpeed: 7.5
+  Special: []
+  SpecialRate: 6
+  Height: 1.75
+  Shadow: {x: 1.5, y: 0.5}
+  Animator: {fileID: 9100000, guid: 42117da6764ecf044920d882ce9f6c47, type: 2}

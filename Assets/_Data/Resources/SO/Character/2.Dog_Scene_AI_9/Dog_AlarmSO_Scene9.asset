@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1cee6f90de65e45b0de5307f116464, type: 3}
+  m_Name: Dog_AlarmSO_Scene9
+  m_EditorClassIdentifier: 
+  DogType: 3
+  FOVAngle: 270
+  InspectionRange: 14
+  ChaseRange: 8
+  AttackRange: 2.7
+  ScanInterval: 0.2
+  SpeedPatrol: 1.3
+  SpeedInspection: 2.8
+  SpeedChase: 4.5
+  SpeedReturnHome: 5
+  SpeedAbility: 8
+  StunDuration: 3
+  CanJumpOverBanana: 0
+  CanJumpOverSlipper: 0
+  CanAlertOthers: 0
+  DogAbilityTimer: 3
+  _SearchRadius: 4.5
+  _SearchDuration: 3.5
+  _MinIdleTime: 0.5
+  _MaxIdleTime: 5
+  _StuckTime: 1.5
+  _StuckMinDistance: 0.2
+  _MaxStuckRetries: 3
+  _DetourDistance: 2
+  _DetourMaxTime: 1.5
+  SprintSpeed: 8
+  SprintTime: 2.4
+  TiredSpeed: 5.6
+  TiredTime: 4.6
+  BiteWindup: 0.58
+  FirstWindupExtra: 0.3
+  BiteAimTime: 0.24
+  BiteLungeSpeed: 11
+  BiteLungeTime: 0.45
+  BiteRadius: 0.95
+  BiteRecover: 1.3
+  UsePackTactic: 1
+  HearAlarmAtHome: 1
+  AlarmPlayerPosition: 1
+  GuardGate: 0
+  SpotDelay: 0.95
+  ChaseMemory: 1.2
+  LeashDistance: 30
+  GiveUpTime: 5
+  SearchSpeed: 5
+  HearByNoise: 0
+  AlarmReach: 0
+  HearRange: 0
+  WakeUpRange: 0
+  SneakSightScale: 0.5
+  Acceleration: 24
+  Deceleration: 28
+  CircleRadius: 2.5
+  CircleSpeed: 2.2
+  GrowlCooldown: 0.45
+  SeparateRadius: 1.7
+  SeparateSpeed: 3.4
+  CloseSenseRange: 4.5
+  SyncAnimation: 1
+  WalkAnimSpeed: 1.5
+  RunAnimSpeed: 7.5
+  IdleAnimRate: 1
+  SpecialMoment: 1
+  SpecialTime: 0.95

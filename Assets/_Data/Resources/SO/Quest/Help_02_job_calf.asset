@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20557149b951f5f4281ceeeb2d7b62f0, type: 3}
+  m_Name: Help_02_job_calf
+  m_EditorClassIdentifier: 
+  Id: job_calf
+  Group: 3
+  Order: 2
+  TitleKey: q.job_calf.title
+  NoteKey: q.job_calf.note
+  Icon: {fileID: 8172561782863474639, guid: 4fb6438b95e2ba940b4d7d61bcf6f8be, type: 3}
+  GiverKey: npc.bom
+  GiverPortrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+    type: 3}
+  RequireId: 
+  Hours: {x: 0, y: 0}
+  Season: 
+  IsRepeatable: 1
+  Steps:
+  - Type: 0
+    TextKey: q.job_calf.2
+    Position: {x: 27.6, y: -1.6}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.bom
+      Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_calf.1
+    RetryFrom: -1
+  - Type: 22
+    TextKey: q.job_calf.3
+    Position: {x: -10.5, y: -8.5}
+    Radius: 2.6
+    Points:
+    - {x: 37.5, y: -47.5}
+    - {x: -10.5, y: 20}
+    - {x: 7.5, y: 64}
+    - {x: -36.5, y: -46.5}
+    - {x: 33.5, y: 48.5}
+    - {x: -25.500008, y: 9.499996}
+    Sprite: {fileID: -7769925283338874678, guid: 4ca98e62f655e5f438c959acc1335c20,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: nghe
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: calf
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 7
+    TextKey: q.job_calf.4
+    Position: {x: 31.5, y: -2}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: -888834124517559555, guid: 4ca98e62f655e5f438c959acc1335c20,
+      type: 3}
+    Sprites: []
+    Height: 1
+    Actor: nghe
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines: []
+    RetryFrom: -1
+  - Type: 0
+    TextKey: q.job_calf.6
+    Position: {x: 27.6, y: -1.6}
+    Radius: 3.4
+    Points: []
+    Sprite: {fileID: 0}
+    Sprites: []
+    Height: 1
+    Actor: 
+    Item: 0
+    Count: 1
+    Time: 0
+    IsHot: 0
+    IsSpill: 0
+    IsSmell: 0
+    IsHeavy: 0
+    ItemFeet: []
+    Drift: {x: 0, y: 0}
+    IsLamp: 0
+    IsFireworks: 0
+    IsRain: 0
+    GiveSlippers: 0
+    Hour: 0
+    Sound: 
+    Guards: []
+    Props: []
+    Lines:
+    - SpeakerKey: npc.bom
+      Portrait: {fileID: -3965023704939862968, guid: 1478636e0a6857c4f9e77e844d1f43ab,
+        type: 3}
+      IsPlayer: 0
+      TextKey: q.job_calf.5
+    RetryFrom: -1
+  StarTime: 75
+  RewardMoney: 220
+  RewardSlipper: 2
+  RewardBanana: 1
+  RewardBait: 0
+  MemoryId: mem_job_calf
+  LetterKey: 
+  RewardItemId: 
+  Picture: {fileID: 0}
+  PictureTitleKey: 
+  PictureTextKey: 
